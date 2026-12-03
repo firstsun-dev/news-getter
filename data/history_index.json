@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-03",
+    "runs": [
+      {
+        "time": "14:54",
+        "categories": [
+          "AI",
+          "Economics",
+          "Finance",
+          "Global",
+          "Investments",
+          "Social Sentiment",
+          "Strategy",
+          "TW News",
+          "Technology"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-11-30",
     "runs": [
       {
