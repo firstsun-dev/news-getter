@@ -1,0 +1,698 @@
+{
+  "category": "Technology",
+  "timestamp": "2026-12-08_23-25",
+  "stories": [],
+  "watchlist": [
+    {
+      "title": "Energy Systems for the Future",
+      "url": "https://www.technologyreview.com/2026/12/08/1151604/energy-systems-for-the-future/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "The Download: The retro tech revival and AI’s communication problem",
+      "url": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "Why nostalgia and retro tech went mainstream this year",
+      "url": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "全台房價年跌 2.67%！六都僅北市年增 0.76%，信義：急跌期慢慢過去",
+      "url": "https://finance.technews.tw/2026/12/09/taiwan-housing-prices-fall-taipei-rises-sinyi-realty/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "僅 35 名員工估值就破億美元，AI 職場媒體新創 Every 完成 1,750 萬美元 A 輪募資",
+      "url": "https://technews.tw/2026/12/09/ai-startup-every-secures-series-a-funding/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "業餘天文迷用 OpenAI 工具翻找 NASA 舊資料，從千萬顆恆星篩出多組潛在行星訊號",
+      "url": "https://technews.tw/2026/12/09/ai-mines-historical-nasa-data/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "次世代 AI 代理防禦：雲端基礎設施與原生模型之零信任協防",
+      "url": "https://infosecu.technews.tw/2026/12/09/next-gen-ai-agent-defense-zero-trust-cloud-native/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "Uber、Uber Eats 攜手華航拚會員經濟，雙平台營運考驗待解",
+      "url": "https://technews.tw/2026/12/08/uber-and-china-airlines/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "M3111月營收月減26.7%",
+      "url": "https://finance.technews.tw/2026/12/08/m31-6643-202611-financial-report/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "環球晶11月營收50.35 億元",
+      "url": "https://finance.technews.tw/2026/12/08/gwc-6488-202611-financial-report/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "嘉晶11月營收月減2.2%",
+      "url": "https://finance.technews.tw/2026/12/08/epi-3016-202611-financial-report/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "旭隼11月營收月增26.9%",
+      "url": "https://finance.technews.tw/2026/12/08/voltronic-6409-202611-financial-report/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "旺矽11月營收23.13 億元",
+      "url": "https://finance.technews.tw/2026/12/08/mpi-6223-202611-financial-report/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "中美晶11月營收70.98 億元",
+      "url": "https://finance.technews.tw/2026/12/08/sas-5483-202611-financial-report/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "力致11月營收月減12.9%",
+      "url": "https://finance.technews.tw/2026/12/08/forcecon-3483-202611-financial-report/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "泰碩11月營收2.80 億元",
+      "url": "https://finance.technews.tw/2026/12/08/taisol-3338-202611-financial-report/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "優群11月營收月減4.3%",
+      "url": "https://finance.technews.tw/2026/12/08/argosy-3217-202611-financial-report/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "矽統11月營收4.83 億元",
+      "url": "https://finance.technews.tw/2026/12/08/sis-2363-202611-financial-report/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "欣興11月營收月增4.0%",
+      "url": "https://finance.technews.tw/2026/12/08/unimicron-3037-202611-financial-report/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "宏碁11月營收月增15.8%",
+      "url": "https://finance.technews.tw/2026/12/08/acer-2353-202611-financial-report/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "電池商機吹進核電廠，磷酸鐵鋰電池瞄準備援市場",
+      "url": "https://technews.tw/2026/12/08/nuclear-power-plants-lfp-battery-backup-market/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "群聯 11 月營收再創歷史新高，Phison AI Solution Day 會場李文如低調現身",
+      "url": "https://finance.technews.tw/2026/12/08/phisons-november-revenue-hits-another-all-time-high/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "攜手 Anthropic 搶搭 AI 製藥商機，瑞士設備商 Tecan 股價今年近翻倍",
+      "url": "https://finance.technews.tw/2026/12/08/anthropic-pact-makes-lab-firm-tecan-a-top-stock-on-ai-drug-bets/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "潘健成：地端應用三年內將成龐大市場，群聯擴編團隊布局中南部",
+      "url": "https://finance.technews.tw/2026/12/08/on-premises-applications-will-become-a-massive-market-within-three-years/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "潘健成：群聯備戰 2027 年企業級應用，看好地端商機持續加碼自家股",
+      "url": "https://finance.technews.tw/2026/12/08/phison-prepares-for-enterprise-applications-in-2027/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "日本擬打造大型潛艦，搭載垂直發射長程飛彈",
+      "url": "https://technews.tw/2026/12/08/japan-large-submarines-vertical-launch-missiles/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "X-BAT 無人戰機完成地面點火，最快 2027 年 2 月進行無繫留試飛",
+      "url": "https://technews.tw/2026/12/08/shield-ais-x-bat-completed-initial-tethered-test-flight/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "金像電11月營收月減5.5%",
+      "url": "https://finance.technews.tw/2026/12/08/gce-2368-202611-financial-report/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "系微11月營收1.63 億元",
+      "url": "https://finance.technews.tw/2026/12/08/insyde-6231-202611-financial-report/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "AI 打破傳統淡季魔咒！國巨 11 月營收衝破 180 億元改寫新高紀錄",
+      "url": "https://finance.technews.tw/2026/12/08/standard-product-demand/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "光罩11月營收4.82 億元",
+      "url": "https://finance.technews.tw/2026/12/08/tmc-2338-202611-financial-report/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "瑞儀11月營收39.05 億元",
+      "url": "https://finance.technews.tw/2026/12/08/roec-6176-202611-financial-report/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "邁入代理式治理，戴爾科技 CTO 預測：Agent 驅動需求、掌握 Token 經濟學",
+      "url": "https://technews.tw/2026/12/08/dell-technologies-cto-s-key-tech-predictions-for-2027/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "元太11月營收月減1.0%",
+      "url": "https://finance.technews.tw/2026/12/08/eih-8069-202611-financial-report/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "初代 Tensor 手機走入歷史，Google 正式停止 Pixel 6 系列更新",
+      "url": "https://technews.tw/2026/12/08/pixel-6-pixel-6-pro-final-updates/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "摩爾線程完成 2 萬顆 GPU 交付，同步解禁近四成股分",
+      "url": "https://technews.tw/2026/12/08/moore-threads-mtt-s5000-gpu/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "華擎11月營收70.30 億元",
+      "url": "https://finance.technews.tw/2026/12/08/asrock-3515-202611-financial-report/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "嘉澤11月營收月增5.6%",
+      "url": "https://finance.technews.tw/2026/12/08/lotes-3533-202611-financial-report/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "統新11月營收月增5.0%",
+      "url": "https://finance.technews.tw/2026/12/08/apogee-6426-202611-financial-report/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "健鼎11月營收月增30.7%",
+      "url": "https://finance.technews.tw/2026/12/08/tripod-3044-202611-financial-report/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "BBU 廠 11 月營收續強，AES-KY、新盛力雙創新高",
+      "url": "https://technews.tw/2026/12/08/bbu-makers-nov-revenue-strong-ai-server-battery-upgrade/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "OpenSSL發布4.1.1版，修補16個漏洞",
+      "url": "https://www.ithome.com.tw/news/181106",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "駭客借助AI入侵Apereo CAS單一登入伺服器，竊取約9千組多因素驗證資料",
+      "url": "https://www.ithome.com.tw/news/181104",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "HashiCorp軟體簽章與發布憑證疑遭竊，官方籲暫停自動升級",
+      "url": "https://www.ithome.com.tw/news/181099",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "Apache警告已終止支援的機器學習平臺Submarine存在重大漏洞",
+      "url": "https://www.ithome.com.tw/news/181103",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "微軟Active Directory重大權限提升漏洞CVE-2026-118148出現公開PoC",
+      "url": "https://www.ithome.com.tw/news/181101",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "Nvidia再傳資料外洩，駭客聲稱竊得650GB資料，包含Vera Rubin研發資訊",
+      "url": "https://www.ithome.com.tw/news/181100",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "Jira Data Center有332個存在高風險漏洞的執行個體暴露於公開網路",
+      "url": "https://www.ithome.com.tw/news/181097",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "OpenAI等4家業者倡議AI情境資訊互通，降低平臺轉換成本",
+      "url": "https://www.ithome.com.tw/news/181098",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "TeamViewer發布電腦版與行動裝置版用戶端更新，修補滿分重大漏洞",
+      "url": "https://www.ithome.com.tw/news/181096",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "微軟揭露Exchange Server遭利用的零時差漏洞",
+      "url": "https://www.ithome.com.tw/news/181092",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "DoorDash遭AI驅動網路攻擊，疑外洩2.74億個電子郵件地址",
+      "url": "https://www.ithome.com.tw/news/181093",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "OpenText將出售Webroot等SMB、消費性安全產品",
+      "url": "https://www.ithome.com.tw/news/181090",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "澳洲零售巨擘Woolworths遭駭，暗網兜售疑似1,030萬名客戶個資",
+      "url": "https://www.ithome.com.tw/news/181088",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "價格談不攏，Tesla與SpaceX合併談判破局",
+      "url": "https://www.ithome.com.tw/news/181089",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "AI推論框架SGLang邁入1.0，統一Rust路由元件並強化推論設定檢查",
+      "url": "https://www.ithome.com.tw/news/181087",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "DIGITIMES Today：台灣無人機出口首破百億大關 | 反壟斷論述再成黃仁勳原罪 | Nvidia法務長論證華為威脅超大",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777465_5XB5GV0N5X9SO56ZP02UI",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "數位無限AI-Stack雙獎加冕  榮獲台灣精品獎與台灣AI影響力大獎",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777339_CAM2P13T4JH99P8KCA4AO",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "BIOSTAR映泰推出EdgeComp MS-U304無風扇工業邊緣運算系統",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777338_QAI47BV32PF1G794DFPOX",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "全球製造仰賴跨國傳輸  第一線SD-WAN暢通嘉澤端子營運動脈",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000774975_V278POSZ8O05ZI44AE1FQ",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "智群智慧醫療科技展秀智慧醫院整合實力",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777297_Y3K10QANLZD1OD6AEI604",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "解析Intel Xeon 6900P如何支援資料中心與AI應用",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000776908_BK0L2VSVL8H5MO94EJYDN",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "電子業、生技業開始「混血」　十年跨界交融改寫醫療供應鏈",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777420_1EZ5ADGW1GDDOO17F4TJE",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "BIS管制加速「地端AI」成長　群聯潘健成：已在準備2Q27訂單",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777408_UGO5DX7VLVHNC8981G7MD",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "中研院布局埃世代光電　二維材料雷射邁向電驅動",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777375_1CF2KOM488T3CW4ZF4E6W",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "Archer整合波音三大資產　電動空中計程車瞄準洛杉磯奧運",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777281_QA617UV09BY9XG00YMIUP",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "三一東林轉骨喊2027「AI元年」　頂級改裝車跨足AI算力",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777393_I9N2LNC9LFJSTB2DW0IM0",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "SK海力士布局PCIe 6.0企業級SSD　預計2H27量產",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777468_YYA58QLN5I3D439LER4Y8",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "光學三雄11月營收受三重夾擊　2027期待AI光通訊放閃",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777380_JN729NPY9CGEYELDNHD3O",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "美國掌全球7成算力　Hugging Face CEO：基建瓶頸恐讓中國追近",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777391_PAD22OMTLOE8WT0UIIUNT",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "NVIDIA搬出豐田皮卡自清　AI晶片賣出後「客戶的客戶」誰負責？",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777406_27B3CKC81YYU4D5M9V9QX",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "兄弟登山　Tesla、SpaceX各自推進Elon Musk的AI帝國",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777371_SBC4TLLN6QH4QV2621NTB",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "戴爾：傳統加密法不堪一擊　企業需立刻轉向PQC",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777412_KWY34CE72FM80D1Y1IEJI",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "旭暉賣廠處分利益1Q27落袋OLED遮罩退場　新品拚營運",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777421_CHE3PSX23XPPD902S1Z44",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "美國要求盟友跟進晶片管制　議員批黃仁勳立場成阻力",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777423_JNZ3CQ4H3AYLU72DVKHLH",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "拓展車用客群　三星傳向現代汽車提議ADAS晶片轉向2奈米",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777364_EP94IVHM5KC5HO5BM6J60",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "台塑看好春節後石化買氣　PVC供給收緊可望支撐價格",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777426_UDI31VIV3Y90G25PS7Q2V",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "美國空軍加速MQ-9接替計畫　Anduril、Shield AI等競逐低成本無人機商機",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777363_N7121P3H7QW28R2AP5TVX",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "【動物農莊】NAND不只比產能　三星靠eSSD拉開與長存距離",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777138_JKI0VQFU4DYR3B7ML5KJY",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "NVIDIA法務長揭黃仁勳盤算　不讓華為搶攻東南亞",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777453_AKQ3AJH96YY6IN2VL1WVP",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "希華搶攻1.6T光通訊商機　斥資2億元擴增產能、力拚3Q27發酵",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777425_HGK3JBXF3DRXQP46KAZTK",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "NVIDIA不自行切斷阿里巴巴交易　要求美方明確表態",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777464_E3W3B5GG74QVPZ3IUBSBY",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "SK海力士NAND產能恐遭長存超車　高附加價值策略能否守住優勢？",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777441_RSV3JHQS5NJIZT04RJHG3",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "聯嘉墨西哥廠擴至12條SMT產線　新廠2H27望單月轉盈",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777418_7L83BS5Y28ZU0Q7OKYZUG",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "超微中國曝險不同於NVIDIA　中港22%營收多屬非管制PC、遊戲業務",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777390_SVM2CD6TLLE2L9LL4NO2X",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "美歐車齡創高「以修代換」當道　東陽：AM旺季需求升溫",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777392_61R2QLZQLOANO61734UFT",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "評析：「分拆NVIDIA」引出川普舊論　反壟斷論述再成黃仁勳原罪",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777321_PSP2WCQI3X39U9061Y3K9",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "iPhone愈貴愈搶手？　10月在中國市佔近30%",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777411_J745Z5DX0WNJNC2SQ86QW",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "日本5大企業聯手　拚2027年將廢太陽能板變建築玻璃",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777366_Q904RM2B5SZY1S7N8ON1F",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "Tesla保中國市場、SpaceX守國防定位　Terafab決定下一步走向",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777388_CYR296RM95FCZR7L1JHLY",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "三星晶圓代工恐再虧1年　內部訂單與先進製程良率左右轉盈進程",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777384_B7Y41G8W774TPI59FVBC4",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "美商務部長指台積電與政府綁一起　吳誠文：無政府協助母廠經營不易",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777378_EPR4L5QZ67P5NL9RNBBN5",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "恩智浦：資安是打進AI資料中心的門票　PQC從選項變「必要」",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777434_14K51CR92M6YW35L9KQ0A",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "澳洲資料中心接連受阻　伯斯CDC開發案遭否決",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777288_S5A16XXS9KD2BE7PJJ12Y",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "【漫圖秒懂】國安系統立即盤點升級　NSA示警加速PQC轉型",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777280_FSN34WCC7AP4NN10H4VQB",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "MiniMax導入中製SSD降低HBM依賴　開源MFlashKV降成本、增吞吐量",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777357_I1G4O71I4O7BXR82OHLEG",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "科技1分鐘：中國軍用人形機器人「大聖」（Dasheng）",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777431_R1054H3C2SI8M62XFYQ14",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "AI之外汽車、工業齊搶晶片　恩智浦自有產能對抗交期拉長",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777443_5365JEY33MVIJ3487CA69",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "【Amy & Dr. Chip】中國大型艦艇建造多線並進　遠洋戰力擴張牽動印太格局",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777381_QZD2UOTA940MTZ09LU5DR",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "AI時代下的團隊重塑：第八版專案管理聖經PMBoK未說的故事",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777270_1NK3Y6AO6YHLBG1V34IN7",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "電網擴容不只靠增建線路　歐美導入感測器與軟體解瓶頸",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777263_HQO312PT5YOUK94DCMR3N",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "中國軍用人形機器人「大聖」登場　異質無人平台協同成焦點",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777386_UAA49LBU73Y0H17SSRQAP",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "補齊門到門運輸最後一哩路　Uber、Uber Eats攜手華航打通百萬會員生態",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777419_AV63ZR732LSJ3Z8RIPTL6",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "【漫圖秒懂】黃仁勳餘波盪漾　NVIDIA提前全力搶救人才庫",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777308_U1E2WC4K1HTD7K7PMXA4Z",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "MiniMax大模型押注全國產SSD　長江存儲、華為等供應來源受矚",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777361_WPN4I0SD5WOMKF2TCG0QM",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "中國電池廠海外擴張　南韓電池三雄市佔失守",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777147_JOW0M4OZ5HLDUB6UEKUEH",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "立碁三大引擎衝刺2027成長　高速光模組下半年貢獻營收",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777409_35J3MPVU1CWJ8C8PYQRSW",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "AirTrunk砸3兆日圓擴建日本AI資料中心　容量將衝1.4GW",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777351_H5M2Q44B609Z5N0AELFTD",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "AI晶片遲早上太空　台灣發展抗輻射技術提前部署",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777376_H2G4XQX66XF9C47WQI5H6",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "2027年手機市場持續疲軟　神腦國際3招救市",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777410_NEC3UOOT2VF2UFL9GFPJE",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "軍用撐規模、商用拚成長　無人機產業走向模組化與垂直整合",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777430_W0N38QAP4PQF0ULG7C19M",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "台灣無人機出口首破百億大關　沙國超越美國對台採購大增",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777414_GAK5BG9Z0EJJU15FSRIC2",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "【科技早餐】中企估使用東南亞六成算力！中國摩爾線程完成 2 萬張 GPU 交付",
+      "url": "https://techorange.com/2026/12/09/china-ai-compute-southeast-asia-moore-threads/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "AI 代理需要一副眼鏡？高通看好智慧眼鏡成下一個爆款！提供一站式晶片與白牌方案，助眼鏡品牌快速入局",
+      "url": "https://techorange.com/2026/12/08/qualcomm-smart-glasses-chip-strategy/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+      "tier": 2,
+      "seen_count": 1
+    }
+  ],
+  "no_signal": true
+}

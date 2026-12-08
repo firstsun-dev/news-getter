@@ -1,0 +1,32 @@
+{
+  "category": "AI",
+  "timestamp": "2026-12-08_23-25",
+  "stories": [],
+  "watchlist": [
+    {
+      "title": "Real-time AI avatar has a Shaq-sized moment",
+      "url": "https://therundownai.beehiiv.com/p/real-time-ai-avatar-has-a-shaq-sized-moment",
+      "tier": 3,
+      "seen_count": 1
+    },
+    {
+      "title": "I dunno why I make some things",
+      "url": "https://www.bensbites.com/p/i-dunno-why-i-make-some-things",
+      "tier": 3,
+      "seen_count": 1
+    },
+    {
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "tier": 1,
+      "seen_count": 1
+    },
+    {
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "url": "https://huggingface.co/blog/allenai/specter3",
+      "tier": 1,
+      "seen_count": 1
+    }
+  ],
+  "no_signal": true
+}
