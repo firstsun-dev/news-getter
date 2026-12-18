@@ -1,628 +1,461 @@
 {
   "meta": {
-    "timestamp": "2026-12-16 20-57",
-    "generated": "2026-12-16 21:05 UTC",
+    "timestamp": "2026-12-18 04-54",
+    "generated": "2026-12-18 05:04 UTC",
     "deep_count": 0,
-    "watch_count": 254,
-    "cat_count": 9
+    "watch_count": 242,
+    "cat_count": 8
   },
   "categories": [
     {
       "name": "AI",
       "anchor": "AI",
-      "archive_url": "./history/2026-12-16_20-57/index.html#AI",
+      "archive_url": "./history/2026-12-18_04-54/index.html#AI",
       "stories": [],
       "watchlist": [
         {
-          "title": "Google gives music its own Nano Banana",
-          "url": "https://therundownai.beehiiv.com/p/google-gives-music-its-own-nano-banana",
-          "tier": 3,
+          "title": "Global post-election report",
+          "url": "https://openai.com/index/global-post-election-report",
+          "tier": 1,
           "seen_count": 1
         },
         {
-          "title": "Hugging Face Memo Series",
-          "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+          "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+          "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+          "tier": 1,
+          "seen_count": 1
+        },
+        {
+          "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+          "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+          "tier": 1,
+          "seen_count": 1
+        },
+        {
+          "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+          "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
           "tier": 1,
           "seen_count": 1
         }
       ],
       "no_signal": true,
       "deep_count": 0,
-      "watch_count": 2
-    },
-    {
-      "name": "Economics",
-      "anchor": "Economics",
-      "archive_url": "./history/2026-12-16_20-57/index.html#Economics",
-      "stories": [],
-      "watchlist": [
-        {
-          "title": "How the Grinch stole China’s consumer spending",
-          "url": "https://www.economist.com/finance-and-economics/2026/12/16/how-the-grinch-stole-chinas-consumer-spending",
-          "tier": 2,
-          "seen_count": 1
-        }
-      ],
-      "no_signal": true,
-      "deep_count": 0,
-      "watch_count": 1
+      "watch_count": 4
     },
     {
       "name": "Finance",
       "anchor": "Finance",
-      "archive_url": "./history/2026-12-16_20-57/index.html#Finance",
+      "archive_url": "./history/2026-12-18_04-54/index.html#Finance",
       "stories": [],
       "watchlist": [
         {
-          "title": "US business inventories jump in October",
-          "url": "https://www.investing.com/news/economic-indicators/us-business-inventories-jump-in-october-5090586",
+          "title": "Cyberattacks cloud decline in US weekly jobless claims back to more than 57-year lows",
+          "url": "https://www.investing.com/news/economic-indicators/us-weekly-jobless-claims-back-at-more-than-57year-lows-5093190",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "Lower gasoline prices curb US retail sales, but consumer spending remains resilient",
-          "url": "https://www.investing.com/news/economic-indicators/us-retail-sales-unchanged-in-november-as-expected-5090182",
+          "title": "New Zealand consumer confidence falls back below optimism threshold in December",
+          "url": "https://www.investing.com/news/economic-indicators/new-zealand-consumer-confidence-falls-back-below-optimism-threshold-in-december-5093491",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "Crude oil inventories drop sharply, defying forecasts",
-          "url": "https://www.investing.com/news/economic-indicators/crude-oil-inventories-drop-sharply-defying-forecasts-93CH-5090510",
+          "title": "Japan’s core inflation accelerates in Nov, reinforcing BOJ rate hike",
+          "url": "https://www.investing.com/news/economic-indicators/japans-core-inflation-accelerates-in-nov-reinforcing-boj-rate-hike-5093939",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "Business Inventories Steady, Matching Forecasts and Previous Levels",
-          "url": "https://www.investing.com/news/economic-indicators/business-inventories-steady-matching-forecasts-and-previous-levels-93CH-5090440",
+          "title": "US pending home sales fall to record low in November",
+          "url": "https://www.investing.com/news/economic-indicators/us-pending-home-sales-fall-to-record-low-in-november-5093193",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "U.S. Services PMI Falls Short of Forecast Amid Slower Growth",
-          "url": "https://www.investing.com/news/economic-indicators/us-services-pmi-falls-short-of-forecast-amid-slower-growth-93CH-5090397",
+          "title": "Natural gas storage sees unexpected decline, impacting market dynamics",
+          "url": "https://www.investing.com/news/economic-indicators/natural-gas-storage-sees-unexpected-decline-impacting-market-dynamics-93CH-5093065",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "Manufacturing PMI falls short of expectations, hints at economic slowdown",
-          "url": "https://www.investing.com/news/economic-indicators/manufacturing-pmi-falls-short-of-expectations-hints-at-economic-slowdown-93CH-5090390",
+          "title": "Pending home sales dip, missing forecasts and previous levels",
+          "url": "https://www.investing.com/news/economic-indicators/pending-home-sales-dip-missing-forecasts-and-previous-levels-93CH-5093008",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "Industrial Production Declines, Misses Expectations",
-          "url": "https://www.investing.com/news/economic-indicators/industrial-production-declines-misses-expectations-93CH-5090263",
+          "title": "US import prices unexpectedly rise in November",
+          "url": "https://www.investing.com/news/economic-indicators/us-import-prices-unexpectedly-rise-in-november-5092822",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "Euro zone growth slows to six-month low in December but new orders and confidence improve, PMI shows",
-          "url": "https://www.investing.com/news/economic-indicators/euro-zone-growth-slows-to-sixmonth-low-in-december-but-new-orders-confidence-improve-pmi-shows-5089289",
+          "title": "Oil heads for 5% weekly gain as Middle East tanker attacks reboot risk premium",
+          "url": "https://www.investing.com/news/commodities-news/oil-slips-but-middle-east-tanker-attacks-reboot-risk-premium-5094046",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "U.S. retail sales unchanged in November amid lower gasoline costs",
-          "url": "https://www.investing.com/news/economic-indicators/us-retail-sales-unchanged-in-november-5090131",
+          "title": "US single-family housing starts dive to 6-1/2-year low in November",
+          "url": "https://www.investing.com/news/economic-indicators/us-singlefamily-housing-starts-dive-to-612year-low-in-november-5092963",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "China enters 2027 with upper hand as US trade tensions rumble on",
-          "url": "https://www.investing.com/news/economic-indicators/analysischina-enters-2027-with-upper-hand-as-us-trade-tensions-rumble-on-5088993",
+          "title": "Shipping costs to stay elevated until Mideast conflict ends, Goldman Sachs says",
+          "url": "https://www.investing.com/news/commodities-news/shipping-costs-to-stay-elevated-until-mideast-conflict-ends-goldman-sachs-says-5094139",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks",
-          "url": "https://www.investing.com/news/commodities-news/oil-prices-edge-higher-on-us-inventory-draw-5088737",
+          "title": "Oil steady after two-day rally as Iran tanker attacks threaten supply",
+          "url": "https://www.investing.com/news/commodities-news/oil-steady-after-twoday-rally-as-iran-tanker-attacks-threaten-supply-5094053",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "USDA’s $8 billion diesel aid for farmers to come in February, farm chief says",
-          "url": "https://www.investing.com/news/commodities-news/usdas-8-billion-diesel-aid-for-farmers-to-come-in-february-farm-chief-says-5090716",
+          "title": "Gold prices hold gains as dollar rally stalls, tech stocks revive risk appetite",
+          "url": "https://www.investing.com/news/commodities-news/gold-prices-hold-gains-as-dollar-rally-stalls-tech-stocks-revive-risk-appetite-5094025",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "Gold prices drop amid firmer dollar, Fed rate hike expectations",
-          "url": "https://www.investing.com/news/commodities-news/gold-prices-slip-as-dollar-strengthens-on-fed-hike-expectations-5088837",
+          "title": "Oil gains nearly 4%, settles at highest level in a week amid surge in ship attacks",
+          "url": "https://www.investing.com/news/commodities-news/oil-extends-climb-on-iran-shipping-attacks-surprise-us-inventory-draw-5091350",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "Gold vs silver 2027 outlook: Two different bets on the rebound",
-          "url": "https://www.investing.com/news/commodities-news/gold-vs-silver-2027-outlook-two-different-bets-on-the-rebound-93CH-5090210",
+          "title": "US in early talks to send oil to China for refining, energy secretary says",
+          "url": "https://www.investing.com/news/commodities-news/us-in-early-talks-to-send-oil-to-china-for-refining-energy-secretary-says-5093380",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "Are central banks about to turn net gold sellers? UBS answers",
-          "url": "https://www.investing.com/news/commodities-news/are-central-banks-about-to-turn-net-gold-sellers-ubs-answers-5089860",
+          "title": "Gold rises, futures climb over 2% amid weaker dollar and tech-powered equity rally",
+          "url": "https://www.investing.com/news/commodities-news/gold-edges-higher-but-stronger-dollar-and-fed-hike-bets-limit-upside-5091443",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "Oil advances as supply threats offset signs of recovery in Persian Gulf flows",
-          "url": "https://www.investing.com/news/commodities-news/oil-holds-near-4mth-lows-amid-supply-glut-concerns-us-inventory-in-focus-5088736",
+          "title": "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns",
+          "url": "https://www.investing.com/news/commodities-news/oil-prices-rise-as-middle-east-tanker-attacks-revive-supply-concerns-5091414",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "Morning Bid: Nvidia halved",
-          "url": "https://www.investing.com/news/commodities-news/morning-bid-nvidia-halved-5089600",
+          "title": "Russia says holiday ceasefires with Ukraine will extend to Black Sea",
+          "url": "https://www.investing.com/news/commodities-news/russia-says-holiday-ceasefires-with-ukraine-will-extend-to-black-sea-5093344",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "South Korea’s Lee, Trump to hold summit at Mar-a-Lago on Friday",
-          "url": "https://www.investing.com/news/commodities-news/south-koreas-lee-trump-to-hold-summit-at-maralago-on-friday-5089070",
+          "title": "Copper rebounds from one-year low on supply fears",
+          "url": "https://www.investing.com/news/commodities-news/copper-rebounds-from-oneyear-low-on-supply-fears-93CH-5093316",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "European gas slides over 2% on LNG flood and milder weather",
-          "url": "https://www.investing.com/news/commodities-news/european-gas-slides-over-2-on-lng-flood-and-milder-weather-5089352",
+          "title": "Chinese IPO applications plummet 94% in second half",
+          "url": "https://www.ft.com/content/ff0b6d85-e0b6-4619-a2f8-8f333c016b0e?syn-25a6b1a6=1",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "Are precious metals poised for another rally? BTIG points to two key signals",
-          "url": "https://www.investing.com/news/commodities-news/are-precious-metals-poised-for-another-rally-btig-points-to-two-key-signals-5089138",
+          "title": "FirstFT: Nasdaq soars as AI optimism returns",
+          "url": "https://www.ft.com/content/e1ec8814-a5fd-4137-a4f8-8ed94122995c?syn-25a6b1a6=1",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "US extends $5bn loan to geothermal group with ties to energy secretary",
-          "url": "https://www.ft.com/content/616c28ce-1be7-4025-b94b-0d6db58806f3?syn-25a6b1a6=1",
-          "tier": 2,
-          "seen_count": 1
-        },
-        {
-          "title": "MPs slam UK regulator over botched car finance compensation scheme",
-          "url": "https://www.ft.com/content/ee5c6850-960d-42cf-b707-841f8193a38d?syn-25a6b1a6=1",
-          "tier": 2,
-          "seen_count": 1
-        },
-        {
-          "title": "Thank you for playing the markets",
-          "url": "https://www.ft.com/content/b8f7bc77-c2f0-425c-aec0-b6eee2deb73a",
-          "tier": 2,
-          "seen_count": 1
-        },
-        {
-          "title": "US ‘debanking’ probe alleges political bias but finds no legal violations",
-          "url": "https://www.ft.com/content/b5c2cded-f5ce-4ff4-a9eb-906b76d774f8?syn-25a6b1a6=1",
-          "tier": 2,
-          "seen_count": 1
-        },
-        {
-          "title": "UK investment trusts undergo biggest manager shake-up on record",
-          "url": "https://www.ft.com/content/a389dd25-d941-4364-a59f-eba95516337a?syn-25a6b1a6=1",
-          "tier": 2,
-          "seen_count": 1
-        },
-        {
-          "title": "Pound sinks after inflation data casts doubt on extent of rate rises",
-          "url": "https://www.ft.com/content/555446e9-b171-45e0-9788-4eaa1b84a55e?syn-25a6b1a6=1",
-          "tier": 2,
-          "seen_count": 1
-        },
-        {
-          "title": "Iran steps up attacks on tankers around Strait of Hormuz to squeeze oil trade",
-          "url": "https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6?syn-25a6b1a6=1",
-          "tier": 2,
-          "seen_count": 1
-        },
-        {
-          "title": "Top Fed official warns of threat to financial stability from AI boom",
-          "url": "https://www.ft.com/content/23ab4256-96d2-4321-b0ef-de661412e14e?syn-25a6b1a6=1",
-          "tier": 2,
-          "seen_count": 1
-        },
-        {
-          "title": "Nvidia stock halves from October’s record high",
-          "url": "https://www.ft.com/content/99631668-7f06-4f27-bd8b-0abb12a5d867?syn-25a6b1a6=1",
-          "tier": 2,
-          "seen_count": 1
-        },
-        {
-          "title": "The world should tell China to strengthen its currency",
-          "url": "https://www.ft.com/content/805a508b-e611-4828-8f6d-f88eb74dea27",
-          "tier": 2,
-          "seen_count": 1
-        },
-        {
-          "title": "A little Christmas cheer for stocks",
-          "url": "https://www.ft.com/content/23b80ef5-7937-4d0b-bc19-03f0ff35d9ab?syn-25a6b1a6=1",
+          "title": "Nasdaq soars as traders pivot back into AI stocks in late-year rally",
+          "url": "https://www.ft.com/content/ad0b0a5c-df5c-404d-94d9-3af2a0d99584?syn-25a6b1a6=1",
           "tier": 2,
           "seen_count": 1
         }
       ],
       "no_signal": true,
       "deep_count": 0,
-      "watch_count": 31
+      "watch_count": 21
     },
     {
       "name": "Global",
       "anchor": "Global",
-      "archive_url": "./history/2026-12-16_20-57/index.html#Global",
+      "archive_url": "./history/2026-12-18_04-54/index.html#Global",
       "stories": [],
       "watchlist": [
         {
-          "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-          "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+          "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+          "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-          "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+          "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+          "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-          "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+          "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+          "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
-          "url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
+          "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+          "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
-          "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
+          "title": "Five countries first to receive cash from UN loss and damage climate fund",
+          "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
-          "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+          "title": "At least 13 killed by mudslide in Peruvian Andes",
+          "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "Florida couple charged after pet raccoon kills baby at nursery",
-          "url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
+          "title": "Sicily to offer €500 a month to stop young people leaving",
+          "url": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
-          "url": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro?at_medium=RSS&at_campaign=rss",
+          "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
+          "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
-          "url": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo?at_medium=RSS&at_campaign=rss",
+          "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+          "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
-          "url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
+          "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
+          "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "Ex-Goldman Sachs banker jailed for 10 years in US for bribing Ghanaian officials",
-          "url": "https://www.bbc.co.uk/news/articles/c9rkgy38xz4ko?at_medium=RSS&at_campaign=rss",
+          "title": "Nigeria hit by nationwide blackouts after power grid collapse",
+          "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-          "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+          "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
+          "url": "https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&at_campaign=rss",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
-          "url": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
+          "title": "Amazon versus Walmart – the race for faster delivery",
+          "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "'Agonising wait' for families of miners trapped in India's West Bengal",
-          "url": "https://www.bbc.co.uk/news/videos/ck7v2pg5jyq3o?at_medium=RSS&at_campaign=rss",
+          "title": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
+          "url": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
-          "url": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&at_campaign=rss",
+          "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
+          "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "Which U.S. Religious Groups Tend to Have the Most Children?",
-          "url": "https://www.pewresearch.org/newsletter/religion-weekly/weekly-religion-update-dec-16-2026/",
-          "tier": 1,
-          "seen_count": 1
-        },
-        {
-          "title": "The ‘Religious Left’: A Look at Religion Among Democrats",
-          "url": "https://www.pewresearch.org/short-reads/2026/12/16/the-religious-left-a-look-at-religion-among-democrats/",
-          "tier": 1,
+          "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+          "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
+          "tier": 2,
           "seen_count": 1
         }
       ],
       "no_signal": true,
       "deep_count": 0,
-      "watch_count": 17
+      "watch_count": 16
     },
     {
       "name": "Investments",
       "anchor": "Investments",
-      "archive_url": "./history/2026-12-16_20-57/index.html#Investments",
+      "archive_url": "./history/2026-12-18_04-54/index.html#Investments",
       "stories": [],
       "watchlist": [
         {
-          "title": "Berkshire Hathaway (BRK.A) Collected A $212 Million Dividend From A Core Holding - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNjhZV01tekw1cFpwQkIwTkMyVnVpTEZLQ1kxZ045YXh0R1UxUHNQM0dueHg4MTBRdURIelBESlZzMEpnUEM2T0g0Z09lZFZwTFdJQVVoVFdMZ2cyZDBXX0ZHalY3djRJbmREcGZaSFRKeTJlNmdKMzFyZnFUNExGa0liTS1XUnBuajRDaGI5MVlPZldtZUljdjdiV3FSWFlMa1pN?oc=5",
+          "title": "Bill Ackman Says Warren Buffett Took on 'Disadvantages' with Berkshire Hathaway but Gained Value Through ‘Permanency’ - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPM0FYdkpNZ2UwZWdQZUhSVlpLdDJ4UDBodXF1VlVyc3ZwUUhBV3N0ODRYblFiVmRMNHh0WHNvb0YzS3c3eTZxdTJaLVEtaG1XVWZWV0FHSi1fSFdTSVJyMWNHakdVdEtCWGN2cXNla0c3WFQzTENaTW83emZ3b3BXa08zcFZRb0N3NE16TnpKQURkVTNDUXEySEwxYWo?oc=5",
           "tier": 4,
           "seen_count": 1
         },
         {
-          "title": "Billionaire Warren Stephens’ Stephens Inc. Reported a $9.1 Billion 13F Portfolio Across 1,319 Positions, With Apple on Top - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaXZXYWlmbXlVWkxEeENNdUtqeFpLNDRXMzlkZGNvUXYxbzZzSTE2MEVHeENETVNYX3hPZUstUVZGQV9vQ00yOVlJYU5TeEhGMUk3eFJYX0puZG1JRFdFVFZBUTd0RWk3MEVuOWRnSG5YN0RsVzRkd1ZmRm1aOGhjc0JQd2Q4M1JhME96dXRrb3c5Z2tocFhOT01nRTIwVVhvdVNYbjN5QmU?oc=5",
+          "title": "Warren Buffett's Berkshire Once Owned AbbVie, Bristol Myers Squibb, and UnitedHealth. Here's the One Most Worth Buying Today. - The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOX01VTy13QUhjTF9WWDhvRk1DSG9TTF9lMWgzbWs2aWZSVndQOVpmdDNZNGhodlZHWnRXR09MOGJUZ2tDZUIzMWZQYTFKV1lWTXpDZnNMZmphY3lLeXZ0S2I5Q3JLNkFybGFWdW51MG1ScW1aM3hXeVpKNWg2S3NfR1ZDSjVkNTNsanNTODNMVE1KNmxnZDBJbTJ5TnNXRHA1Z2V0TVppclg3ZjA2elBXV1Jiak9JajhDU2llQnl6MkVxUWh0ZjdKZ3E3QzZUOE5lVVBJWE83ZDdPZ1MwZGJLUWdpNGVkV1JCLXdkMnprdlNrZ2VZXzdV?oc=5",
           "tier": 4,
           "seen_count": 1
         },
         {
-          "title": "The scandal that ‘shook Warren to his core’ — and why Buffett passed on Nvidia, according to longtime Berkshire insider Todd Combs - MarketWatch",
-          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPdTAzVUJ1ekZZZFVKZjEzWWFzZFNDdGdwSFJxY0RBWUNJQ0hUaUNhNnVCSU1GV0RMbHBSZWptOUJlQmo2N3p6RnM5T0pISHR0OXRxS2daYXVBTVF3UUVtb2ZIeE1Xc051YTNMRmJBSXJxMnEwV1UyaE5nNHVGWTcxeXRGTVdDTGdONU94dlczQ0dNRk9HS0s1NHc2Z3JlbDhtWVVwMExiSjVyWFhVWlM3ZnRMM1ZXUjhmUVBhb194SjNXaVp6QnpUa05nZlF6TXA4RnJudmd2LXdwdEl2SnRSb0tqa0Q0cHkwN3NzN2Jqc21acmEwbDNOS0xnSmU?oc=5",
+          "title": "Michael Burry Shares the Warren Buffett Letters That Shaped His Early Career: ‘Keys to Camelot’ - Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVlVIS2RfeXhTU2lZdGFnYnhNMVh2cGU5Wnc5QjFrVFUwUlVXZC1WZHJ5OGkzeUZQSkNlWU9aR2kzWmJrSmZscXBOSTdSbEtQTl9DUldodHdMaWhfckZuYklJSGpVOUtHaWprcTJSQ1VwNkRUX19sa3BVbkJ0OGs0UktBZ2hNYUlqcVdiUzZDNXVpUGs3MWdzUlFsT0NWakJfUzVBSTd6bVdCSjFyOUJRM0h6bmE5enFTMXRLc2RremlYSWdLZ3BMNE41UkhvZw?oc=5",
           "tier": 4,
           "seen_count": 1
         },
         {
-          "title": "Coca-Cola Is Up 35% in 2026. Now Berkshire’s Chairman Is Back on Its Board - TIKR.com",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNW1yNWFJMVk3TG4wTUR1d3Z2bkR1ZUtRSkl2dElreXJneUdFaXprNGJaTHNSQlJ3V0pXTG9GVGlhSEVUanJZaExZN0pmRWxUeVNiZmhuSjB1OGRNY0F0dnZscFZRdmpFZDJNRlpreDZyVThTSlBiS2RjVDhDbnlWUDJZeERhU3NzbW1EYWxlT3k1RHphQlhPdjJyMnUwVUhnR2x5c0lpVFJ0OGcwcElnU19fM2lnYTN4bC05MkFNeHp1YUwzcmZnZVVEQ2JsTGtzZ2VuTA?oc=5",
+          "title": "Berkshire Hathaway HomeServices EWM Realty Announces South Florida Launch of OnePoint - citybiz",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQjFaR21uVmRnWmxaUUhPQVpzdXZNWkFYQ3NRd1lVaDJYbFJXT3h1OXdrMkZLdVgwd2Vzcm5hZXpVRTZrQm1iWXU0Qzd6ek1TeHR3dWFBcjV4cFZ6QldMaDl5WXdhWVlzbE56cVdCbTRfSWQ0RklZM05aMy1BRXR5Q21oVHFFY1dlMTJNMGNXSm9BcXhpYWVvakl5a2hfcWgzVm5qSEw5RV9tdGFpak9HZld1MDBSWjFCWHVTekEwZUdUQQ?oc=5",
           "tier": 4,
           "seen_count": 1
         },
         {
-          "title": "Ackman Studies Buffett's Playbook, Aims for a 'Modern Berkshire Hathaway' - Howard Hughes Holdings (NYSE - Benzinga",
-          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPeUJuWXdsUm95cVFvVGk2UWUtN3hIbFpzaTZrZ0QyUWY5MHFsNUlCdzlSMHhPS0J2UWVUT2FCTC1PWENuYUxKeXQ0SWpRNjRsdk9uS0JSc1QxY0RzUDdKVUxHNXhaNVNRd1JnMGl2TjQtOG5laG5TdjUxMXI2eE55NHphb1MySzZxSGlYNnhRYnhMSDVXVVQwTk1mTmdTaGNEb3hfVEtXYnBuenpWZmZUdV9ZM2tfaEdObEg3QVNNTmVQRmtwSDBSWFFtaklPMklvOE9SS2RtVjlDamc4MV82RlotU1pwUm1rbnhjQVJac1NXQkFLc0RNam03VTR3TEZuV0x2Zl9KRENpQQ?oc=5",
+          "title": "Berkshire Hathaway (BRK.A) Stock Still Looks Undervalued After Its 88% Five Year Run - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNY3lrZk1NWXRCSlFQalBnTU0zbmFaa1ROR1ZGbzA3XzMzYjVrc1N5a3VpSTEydkROWnA4RHZHN3VZWGQ5X3N6YnpKSHBhbWp4N05HNTd1WDUzS0ZiWmxTa1BweVo5dnJfajFRWUtmdlJfVlB0aTNqTnB2Z09RNmt6aWJTVXhvT1dEMkVmTV81LW5qV1FDMlBVYW9qV0V2VFZM?oc=5",
           "tier": 4,
           "seen_count": 1
         },
         {
-          "title": "Is Berkshire Hathaway Still a Better Buy Than an S&P 500 Index Fund for 2027? - The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLVJPOHI0UkhUMW9PaXB3aXlILU81X0U0eUFsand0d0VnWFdaSXJkVC1pVXVrR1F5U2JNbnZBcHRDLW1FVElXZk5SaGRBcHJLck5UanNMWTVXSFd4OUhtM3lMRjhoTkJxcTVwazl4NHQyWjNhOUxZb29IR0FoT3FlVVNKdktEM00weXQ1Uk53Z09yMEp0SF9keHZhZ25CbkNRVld4b0l3VWMtN3VINjdwZGdjWWlvbU5ybnY4T0tOaHg?oc=5",
+          "title": "How a Top CNBC Anchor Wound Up in Warren Buffett’s Will - WSJ",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQkZpMFVUMWNqNWRidXUzTmtKcmdCeWlPZ1NoNGVwZ1V4elhHUG5PVGF2bkpfLW9wOVpzekZkYnlsZ1RoUTAtNjA3VzRqdFRUNG9ITndDOERkNEJ1ZnRScDhZZkpqcGxlbEwyeVhkaGk1MEctVXdnOHlic2N3NGlKQzRQM0R1QkUtT1F4QWFxbUQybjBEM0hKNlVkUmRqamc?oc=5",
           "tier": 4,
           "seen_count": 1
         },
         {
-          "title": "Berkshire Hathaway Held These Energy and Materials Dividend Stocks. How Safe Are the Checks? - 24/7 Wall St.",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNU0dHdjIwSXluTjF3eDJZdkdBWVdMNjhBd3h1aWlicm1yblZVWnNHODN5U0NWRDZZMWtRQnJoOEdKVEt3QlJyR2xYa3loem9oT1NTdXpxMkpndzdCaUpHdHZ1b2RBQjJ2N245eWhwTUVBSElIXzhqUGVZaDBhQWhrdmpEa3dTYjAtdGp5bmlGamo0MXB2SThlOUNKNVRTd2dzNU8ycFlNeFhhTVBseHZGSEQxTW5XZmZOZGNybURMWk40VHBpNnZyVlJBRnJSaVk?oc=5",
+          "title": "How Investors Are Reacting To Berkshire Hathaway (BRK.A) Buybacks And New Deals - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQXhPRFFqdlJoMElKQk1JQWF0U2ZJRnowUVpkTllIczZqMEZVS1AzcXhsbnpwUkktVjMzRklTUnVGY05DTnFMUnU0WjR3TDNiaENMM1VfTWVzYXBZZVhKQ3lkRVJlb096aG8xa05rWTEtZFZRc05OdzRqMGxwOVdOekFnMUhkb3lhbkxETXRpSDZ4bFBzUkpxQ1NSWEVWU2ZNNGUzaTJYOXpzdw?oc=5",
           "tier": 4,
           "seen_count": 1
         },
         {
-          "title": "Berkshire Hathaway Stock Hit Record Highs During the AI Sell-Off. Is It a Buy for 2027? - The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZzdZVG1PN3NSZTBIRk5jTG5jMERNbXg5YXNZbmxVLWllUEtUSnd4enV0U2RJVjg5eVktSkJKQmxkbjFHcGZQRldFN3R0Z2NSSG03UWhoSUJ1aGlTMDRtZzZxNU5jRjFHNVBQQV9LdmR2Z3V6YUNOcWlGR0h4LW9zUmRrei02UmxOb1dLUkU1WkljeWFOeG52aXhiYlNDdEpZYjJZc1pIdERrWHh6UHVrc2JpWTZUWVZCRnQ0cHozazZSbnFJYVE?oc=5",
+          "title": "Warren Buffett Held American Express Stock for Decades. Is It a Buy at Its Lowest Price Since June 2025? - The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPaWtyR0o4ZnBDcmU0a2JHd1hlbFNTS1dhdktGMTVSX1JybVpOMTBGZDJDdmloczlEOVhpNWtEMU9heE5ocGVxMXVIQ20yS3NxYlk1bGNIWllIc2ZMNUhSV1A5REZzOTBQN09yVHk0RXRZT3dKSThIa0stOUo0U2lEWUp3aTZENXRBbUJvcTNwMlFLTDN1VGZxUXpTcWhwM1QteVJ2VWRuTVpkTU5nUm5ySzJGRlVCV1EzWFpYd1dWTDVWdTRKSXlPUjk4eDlWd3V0VU1zdllMbjZ6RDVjaFE?oc=5",
           "tier": 4,
           "seen_count": 1
         },
         {
-          "title": "Is Berkshire Hathaway Still a Better Buy Than an S&P 500 Index Fund for 2027? - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVXV3VHlnR1ktem9EektKaDd5Q19zRnJIcW01bG1xVWdZTkpsQXllNDMwSGtBN21DaEVqbmNHaS1iaDlZbHFHSms4NUxkNEVfdTgtS2hQd1NfUzVYeUVVY1N3V3VvTmpxcUVSYVFQeENOeHZ4dWMzQmRiNGJZUXlGcEFPbGowX3RlVERTVkJnX0JQYUZLNzZDOEt6YXJOZU9Vdnc?oc=5",
+          "title": "Berkshire (BRK.B) Could Be 2027’s Biggest Rate Hike Winner - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVGZZRHZNNWFVVkg2cW9tVGxkcE5za2trZy1lY3UxRllqdm1Oc1pYZG9yLVhKN0U5b3NGME8wMkNQZmZDYkZ2bUJYNjBLM3lBbU94elkybEZaVEpfRGpYVWJSQmRUdmtZekk2YVlRNjYtZ05Wclg5NjRwNWRnejZGcEkxRFhUaUY1eHhrblNVNS1nanJlWnc?oc=5",
           "tier": 4,
           "seen_count": 1
         },
         {
-          "title": "Berkshire Hathaway Owns No Drug Stocks. Here's the One Greg Abel Should Buy. - The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbFotdHVkOFRCcjc4SEloNVhtOXRUN2g1UnJhYUdIWm1xZ3h4cEJuM3FwZGUxcUo2dEVod0NQTGtVRTduN3k1bFRQTEFad3YtZTdTZWI1emJHMEpfVF9reGVjVTZzMUUzT3VURHdkc0VkOEZadmdhWUJHYkRmbkhIRlQ5Y2daSmRMamg2T0F5eE1leFlKbWxjR2U5SzNhTWlHRGtTb1JkZ1pvZlBlQlhiOTFldGxobFk?oc=5",
+          "title": "VistaShares Launches BERK ETF Offering Fee-Free Access to Berkshire Hathaway’s Top Equity Holdings - FF News",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYmJaLWk0RkpnWGpKb1ZtWU5TOVdmaGF5eWFnV3J3MlFLX3ZHRVpkOHdqYlR6Qkk1d1pFSE5zSGZyVWZoNzBxRWYxcHRqUFZrVmhJWnRFTHdYa0ZRc1RDZWdfalFnYUotY0N6Zm0wa2RIWUZpWHlWeVAydURRenJ0MlRBZWlMSTZSUWdVQzBqS0V3R0syNl9lb3JjTktVUXdWX2NSS2RWY0tiTFNNN1hvMm1EZw?oc=5",
           "tier": 4,
           "seen_count": 1
         },
         {
-          "title": "Berkshire Hathaway Stock Hit Record Highs During the AI Sell-Off. Is It a Buy for 2027? - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa2FuczUwLUxpODF0UzNJZ09qakttbXRfS1NhLU0zRFVlejczaGFlT1R3WkVNN096ZVljQndsSFBNNnZ3SGtaUjU3cXJnTW1JOF85d0x5VWJYQTBROFFZaGFGUzVFUlVWUGlfVWFOU3lGXzE2TTFRNTUwaGw1Z1lXN0tITEpNVVIzdWtpRGVBMVVVbXVsQktLMld1N1VOdm1VWGc?oc=5",
+          "title": "In The Midst Of The Watergate Scandal, A Former Paperboy Started Buying Shares In The Washington Post. The Paperboy's Name Was Warren Buffett, And When He Traded Most Of Them Away In 2014, He Had Turned $10.6 Million Into More Than $1.1 Billio - 24/7 Wall St.",
+          "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNX1JMTzIzOWV0Qmk1U3ZxZm9LTmxGenRPZ1BGdWVzdU1aYUZWYkRWNXFBd0ZHOUxYMHpheS1VaVpBaklSZUVMNDVkQ2xjM1JTcGN2SjZHYzNlWF9QQ0h4NlU2Rld5RHF2SDRjcTFpang0YnhKVVJnRHl2ZDlYUUZNV3pwMTdSNlI4c19nR0pkQkdBM3hHUzVZTUx6TGtQSmpBQnJfYnU1bnlHcGNGeFNXUEVneFZNR04tUmpqUG1MTEI3VDN3SzFoM2stRWx1MmJpWEZpLVVjdlZsOHJTSlNyRTJIQ0NtY0M4VDc1S2lKNFdIOXRUT00xbnYyamtZN2xQV3pMMGdMQTlpS056SzU3WGhON0xibGtSeERLMEhuQmo5YzZjV0NmdTk0aEQ3VFZodGpWMVpUc2pyc21yUnd0UlY1MjE1OWo2cDliQzNybnJ1TTRRZUNEQ1dn?oc=5",
           "tier": 4,
           "seen_count": 1
         },
         {
-          "title": "Berkshire Hathaway Held These Energy and Materials Dividend Stocks. How Safe Are the Checks? - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaGI5V2N0S1JfeF8wRDdSeXk5Sk91UE9tNW10Z0hkNFM5T0FRbTN4c0Y0UFRtMFJZVzhTNG5iQXBWVVhqQ3RSUGtLbEJuYUVicGZLNndJNnpBMnM5RXpUNlRGczRNck9kLXI1anl3emFrZmVPVVNEZklJQXF5TFpnSDdRajdhMTdfcEF4cW5OOG5hVjQ3VTBBdkNjUFp5ZGZGX1NpWHdHT04?oc=5",
+          "title": "Buffett’s Death Brings Change to Berkshire’s Board. Tim Cook Would Be Good Addition. - Barron's",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9RUU90ZnB4VThRanlEUldOUFhOSm5WLUl6dlloTk1iaGQzRmpIWDJGaDdtWGF5UEd5NUQ3Zi1QQm5mRkRKSFhja2dTN19YOUNza0V0TzVMcDVuMmNua2JmOTY4VFB6TWR0cTNGd2ozRXJxMnR4eWMzUXJR?oc=5",
           "tier": 4,
           "seen_count": 1
         },
         {
-          "title": "Berkshire Hathaway Owns No Drug Stocks. Here's the One Greg Abel Should Buy. - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ3Y2cWJtWmR5ZW9TX1VpSnNESTZoSm44bDNFTGpERGYxWXVQOElTYU9aSlY4dl9abEg1U3MwQk00ZGRRekMyNzZaQjBSZExPbjdpQjNLMUNIWnZzSDEzZWx6dVNJa0QwMEYyc2xwMnk0RXdCdDF4NVIzU01vNnNPVEU3UlZObXFtLThldUNLc0N6SWxYWWdz?oc=5",
+          "title": "Warren Buffett’s Will Puts His Wife’s $100 Million in an Index Fund. Why the World’s Greatest Stock Picker Chose the Simplest Option. - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNXpyMXNqWFFzQ2FZU0hLOEFPZy1BN0lRa0ZlLTN2a2JZTlV3b0ZMdkFPZWtoVnlNUmNySjNsSnZ0UkkyVGdKQktjeklJOFZGclg3OWYtVFFRWXRlTFNTQU1vQW9DbFltWC1vaEc0dU9ILVlpcFRXRTF6Z2xBRnptMEVxcXZDMUhucXZiUTNSdUgwb2hNTjdPcQ?oc=5",
           "tier": 4,
           "seen_count": 1
         },
         {
-          "title": "How Warren Buffett’s unexpected invitation changed NIL advisor Prince Dykes’ life - Lyndy's Sports Annuals",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZnVsZzVaMjJzdkZ3b0ZkaHd1aVR6RlRPeG1KZ1VsZnBXYjg0bWEtQmNCM0M4bkwzT29NekRoNDlxbzIyVmZLWnpka1VndHo5MEF2X0pkbjhDenc0Y1ZZLTVtY2xrbnk1UmJoTDdXSVdhbnY3SHBJMGR0Y2JoY3piVk9XcFJ6LWVVYmc?oc=5",
+          "title": "Todd Combs reveals his 10-stock rule at Warren Buffett’s firm - TheStreet",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQa0ZaU3YxZVFRTGJMRmtPbUJCV2U1MWdCc0oyMks0Ry11NDFpWmNnd3pnYXFYN2pEcEpVUDI0dDJaUTdpalhjWWVtczZFREUwRHdKdl9QREd0Tk1TcE5MS25VVGQxVUJqZ3RJVnprYlVpbnJ6QTYwQnB0dW82RXcwR1dEMUg4enpxRXhQTTNkRXJQZ2k1aDlXX3hMYWY?oc=5",
           "tier": 4,
           "seen_count": 1
         },
         {
-          "title": "Who Warren Buffett named in his will, from his family to Berkshire employees - Business Insider",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONTl3RkhfS2h3ZEVfMHcweDFxZ1lDMVBhMXk1ZHVHMW41ZHlWMGVGaVNILUlxeUQ0UDVfZUN0Um1peW1MbF96S01FOWc4eUxfTS0zZlQ2bE5Qd1ZGNGs5YmlyQWUyZjRxcV9RaGxmVFl5a1FZYUpQdndiU0hBRjFWeVdB?oc=5",
+          "title": "Warren Buffett Successor Increased Lennar Stock Bet: The Move May Have Backfired - Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPazNzRlRLMGl1UGRZRmFsWjFyWml3aXpib1NpSElCN01HWnp0cl9Ia1NxS0dSdzdoOTVKWXhLVzhYOWZadUVabmNHdkZ3OWRYUVJ0Vm9kY1NxVnU4dl9kaUhZV0ptZHNXS0lQZ2tWSWlkTlVQU2YyMWFqeUJWZlVXLTVOME5BUmRNZWhxYmhMbzVYdlBUdjJZb0tFTGZfVlVxNlRVaGgxbDNWSG1OMVZPN2tkM2ZnWUVoS2pqdmtlYWJfQ0oxMm84Zkk4WHoxSHVUdTRUaTFuRQ?oc=5",
           "tier": 4,
           "seen_count": 1
         },
         {
-          "title": "Bill Ackman Says Warren Buffett Took on 'Disadvantages' with Berkshire Hathaway but Gained Value Through ‘Permanency’ - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOU3Zzc01kei1SZUcybXJnOHQ0bk1xWUs5YWYyLVd5QW8tbDF0MVgxUUE0QUpfeDFFRHNQMVp1blFmeWRzWmgzZEpPdlBWQmVpNzdfZm92TFJVakd1TmV6QmFlMDZLSHVTYVZoMzNkM0ZObXNkc0J1SHBkT3ZHWjkxNFdKY0Y3Z0NhX3VNUjBoeU9YUzZobWpmTnpYOTUxXzFCMUxWVDVsTzlIVW9kYXh4Wlc0TWcydG0tSGlDRi1FckRxU2tfWElKZ21sM2pZVHI0bWRSNkN1VGpDWUo4RFVfQnVxRWhQckg2X2xXb1JlcnhMUmFnSktPUUxMc3ItR2VYU3c?oc=5",
+          "title": "Congressman Cashes Out of One of Warren Buffett's Favorite Stocks - Sirius XM Holdings (NASDAQ:SIRI), Ber - Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNLUpZV0J3aHNMazM5SzV1VVRxWWVNVXVNVHE4RFNRRDVRN25xOUI5eGNBOTQzMHhZekNoWDEtclhDUUhmNzRuWWFNN2praExoOHRreWVnWXMwVTNTamlIUzBPRVFTQ0NLZ2QySUx6NGl5VzMwc2kwaVpOTWNpOFF1Nk1SWHR5dnhfRDdPR3UzMUtfUWZNVXp0ZVh5VFRhaXE3eDE3Z2NHNGdzOW9aWmFvSllpU2dXdWpzempmd3ZVSFBaLXJmTERGNWFqWER5MERyOXJGelVpQU1TZmd5a1ZMT3VJWmo?oc=5",
           "tier": 4,
           "seen_count": 1
         },
         {
-          "title": "Warren Buffett's apprentice shared his biggest learnings in a rare interview - Business Insider",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSnlROHE4VEJsVVBReTloWVVfUEt6aWhWTHI4S2owbzdjZGdLdk9OYTBFSWtYbzdMM05McTJfcHdBN0tTRkVDVFU5Rm5VM29yMnMtNmk4ZGd5VXFRZ1Jkb3hLZHhHTnFwZ3dUY1ltZnUzVFItOENWSGFfVWRWWWY1T0lZd1Q4Z0hnQV83VEhORGVzUFA1T3djYS1BN1k1MUprRGE2OGgza1lPemdXSjlr?oc=5",
+          "title": "Berkshire Hathaway Is Up 11% in a Year. Howard Marks Expects “More Mortal” Performance After Buffett. Time to Buy? - TIKR.com",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeU10NEJfU0FSQ3JXREdSUWNFOHZzRUdhYkxRbjBWcWd0Mmx6U3NacmxCUDI1eHB1RzdwMndNUER0a0ZsM3hnVUt5cUxULTRUV2M4TThWSVRmc0JkOE10WG1XZmc4LTNMZk9nN0lDWVctN18xMnVXbUZETGhwQWdsVml5Vi05RjVhU1EtV3NDUXZLMktzcERnWWFpZGJmY1J2MGVSZTVjZmtNbGxUYWQyd2xtbTNUeGJjTWphSFhMRGhLQWFWQ3FfMFA5UWFyYlk?oc=5",
           "tier": 4,
           "seen_count": 1
         },
         {
-          "title": "CNBC journalist won’t take money from trust fund in Warren Buffett’s will - Los Angeles Times",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWW84cl91OS1TQUtITDhndU9ldkZnY3ZXcEtZVDhVcDFiWGVESVpYQVQzT3pZNHZIbnl2WU5oaWFENjBYRllUODFfR0F4cVd1ajgzaS1STDNIc2dhZXdCdkt5c1Izb3pROFpucGNFNVU1d0h5N0VRN052VEVuaDlDYU05V1RhRXhsMmF1M1dvTDFMR3VnVzZ2MzdTcnV1RWY0N21DQkRsOEtiS093enhaUm1DT1ZCM3lhNHJBc2EyX0ZCWUFZZ2REczc2cnI4cUJmVEdQRTc5QQ?oc=5",
+          "title": "Warren Buffett Held American Express Stock for Decades. Is It a Buy at Its Lowest Price Since June 2025? - The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNc2lnbWxGaWtSRVZ1ejFpbnRabDZrc0lTbnVvQ1FlTXNNaU1zanMxYkpJMmdBQ3FnWlIwU0IzMXk2R3lfZ2hvUjZNYk9DLTVLczhPT2phQUo2MmhpcURzWkY1VnFUUlRTV3lQa3gzcFZjNWs3Z1ZDMm9CNzlsaEFESF9Ba0l0N0Fxd0hwbVRReW13V0VDSFJqS21TcklUTERHYUY0NGpRckhVTG9kLW5VTTEtTlBJMHRXX2RxVXZOd3p0ME5GNXJWckp1SmJZMGZKM281S0plUDdIQnpPM2ZJWmkwSE9Oa1pXZU5WSjgzX2x4MGp2bjhDd242dW01M29sbXZocUVNODc5ZVkwOEtwaVg2Wm9CUQ?oc=5",
           "tier": 4,
           "seen_count": 1
         },
         {
-          "title": "Married to Warren Buffett, From 1,400 Miles Away - The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBzVWw5S184X3hqQ05HaDBFazd6ZmdRNEM3NUNPTkFxZ0ZtWGtrX3hqeVkyR2lqbHZnUnF5ajBYeWo5Xy1vanR3TEVtTEJDQ1paMEk0dzZuX21uaHVEbFowaWFBWXZjRXYyaUVWTnpOWVNmR1JW?oc=5",
+          "title": "Berkshire CEO Greg Abel faces an $8.5 billion housing test - TheStreet",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPU0hSTWVqQ3RyWnZ3ZGY2YU80MTBMR3NwZWpQQlVoY3RGUXJud0lWcmktSC11WVlSOTg2Y2hFNWJmc2lJOWpHaXhFZERoVDc1SkptRmRIclNudXY1bnpYdFdESWJBaTBfZUd3blVRMXJQQW52ZDdIM0Y3aVdnd29DUHlBcEoyc0xSOXF1R1VNSnNkMzg?oc=5",
           "tier": 4,
           "seen_count": 1
         },
         {
-          "title": "Warren Buffett leaves $3M to his assistant and grants CNBC anchor access to $20M emergency trust — but she declines - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQWxQaEJXSHRFczQzeEx3Z1hqc294dklCaUhjUERFc2RQc2pQcW9wejcwd3RwOW5GdHdZTzBSX2F0SGg3NVR1aWxuSUNVTFRtRTl3N1lvR21xSzMzSE5fZkNkaW9xUXowZTZuQ2ItQXBRVWF2cTlOd0xZaGZVdWlnZlZrZlBPcXVwUFRNMEhROHFESm5OLVRuOVUyY3pfTl9X?oc=5",
+          "title": "When Buffett's First Wife Revealed Her Private Jet - 조선일보",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQzFCdDI3SlRMRFZsSjhMLUhtU0llMER1Yk9MXzRCSTRnMUhxY1JlR1V6Y0I5R2s1TjZkTGxCY2xpcGV0M0lhcFM4M3lzb2FJa1ktNDdNN0NQOWxBS2VPV3lMbXdCeTh5QWd1VUxZVlh2Sk5Cck5TUzhPOE9mYmRUOW4xRl8?oc=5",
           "tier": 4,
           "seen_count": 1
         },
         {
-          "title": "Berkshire Hathaway Held These Energy and Materials Dividend Stocks. How Safe Are the Checks? - The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNRVhSYUxGTDg1SkplZ0RRWEd6MHhCOG12S1NzbGFzMFhHNERUcTY0ekhmYjd5b1FXd0FsSjFtcnFJbEh0UVRTalY0U3lNWDhNRmR4VkFiWldhMVZNYkFPTEZxbnNuNFliaWUzaklZdVVzZU55WVVadXR2Nml3bUR1Mmh3UV8xQlRsWkxkdHNPcVkwSmR5ZDhVb0NGQXdjVmctbHExbVA4VnFzRXRQMWNWZDhWU3RnN1lyZ0c2OGpoUUFyZDZvRUFuZjU3Q1E1RVRCMjBKeUE2a3h6ZFh3MkdvbFZkR3c3NWFsWDZTSVVFbVE5TlNHZkduSElZeUhCLVFmcUtVNg?oc=5",
+          "title": "A 12-year-old boy once asked Warren Buffett what he should read. His answer revealed a key tenet for building wealth - Investor Junkie",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQS2Rfa20zVjJNLUpCa3NvQjM3RkpUaE1vVkFJaUlESjZtM1VEY09WdnlLX25rdTVLblJzbnhRaVgwU01mQlFpNDc3aHItdHlReEJyT185V2xiMU1ZR18wdGM3bzBGcWpscllsN1NpOUJ0cjJkU3pEN21kblBFbnZjZG1SdkVNZGVqQzhiQXV0UmtUaHp2ek9mdEJrc0JuWUtldjdOUzVyQklzemVXaUk1dy1fMA?oc=5",
           "tier": 4,
           "seen_count": 1
         },
         {
-          "title": "Remembering the Oracle of Omaha Through the Four Stocks at the Top of the Portfolio He Built - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPYm1BOG5ka3p2emtxeHF3MmMtdzlZYkNwNEtEU3JuTGs1VGdsaVhsb2NpdW1rSExXa0kta0dHSXhyYWtOS3VDM0Z3Qm95VHZ0TERwaXo4OS1mNTF4WEVYWTE0UTlCVTNDeTJBdGkwemJ1b1BCMXRUV0dseHpKVmVNMk9OVnd5ZU5nQjhlNnJsVWxWSzEzY2phZ1NZVEUxdXFfd0J0X1dGcEVCVFVzMTJwYUZwaXlHWlNWNU9vZzV0XzlhR00taWJoRm9rc2hicUdZSDBXT0UzYVJVSkxMQWxlWlV0NGk4czJE?oc=5",
+          "title": "Warren Buffett’s Will Sparks Tension at CNBC: Staffers ‘Rolling Their Eyes’ - Yahoo",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRHFHUmYtYkp6aWwxcEY1Vm5ENHcyN1RYOVZVemcxUmFOZlB5OS1pV0ZBbU1MMEpUY25ZMUYxWHJCc3BkRDR5Qkw1dDlrNzlSYjhyMWZNdXpPT1FqdWFEQWVXOWpCLTJieDhWWlEtcEFsX09EWTRDTHRxQU13SkZrYkZpbjZsMGpRWkhqcS1ueFc5SnBjR2s1ZzRmWHNnT1VBbDZsaEtsNFNOanlfeEFZT1lXM2haeWdjdDNnRHZsUQ?oc=5",
           "tier": 4,
           "seen_count": 1
         },
         {
-          "title": "Wrapped Berkshire Hathaway Tokenized Stock (xStock): Funding, Investors, Team and Key Events - CryptoRank",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRXgyOGFYWk1KUUMzaFd6M2t2WEVhLWJJM2loSWNtazhZTXZyeUdZNVdxY2szOGhBOGlaNTVwRE5WYmRlY0dWMHpFY2EwUWdaVVllZnNwRktlZVpqSUlsV3JmeFo3QTBubVQ3ZzluZXNkbDUwcnNoS1RUQ2U1TmI2MHAtMA?oc=5",
-          "tier": 4,
-          "seen_count": 1
-        },
-        {
-          "title": "Warren Buffett leaves $3M to his longtime assistant and gives CNBC anchor Becky Quick access to a $20M emergency fund — but she declines - MoneyWise.com",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQzRscW5pRU02S0huaXhqVXQ1X1R5OUkyaG5RQjREZC1rX2VSVjh5bWRXSEJKVXdDV2pVYm13VDBiakw1eFJ3RGRZSWw0ZXhrMmxSMU9Ec0RvbHpSN2ttRGUxU0N5RWhjT3hYYnRFc3FURnI4YXRXWndaa3p4SXAxZ2VCRktLSTZyaTBrTVN6QUtpNnJTVFBGT2p1N3o?oc=5",
-          "tier": 4,
-          "seen_count": 1
-        },
-        {
-          "title": "The Truth Behind Berkshire Hathaway Missing Out on Nvidia: Former Deputy Todd Combs Reveals the \"95% Five-Year Win-Rate\" Screening Threshold - BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45TkRtbTJZMWt6TTdfLTAwZEVKS1ZaUTR3ei02UXdCOVNhaG5jcXlZU3Y5d2ZhbXNlMVhxVHFiaWhKVEpjMGVCeWhZU1NmQ3BHeE1VMExpeWxFNk0teHhfNl9CV3FxbXNIYy1lWkJkT0cwR0w4aHc?oc=5",
-          "tier": 4,
-          "seen_count": 1
-        },
-        {
-          "title": "Who Will Be The Next Warren Buffett? 5 Investors Wall Street Is Watching After The Oracle Of Omaha's Death - International Business Times Australia",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVGlDV2hPaEszRVVoQWw1aUEwbzlMVF9jbGZfd3lCVkxfcjFhZUU2cERyM0pXZFN0S1d1MDFrbi1RM1NFbkxqak91czFCRkd1QmlHa3BpeUo5NUNwa1RkbVBsVGlsSUh3bk52Q1pXazFoSkFsWEY4QmVIRFMxTmhzemVrTFg4bUFNeFh3elF3aw?oc=5",
-          "tier": 4,
-          "seen_count": 1
-        },
-        {
-          "title": "Who is Debbie Bosanek? Meet Warren Buffett’s assistant who was left $3 million in his will - Livemint",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPY2RZdTFzY0ZfcGdUbjlXVGJhTzJPeGUyU2hVY3pkUjA4VTl1TjFKb3FLMms4Rm5mdURveWl2eFdCLW94Nm42UmE5cERpM1hEVGp2bEZWRTJnak5Ub21NdkpCY1Q1U0pZVElmUmxsMVNtRW5qcWpUSkx4MWhVRnJtNE8yTjBRWFctdzB2OVV5aThscXctQzhwS3lTSlRXamZtd3RnNXEweXI3MnhuTW9PaGRfdFZGejExd1h4R3JPNFFfQU90aVJ6WFVHWUxFall2cEhBMFlhb0VuZ0t6YmxBTEhpTzDSAeoBQVVfeXFMTVp4ZGNZRUJybkpFWDhYU3lYbFRGdTFDZUJybF9XOEhQWWV3bE91SGFzbk1yNW8wczFXekg5MGdiNEVrazR2SlRiWjc4RFFqNUZiSk92akpDV0tfSDREVDZnOGRKalJnamFHZDRLT0ZQaENnQXZ5dm53c25XSlV3SEZvUEplck5SUFlMVlRrb3FLUXNIUGozOUhjMnM3c1JGNHdrOENYZXFLM2l3Rm5qSlpMZXllQnBxZ3JKMm0yUFBWZWdzSkx5UndVUHVXYzZHZ3VZNUwzVW4tMlB1bnp4X1kyUk9PVl9KOHF3?oc=5",
-          "tier": 4,
-          "seen_count": 1
-        },
-        {
-          "title": "Warren Buffett's Will Covers Medical Costs for Reporter's Daughter - 조선일보",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbHkwd1B3X1pFVGdXaVE4MEpIVmI3SUZzN2Y5eXlzcnJVZU4tR1dRQ0REMVBPUGo4X2Q3cHVXeVJyc3RjbjRmRDJwQTlYMFgtMWZRd3pKLXBrM0tJRS1XMFM4UE9PVXdmTkNyUjNsMmJ1VXpmNU1YcVl0VHJDSnMzQ0F4MlpjMkFG?oc=5",
-          "tier": 4,
-          "seen_count": 1
-        },
-        {
-          "title": "‘Somebody Hands You Money’: Billionaire Warren Buffett Said Self-Driving Teslas Cutting Crashes 50% Would Shrink GEICO But Be ‘Good for Society’ - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQkI3R2xNbmhaRERrdEN1WjU0QkdzcGF5Y2xZc0MySTJ1aG9jY1VyUHJvTWRXYWNlY0Q2eGxlX0lHM1RXUDQ3ZFJWckwzYzkxekZSM0hCSHhKUDFpRnBMaW0tdzRNQzlQUmx2aG1RbjV0elVydEl3aUNVYktTR0F2VDBNMkMwV3lzM29FR0lCYlNIN3prMFdOME0xZE1TdEFzVkZ0WkZ5UQ?oc=5",
-          "tier": 4,
-          "seen_count": 1
-        },
-        {
-          "title": "Warren Buffett’s Will Should Make Us All Rethink Our Money - Financial Samurai",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Ga01TX01haW0zR1NBdjdLczVBMHhJbFlIZ0MtbTh3eHRrRFdPcFFua2xnclExdzlSMW5PanpIU0tDc25raHFfSnFNdTJXS1ExZW9mTmdNd1llSE1TSldpb2tlelJGVlZUdndDamxn?oc=5",
-          "tier": 4,
-          "seen_count": 1
-        },
-        {
-          "title": "Warren Buffett’s Top Stock Picks Get Their Own ETF, With a Zero-Fee Offer - VistaShares Target 15 Berkshi - Benzinga",
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPeHNZNjBqM0ppcHJJc1NJdjlFa1oySTRGVURXWFg0RUZQVFg1WGFHSFI0VE5neFNhLXZROWNzSHBETTA4X2swbXlKYmU3VG9ZRTc5VjluYVJBdUROY0ZFZ1RzS3lDZVJRdG5pd2hUZW1BZ3lWcHFGRnNodFRyeHVrQTBoaGx3ZmUxWUU1akpCNTY0SXRzeWxFNGJySG1KTmFENUR1Rm5oRjBNU1dTbnU4WHN1THRKMGpTXzdsX3NZc1JTaU5WYjJkb0dHeFZYdHRyRWVwc2w1S0paa25CaVlsZmdrSmlxdDdZZmJ3MFoteWM?oc=5",
-          "tier": 4,
-          "seen_count": 1
-        },
-        {
-          "title": "In 1963, A 37-Year Old Banker Traveled To Nebraska To Meet A Young Investor. The Investor's Name Was Warren Buffett. Six Decades Later Sandy Gottesman's Berkshire Stock Was Worth $3 Billion. - 24/7 Wall St.",
-          "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxOMnFNU3luYXB0VlhfOC05akpfZjNvVWQ4cVBybEk0SU5zUEFkdFRmdzl2YUF0VVgwNnEyMXhiY3ZxUkx0WjVsUnYwZ2JEaXhpNlEyWE41cFRzWXZHMlFOTFJxSEc3N3M5aTFxZW9UR2JhQVJFbXRidkF0eUVsalBTRVR1bEJuZERJRUVKTjZraUt3N0Z5WWJvUS1BZWNQTTMxVm5fa3dIalB2cHJUbXpwWDY2Z21BT3d4V0xROVNfOXA5X0dvb2g5WXI3N3ZfQ3ZpM2VSNC1HNmM5NG5samYtZy1vM1gxcWI5UTFVWXdLV0YycUN0REFQYktFdlBPcWE0Y0tyVzB0aDA1bmFNbjZmX2Joa1hnYzNzYXdhZDNTS1lfRV9iTXpTMGIxc2V3UkVUVklQM21RNl9wWGMwX3U1dEhYdHl5cGZZOFFZ?oc=5",
-          "tier": 4,
-          "seen_count": 1
-        },
-        {
-          "title": "Late billionair­e Warren Buffett leaves money for family, employees - PressReader",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbUlDbXFhTVdWbnZVWnR5MjFOOG5aTm1SVzdsZWdkbHZXRldMVlZuLWljSTNiUmVuRHprMzBta3Y3M1hnNFVLbXFsWURYNHdabEs5LXRNeFVVdVNham5jWGFpYTBRcTdtVDZFVlpVdGgydkNTTW94UGVfQjQ0M3gwdTFtMzhrRkNYUjJocUktakhoUTQ?oc=5",
-          "tier": 4,
-          "seen_count": 1
-        },
-        {
-          "title": "Warren Buffett put $1.3 billion into Coke and never sold. It’s now $37 billion, a lesson in patience for investors - Livemint",
-          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNcEtIc3NMcDUxT3RsTEdCMWtPOXhhUXo4dzJ5VDNZMVlNNzgxQXJFMjVjeHVROXp0YlZ3SkJMaEU0a2gtMEdqSmFZdUM0RWdCRTlXcWF3NHMxQVhxM3NDVDNjWGs5NzBlSWhkQmJ6Q3NiY1RKam90YUlzTHkwZlFqYVNkWUhWY2ZrUVNUazRfSU9OMzRnOG1keFAzaU1FVGlGV0lRQXdvaFEtS1YwQ3lyTzJKMkFDdktpQkxIMUJHcVdON3d1bUlMU05TRkF0S0ptT18taGRNbG1fRl8xc1VoRDdMUjBra05OUnlDMFZhY0luZkFTZmZMUnNFMy01OW5YYlHSAYcCQVVfeXFMTUNsRE9DVEloUms0THlxaXg2OUNvWjNtQ1NzTWVzX0FuVGpMcEhxbzV4QURDQ0NDd2t1OVZUTlNVRFdKdTdwRmVRU0xoNlFHS0RHS0Q2OC1mdEphTXN0YjQwSFhhMExnSlpYUkRQTjdxd3pqYnRlZkhoWnZjZ3NNN1l3WGk4ME1nLTN3dTRUZzJBX2trWGlQU1RnckNtR0NsVlV4QUs5VmdfMEN0bDhwSUNya1U4RE5HMC1FbUJsT0J6ek5LUFpSTWkxZFVRT2ZNTU5sMTRXTHFYQS1XcEhCdUI2cUxNR1NvOGZ1SzVYeDlvWmJWNFZ2ZjNsbldHSXotM0daODJiVFU?oc=5",
-          "tier": 4,
-          "seen_count": 1
-        },
-        {
-          "title": "Why a CNBC Anchor Is Refusing Money From Warren Buffett’s $20 Million Trust - Men's Journal",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeDlyRXJkQ3Z6YjR5M21haUptSDNxTURSMkFCalNYblByak4zRGkwWHpRTGVCaGx1SWhvM3k2NjJKcTFEYWFsYWVoOFZMemx3bkRFcENJY3RQM3VPYmdSWF94WU9jdlpxNnNKLUhfbkZRdk9iYkVmcmpra29OLVhydWdWcnhaRGU2RktkamloTHBCcjdtQUJPRGJLODhidWI1R2FXdXkzQTBBQQ?oc=5",
-          "tier": 4,
-          "seen_count": 1
-        },
-        {
-          "title": "Warren Buffett's Will Revealed: $100,000 for every Berkshire Hathaway HQ employee, $20 million for each child and nearly $160 billion for charity - Education Times",
-          "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPZ1BmOEFqZ3BVTFN3WW9ZZmt2LUJsamtOVXhDd29SQ0loRkMzOUQ2OVdHZUVIeWQxNWxhOXM4czVvUC1aVG9fVm92VU51QS1BLVJwcHR6bUgxV05BNDhLLWZSX0lhdWU3a3I5Yk5jc1I4NVNEVnp3NW9kQ3I0dGtPNkNPSmVmTkxwOUdTR0tRNmw5Y3NjcEtpbmh1YmxaX2dXempzd29LYWd6SWQycU9SUklYRmhvNUZOV0l2SG5YU05pMXlQRzJfMmpxQVJVdFIwXzZIcUVScVVrRHhCOU9IeklNbGhPMXgxOHdGUmQ4dFRZUWtxQzdBaGo2bDRqMEhOTVhwb3ZWZEZ1VWNfQ3FjcHIyYjlDWHNxRHY3UnBNSHdPRE1ZbnZjM2xmRGrSAbICQVVfeXFMT05GZVc5aE42Q3A4aUE2dGxFdTg0d2JPejVoRi1lMGdXd0ZRT1o1bXVVYlJ3eDdfZTY4Q1pkRmF2bGlMVmRQR3hWVnZ4V2k2OTNtNl8xa0FEVVJfa2dTb2xkOWRqX2JPcUFuRHNOWi1rWFM4RGhMZF9PZEc4Zlpyb0ZKOVFuR1lZMC1haG1KaDg0RDdlMnBEMHVWVkxiZFBvRlQtWlBGa1VrZnMwaFp3TUVSNWxOME5uMzI2b2VLb19oUkRqUUFDWnFDVzgtT1JoODhZa0ljV0RWTDdqa0hWOVpCUHNGbFpHTVJCdmxndHFMMGJvcUJnb3FkeWJabFY4NVRUWnJ2aWpDa1dWcHBaZXpEeUJTVFhtTHBScldVVTdXcHA3cnFsYzZ4U1kxUVFRd1ZR?oc=5",
-          "tier": 4,
-          "seen_count": 1
-        },
-        {
-          "title": "Warren Buffett's will sends his Berkshire fortune to a new family foundation - Quartz",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWnhWOVQzQUlZOVRreDUzSDNQelZ0VVY5VGZWN2J0b1RLN0RsUURjcWxKc1pqZWpDVVNiNDV0NW84S3RsV05XNkZmSkg5N0FULThENGhhN1E4TEQ5aGlDblhLZUtOT3RwWUlFZk1ha3NWWHRHTVQyTHNHRVBNdjE3YTRmQQ?oc=5",
-          "tier": 4,
-          "seen_count": 1
-        },
-        {
-          "title": "Warren Buffett named journalist Becky Quick in his will – but who is she? - South China Morning Post",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOamFjSGFFYnk5Q2N5YTZHbnlJNWRuTzhkZk1oQ3pLdDRwMkFRNXlBTXd4M2FqM2VKTnZKdzAwVko3RlN5Rl9Nd0VSWjIzcDZ4WVVuMGs3Z3JiRTZ6Vmh4NnBKZUp5TkJJYWROeXl3Ui1uX29IaDhkSnJ4RS1oZ2c3cDZoSGZvZWJXbThQaHpIUFpwMnZ0d0VjR21RWUhyOTY3Ml9vNW54RHBMaEt1VjJPMUdGRjBhSXo1d1dzTUV1bWtYWmMx0gHEAUFVX3lxTE1HaEpUNlpOYlhuRHVPSkxLOTdzeTBadndqcWtHX0FmQ2ZtdTl5b1ZvbzFCRU90d3hpbHlFZmZIckQ1cVNEbHd2UGtCd3VheEJMeGJ0dzR6QzZVWklYR29EWkhQZDRuZzBmbGo1cU9nVU9KdWtld0dtRGxPQW94U09oNjRCQXQ1ZDZXeVFpQmZtMVE2VnIzbkNHUkw4NE5UM0RRcVBJZGF1dHhxc25kVzE2R2RpSVY5MHhJVkhBY0hjNDVLZjY?oc=5",
-          "tier": 4,
-          "seen_count": 1
-        },
-        {
-          "title": "Taiwan stocks bounce back from sell-off - Taipei Times",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kTVFKdF90RTNuenFHbnFjZEkxX2JxWEFSUU1hNll2MkgycXFTRzlnYUFQVU5SNmxRTFhaM3VsemE4YTNwMll5TXZGeTBBZGNIYURXX0xfSnppck5keld3WE9CdTBwQTRBWHd6aUttZXhNUnM5eHc?oc=5",
+          "title": "Bill Gross Recalls How PIMCO Helped Finance Warren Buffett’s Insurance Empire - The Wealth Advisor",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVnpIX2hCVzFTNVRBWVhnY0h0cjhFQ1hySjBhM1dpNlhNZ3Zvb3JZcWNYdWNBYTJXQ3pvRFNpdXY1OGZFdGM0d2JSYTE1ckc1aFdCZy1pZ3ExVXRrUGJneHBhV1JRdGxlUWdpSjVXSlRBMkxqcTF4S0JMOExBNVR4M1BET0pZQWstQ3JVbExQVTBYalVBUl9VbjQwSU81VUNqT3l6OGVKT3pEU3NTeWdBQ3kwQUVWNFdI?oc=5",
           "tier": 4,
           "seen_count": 1
         }
       ],
       "no_signal": true,
       "deep_count": 0,
-      "watch_count": 39
+      "watch_count": 23
     },
     {
       "name": "Social Sentiment",
       "anchor": "Social-Sentiment",
-      "archive_url": "./history/2026-12-16_20-57/index.html#Social-Sentiment",
+      "archive_url": "./history/2026-12-18_04-54/index.html#Social-Sentiment",
       "stories": [],
       "watchlist": [
         {
-          "title": "TaiwanPlus News. . Taiwan's economy is forecast to grow 13.25% in 2026, powered by AI exports and domestic investment. But the Taiwan Research Institute expects growth to slow to 6.25% in 2027 as the boom moderates. - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPM1RqX1VZX0FTRjd1N0lUamdxVlo0Mko1cmFkTnJGcUZnTk5HNi1JaVNYVUI5ZXhONFJKNTZWUE1mV3BMb0RCRnc3OEZOcHVuQ0JTTURENWZQY3lMQngwZjNPU3VWSXZIVW5JeTctX3Zzc1pzaWMyLUZWYmthS1JwdnpZOU9BemhIU0ZiMmtjOUladzRKRXNLSGNjWGl0MG1fdWdMdTlUV21GV1RHSzduaGpBNUVWcGVKUVlmek16b0ZEQUxrRWc?oc=5",
+          "title": "My job can never be replaced by AI. Can yours be? This video shows five jobs that will be replaced by AI within ten years. In America. - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQazJWSnBzOTUwMjJjeVBOQnViaVlaNzhlYWxTai14eGdNRGhPZE9XclFTcVpDeUJ3MHA5OWJPc19XblhxVkxQX08xVG96clJWWTItLWo4MklUM2JDTFhxM3VJSjVscVAtaFFXRFdmOGFuRVBoV3JKY01OOGJ2VjA1LUFCZURzMkF4b01OdFB5bUlfeDdtQ2gzOHF4RzVsZzFJeHBIR3pWNGFtUWE4N0gyZE8tVk5ZYlFXblFZbDduelluRm1wSU0wbXFmT2hQTXBoclpDVWlZX3JObHR6U3o4NkVn?oc=5",
           "tier": 4,
           "seen_count": 1
         },
         {
-          "title": "India holds the leading position globally in the AI development talent pool, ahead of both the U.S. and Mainland China, according to CBRE's India Tech Talent Guidebook 2026, the India edition of its Global Tech Talent Guidebook 2026, which draws on data from LinkedIn Talent Insights. Encompassing both core and AI-embedded roles, this talent pool of approximately 729,100 professionals is primarily concentrated across GCCs, IT services & consulting firms, and start-ups in the country.\n\n#india #aitalent #artificialintelligence #techindustry #indiatech #globaltech #aitalentpool #technology #gccs #itservices #startups #digitalindia #techinnovation #cbre #futureoftechnology - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNlE4UlZQSVNWRHlfZXluNjhCY3NuZldIcHE0M0haNUNkdEVKUEtxVUFwNUJQZGREcnI0RHlWZ200eHRrMzlLcXFSR0JCQ3BxQUFVR2VFb2xEa1poVTAzNEV4SHBubDczMmFyemE5cXRraGpXQ1NRUXZDcFhlSGMtMk5uM294VkRuTUxMSGxXUUIyUEFKdjlOaV9yM0RvaWZQRUZOdUIzdUl5MEtFYW5kNVg0YjBDakc2MjNlQXFpZE9CWXFUeVZLbFdnaExVZG1Ga0l1b3Z1N0NUR0x0a19r?oc=5",
+          "title": "Nothing in modern industrial history compares to the sheer wall of cash Silicon Valley is pouring into artificial intelligence right now.\n\nCombined capital spending plans from Google, Amazon, Microsoft, and Meta are surging toward an eye-watering $725 billion for AI chips, hyperscale data centers, and dedicated power grids in 2026 alone — rivaling the entire annual GDP of major nations.\n\n• The biggest infrastructure race ever: Tech giants are building faster than the Moon landing and interstate highway system combined.\n\n• Boom or historic bubble? Investors are split between a new golden age of productivity and the risk of overbuilding trillion-dollar server farms.\n\nDo you think $725 billion in AI spending will pay off for humanity — or end in the biggest bubble ever?\n\n#TechTimes #BigTech #AI #Economy #SiliconValley #TechNews - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOR3I4WE9IZ204aHB0ZFhYS1ZuLXZSMDJoaWdhcFZlaU1MamxkSG51cElYQm1CUmJDakU1bWJPa2pnWnIyRTh2WFhOTTl0NVNUU3M2N0lDeGVGUWxEUFI3eUVwUndLd0RMeTFXRkxiUjBybVJIUDlHSVM5Q09FOTFVYUMtekZQSEdYT2o3REx5Z0x4bExuNVV2ZVZWTVRqNXlGWkJnSGFGSVFNbWVGUDI5MXZJSUJ2bHktVXhCLXJ0dXBYb0kyN2lXMHRwYlBaeXdLMDRlWWpoWVRfUQ?oc=5",
           "tier": 4,
           "seen_count": 1
         },
         {
-          "title": "With artificial intelligence emerging as a key driver of the global economy, former Australian Prime Minister @MrKRudd highlights the potential for deeper India-Australia cooperation in technology. \n\nSpeaking to Firstpost's @sneheshalexphilip, Rudd discusses collaboration across computing power, frontier AI models, critical minerals and renewable energy, saying India can become an AI superpower. \n\nWatch the full interview on Firstpost. - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNc2plRlJRZjd1VjVQT0s3WXU3c3dvZ3NnZ1RlUHAyaTFMTVpIcVVLckpWSmdFQUNtdWc4QTRjeW84MjFhWTZ2ZXpSNmlPdW00REhsRTFTUVM1SzVYb2k5U2RvSmlOLW1VdS1IRmRIcWg1WEYycGpJMjI1V1BuMGx0MW83THRhbTBnQV8ycVowUFN3SFVTYTZzVTVnTkdFWVpETzdhSGhCMGRvdjFiYndNdDVFbTZBQnZ4a3RPaHI1cG9IREZEUVFORGtKZjZ0OS03NmswOExOaTA?oc=5",
+          "title": "Who benefits from the rise of AI, and who bears the cost of exploitation?\n\n#ArtificialIntelligence #AIRevolution #AIEthics #DigitalExploitation #FutureOfWork #Dailysun - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNYnVqRzF6MjVCQzE2bUFHUE5BSGo3U1llT1dqaUI1V2RLbVVEX2prU2hET09ELTl4QWltOTA5U0hwUGNIM0tDeXYweThIcG1TLVBZWlVtZmlNYXNMQldhLVYwVG9NRUNCZnZ1ZjhSN1k1b1FRM1BnVDBRZ1dDNkFvMkRVS1lYblU2NlE2aU9qbWhzQTlKYm9pSk15eHphTmQwdmRBZDluNkdtNWRTdXRldnlmWFpkZ3FvUjNkZ0RoUnVCcUR6UkdXYUxsSWdlRG9IbkQyTmZlVVdqTDJTWU9MN2pn?oc=5",
           "tier": 4,
           "seen_count": 1
         }
@@ -634,275 +467,263 @@
     {
       "name": "Strategy",
       "anchor": "Strategy",
-      "archive_url": "./history/2026-12-16_20-57/index.html#Strategy",
+      "archive_url": "./history/2026-12-18_04-54/index.html#Strategy",
       "stories": [],
       "watchlist": [
         {
-          "title": "Research: Feedback Can Backfire When It’s Too Specific",
-          "url": "http://feeds.harvardbusiness.org/2026/12/research-feedback-can-backfire-when-its-too-specific",
-          "tier": 2,
-          "seen_count": 1
-        },
-        {
-          "title": "The Comments on Your Social Media Ads Are Costing You Money",
-          "url": "http://feeds.harvardbusiness.org/2026/12/the-comments-on-your-social-media-ads-are-costing-you-money",
-          "tier": 2,
-          "seen_count": 1
-        },
-        {
-          "title": "Companies Can’t Just Adopt AI. They Need to Rethink How They’re Organized.",
-          "url": "http://feeds.harvardbusiness.org/2026/12/companies-cant-just-adopt-ai-they-need-to-rethink-how-theyre-organized",
+          "title": "China’s Rising Fashion Stars: From Domestic Champions to Global Challengers",
+          "url": "https://www.mckinsey.com/cn/our-insights/our-insights/chinese-fashion-brands-rise-from-domestic-champions-to-global-challengers",
           "tier": 2,
           "seen_count": 1
         }
       ],
       "no_signal": true,
       "deep_count": 0,
-      "watch_count": 3
+      "watch_count": 1
     },
     {
       "name": "TW News",
       "anchor": "TW-News",
-      "archive_url": "./history/2026-12-16_20-57/index.html#TW-News",
+      "archive_url": "./history/2026-12-18_04-54/index.html#TW-News",
       "stories": [],
       "watchlist": [
         {
-          "title": "桃色醜聞衝擊輝達股價　黃仁勳身家蒸發逾3兆",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5675160",
+          "title": "查輝達的人就是股東！美國會議員「驚人持股」曝光",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5676644",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "法國重推未滿15歲社群禁令　擬最快明年4月實施",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5675161",
+          "title": "台南地王、地后出爐！全被新光三越包辦 最貴每坪117萬",
+          "url": "https://estate.ltn.com.tw/article/29709",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "造林碳權提前交貨　巴西新創Mombak逆勢拓展客源",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5675159",
+          "title": "milet首攻小巨蛋！亞巡壓軸獻台北 售票資訊一次看",
+          "url": "https://ent.ltn.com.tw/news/breakingnews/5676727",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "AI自主駭客入侵引爆隱憂！美4州控告美中AI巨頭強化高風險模型安全",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5675144",
+          "title": "周春米小內閣 陳國祥升任副縣長、梁育慈任經發處長",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5676747",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "川普批「受政治控制」後 挪威國會無異議拔除諾貝爾和平獎委員會主席",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5675138",
+          "title": "韓職》傳韓華鷹想網羅「費仔」 有望與台灣左投王彥程當隊友",
+          "url": "https://sports.ltn.com.tw/news/breakingnews/5676708",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "川普將G20辦成個人排場秀 盟友另覓出路 英法領袖晚宴早退",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5675133",
+          "title": "宜蘭前11月詐騙財損降45.4％ 「假網拍」居冠、假投資騙走2.45億",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5676754",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "美警方追捕遭竊曳引車　尋獲價值66億輝達晶片",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5675153",
+          "title": "台北跨年首度全面禁菸！違者最高罰1萬 交管、北捷免費資訊一次看",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5676745",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "《TAIPEI TIMES》 City councilor detained in corruption probe",
-          "url": "https://news.ltn.com.tw/news/focus/breakingnews/5675100",
+          "title": "升息半碼房貸壓力來了！首購利率恐破2.8% 7成5購屋族最怕這件事",
+          "url": "https://estate.ltn.com.tw/article/29689",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "《TAIPEI TIMES》 TSMC selects Texas for new chip campus",
-          "url": "https://news.ltn.com.tw/news/focus/breakingnews/5675054",
+          "title": "《沙丘：第三部》全球搶票刷新IMAX預售紀錄！甜茶曝私下狂聽鄧麗君",
+          "url": "https://ent.ltn.com.tw/news/breakingnews/5676699",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "《TAIPEI TIMES》 Tainan crocodile fossil might be the oldest",
-          "url": "https://news.ltn.com.tw/news/focus/breakingnews/5675101",
+          "title": "恆春半島連兩日發生車禍 翻覆壓臂、轎車墜溝幸均脫困",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5676744",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "《TAIPEI TIMES》 Taiwan-Japan economic deal signed",
-          "url": "https://news.ltn.com.tw/news/focus/breakingnews/5675051",
+          "title": "國合會與美銀Erebor簽署合作協議 林佳龍合體美獨角獸創辦人拉奇",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5676746",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "《TAIPEI TIMES》 EU issues notice for import of atemoyas from Taiwan",
-          "url": "https://news.ltn.com.tw/news/focus/breakingnews/5675098",
+          "title": "展望會調查最脆弱兒少3年增118％ 1200人擔心醫藥費不敢就醫",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5676736",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "《TAIPEI TIMES》 NSB probes 630+ sites to curb spying",
-          "url": "https://news.ltn.com.tw/news/focus/breakingnews/5675094",
+          "title": "劉思慕親回網提問！揭闖進好萊塢關鍵：被開除後賭一把",
+          "url": "https://ent.ltn.com.tw/news/breakingnews/5676566",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "《TAIPEI TIMES》 Consensus reached on Xiamen airport: CAA",
-          "url": "https://news.ltn.com.tw/news/focus/breakingnews/5675055",
+          "title": "疑睡著撞民宅！剛買2個月新車重傷 屋主返家傻眼牆塌",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5676734",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "Fed高官示警AI融資風險　恐致市場崩跌及信貸緊縮",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5675147",
+          "title": "歌手出道28年首接主持！「錄影狂吃沙」慘曝職業傷害",
+          "url": "https://ent.ltn.com.tw/news/breakingnews/5676694",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "美國撤除暫扣令 巨大台灣製自行車恢復輸美",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5675118",
+          "title": "焦點股》高力：水冷、燃料電池雙動能 一度漲停",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5676737",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "市場憂AI前景　歐股收跌",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5675146",
+          "title": "自由開講》一艘「科研船」 為什麼需要海警船噴水砲護航？",
+          "url": "https://talk.ltn.com.tw/article/breakingnews/5668203",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "美參議員追查輝達晶片是否流入中國　台灣等10國列入調查",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5675145",
+          "title": "Yamaha 勁豪 125 仍沒大改款！日本推新車色 網友：換湯不換藥",
+          "url": "https://auto.ltn.com.tw/news/33752",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "義大利加入各國行列禁兒少使用社媒　全球狀況一覽",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5675141",
+          "title": "梅根一家四口遭批「偽王室」！連女兒蝴蝶結都被抓包 抄襲夏綠蒂公主",
+          "url": "https://istyle.ltn.com.tw/article/41926",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "美4州聯手告美中AI巨頭　OpenAI、阿里巴巴列被告",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5675137",
+          "title": "謝新達沒死！豬哥亮賀歲片暌違10年回來了：ㄟ唉就不會死",
+          "url": "https://ent.ltn.com.tw/news/breakingnews/5676693",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "川普真說「不支持賴清德」？矢板明夫拆解新華社話術：劍指2028大選",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5675121",
+          "title": "公務員出現逃亡潮？ 銓敘部：近5年平均辭職率1.02％",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5676701",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "2027投資必看！命理師揭「大老闆6面相」 跟對他們賺翻",
-          "url": "https://ent.ltn.com.tw/news/breakingnews/5675080",
+          "title": "「女戰神」王美惠將任嘉義市長 淚灑立院：返鄉承擔新使命",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5676725",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "「鄭盧會」未觸及2028敏感議題 為下次會面預留空間",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5675130",
+          "title": "高雄鼓山輪渡站斥資近6千萬改造 全新港灣門戶亮相",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5676726",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "川普稱澤倫斯基不想終戰 馬克宏挺烏拒投降式和平",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5675126",
+          "title": "阿伯嗆年輕人禁坐博愛座 台鐵霸氣換車放生網讚爆",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5676648",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "誰規避監督？沈伯洋反擊：藍白都拒絕向公督盟交出兼職資料喔",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5675089",
+          "title": "頭份中興路發生死亡車禍 民代會勘盼改善交通",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5676711",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "陸軍參謀官冒名擅改5公文代價大！法院判罰20萬+記過調地",
-          "url": "https://news.ltn.com.tw/news/society/breakingnews/5675116",
+          "title": "世新「舍我學運」立院抗議 跨黨派立委開轟憂恐掀私校骨牌效應",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5676680",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "2028藍白合？黃國昌證實上週見盧秀燕 歡迎管中閔加入民眾黨",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5675122",
+          "title": "金門軍人「裸絞」勒斃同婚配偶 伴屍3天上網查抗辯…出庭全認罪",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5676720",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "川習四會卻愈走愈遠？白宮對中主導權恐移轉國會 黃仁勳是關鍵",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5675120",
+          "title": "知名電台董座砸6.7億買廠房！ 再花2.16億買隔壁加油站",
+          "url": "https://estate.ltn.com.tw/article/29708",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "南韓晶片工程師遭中國判刑！涉間諜罪判8年 女兒出面喊冤",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5675078",
+          "title": "台中爆首例本土茲卡 疾管署籲少去咬人狗坑！山友照爬",
+          "url": "https://health.ltn.com.tw/article/breakingnews/5676719",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "中國稱川普「不支持賴清德想法」 學者：為強化習近平2027連任正當性",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5675115",
+          "title": "程予希劇中私密片外流！開直播霸氣認了：跟你拚了",
+          "url": "https://ent.ltn.com.tw/news/breakingnews/5676675",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "馬丁老爹第7度來台南！美聲送歲末祝福 12/18還有一場",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5675102",
+          "title": "NBA》未滿20歲就在老詹面前大三元 佛拉格史上第一人",
+          "url": "https://sports.ltn.com.tw/news/breakingnews/5676679",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "「女戰狼」中國副外長華春瑩 再度出任外交部發言人",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5675117",
+          "title": "澳門移交27週年  陸委會：北京施政指導態勢不言而喻",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5676718",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "重新開館！43歲彰化縣圖變身 大家都愛「漫畫打卡牆」",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5675108",
+          "title": "38萬毛孩有福了！台中砸8千萬建全國首座「公立寵物紀念園區」 明年啟用",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5676710",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "作戰輸在起跑點？美軍AI落後民間3個世代 川普急討1.65兆補破網",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5675114",
+          "title": "二審認「並非沒有更生改善可能」！林信吾殺2警卻逃死改判無期理由曝",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5676712",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "台中議長副議長之戰「綠白合」或「藍白合」？  江和樹表態了",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5675113",
+          "title": "媒體狂問2028！盧秀燕只談「最想做的工程」：全國首座明年啟用",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5676698",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "白營拒交兼職資料卻追查他 沈伯洋：我覺得這就是雙標",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5675103",
+          "title": "9縣市大會師！賴清德明辦新科首長策勵營 重量級卡司登場",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5676678",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "獨家》高雄義警民防福利加碼 明年補助躍升六都最高",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5675112",
+          "title": "美古緊張關係升高 古巴更新國防計畫、強化軍事戒備",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5676619",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "可可聖誕樹回娘家！串聯萬巒可可園區璀璨燈飾 營造南國慶典秘境",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5675093",
+          "title": "心疼鄭麗文抵押房產 黃復興發起網路捐款行動力挺",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5676665",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "晶片股回神！美光奪蘋果大單股價暴衝6％ 費半漲逾4％",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5675107",
+          "title": "總統府羊年春聯「八方吉羊」亮相！ 元旦起開放索取",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5676697",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "金門新地標 大佛園區33公尺高「文殊菩薩聖像」揭幔",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5675095",
+          "title": "想當渣男卻先暈船！190公分鮮肉追哥竟追到變戀愛腦",
+          "url": "https://ent.ltn.com.tw/news/breakingnews/5676671",
           "tier": 2,
           "seen_count": 1
         }
@@ -914,721 +735,817 @@
     {
       "name": "Technology",
       "anchor": "Technology",
-      "archive_url": "./history/2026-12-16_20-57/index.html#Technology",
+      "archive_url": "./history/2026-12-18_04-54/index.html#Technology",
       "stories": [],
       "watchlist": [
         {
-          "title": "Bots have taken over the internet. The data confirms it",
-          "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+          "title": "韓國對美投資將再撥 2,515 億元，推動德州燃氣發電計畫",
+          "url": "https://technews.tw/2026/12/18/south-korea-us-investment-texas-gas-power/",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "Modernizing enterprise infrastructure for AI",
-          "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+          "title": "Wolfspeed 獲美光溢價入股攻碳化矽散熱  股價暴衝",
+          "url": "https://finance.technews.tw/2026/12/18/why-wolfspeed-stock-is-getting-a-big-boost-from-micron/",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
-          "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+          "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
+          "url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "Making data security an advantage in the AI era",
-          "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+          "title": "美光示警出口管制和中國需求疲弱，記憶體晶片市場承壓",
+          "url": "https://technews.tw/2026/12/18/micron-export-controls-weak-china-demand-memory-market-pressure/",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "Introducing AI @ Work",
-          "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
+          "title": "美光財測暴雷拖累！英柏得掛牌上市首日衝 40 元後遇亂流震盪",
+          "url": "https://finance.technews.tw/2026/12/18/stock-market-turbulence/",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "十家企業合資成立控股公司，台灣數位產業瞄準日本、東南亞市場",
-          "url": "https://finance.technews.tw/2026/12/16/moea-smes/",
+          "title": "Meta AI 眼鏡測試開放 Muse 助理，自訂喚醒但功能有侷限",
+          "url": "https://technews.tw/2026/12/18/muse-on-ai-glasses-is-starting-to-roll-out-in-the-us-only/",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "美南加州警破獲重大貨運竊案，追回逾 2 億美元輝達晶片並逮兩嫌",
-          "url": "https://technews.tw/2026/12/16/nvidia-chips-stolen-recovered-southern-california/",
+          "title": "班艾佛列克：AI 沒有意識，「只是浮點運算」",
+          "url": "https://technews.tw/2026/12/18/ben-affleck-says-ai-isnt-conscious-its-floating-point-calculations/",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "美軍對伊朗作戰折損過多，通用原子重啟 MQ-9A「死神」產線",
-          "url": "https://technews.tw/2026/12/16/ga-asi-announced-the-mq-9a-production-has-restarted/",
+          "title": "Muse 爆紅助攻祖克柏，身價飆 2,327 億美元超車佩吉登全球第三富豪",
+          "url": "https://finance.technews.tw/2026/12/18/zuckerberg-net-worth-surpasses-page/",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "白宮盤點 G20 成果，川普締印越貿易協議、促俄烏停火",
-          "url": "https://technews.tw/2026/12/16/white-house-g20-trump-vietnam-trade-deal-russia-ukraine-ceasefire/",
+          "title": "Nike Q2 財報踢鐵板  大中華區營收暴跌 29%",
+          "url": "https://finance.technews.tw/2026/12/18/nike-q2-results-show-greater-china-revenue-plunges-29-percent/",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "黃仁勳婚外情、晶片走私疑雲延燒，傳紐約州跟進調查輝達",
-          "url": "https://technews.tw/2026/12/16/jensen-huang-affair-chip-smuggling-new-york-investigates-nvidia/",
+          "title": "Anthropic 公開 Claude 代理提出的數百項生物學「猜想」，撥 1 億美元請科學家驗證",
+          "url": "https://technews.tw/2026/12/18/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "電價確定不調漲，台電今年可望不虧損",
-          "url": "https://technews.tw/2026/12/16/electricity-prices-no-rise-taipower-subsidy-no-loss/",
+          "title": "OpenAI 前研究員示警：超級 AI 訓練應暫停數十年，批內部審查淪為作秀",
+          "url": "https://technews.tw/2026/12/18/openai-ex-researcher-warns-pause-superintelligence-training-decades-safety-theater/",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "推敲筆跡、重建碎紙圖像，GPT‑6.3 Astra 模型展現強大視覺處理能力",
-          "url": "https://technews.tw/2026/12/16/gpt%e2%80%916-3-astra-pushes-the-frontier-in-coding-visual-design-and-professional-work/",
+          "title": "Agility 人型機器人客戶增 3 成、商機看俏  股價飆",
+          "url": "https://finance.technews.tw/2026/12/18/agility-humanoid-robot-customer-base-grows-30-percent/",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "光進銅退劍指輝達供應鏈！台鋼組「光通訊五虎將」拚 2028 年放量",
-          "url": "https://finance.technews.tw/2026/12/16/end-to-end-ai-optical-communication-ecosystem/",
+          "title": "強敵環伺  傳微軟 Copilot 新增訂戶季減逾六成",
+          "url": "https://technews.tw/2026/12/18/microsoft-withheld-copilot-figure-after-seat-growth-slowed-sharply/",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "字節跳動 11 月底大模型業務 ARR 已逾 500 億人幣",
-          "url": "https://finance.technews.tw/2026/12/16/bytedances-llm-business-arr-exceeds-50-billion-yuan-by-late-november/",
+          "title": "ChatGPT 對話不會說刪就刪，官方揭露留存與訓練規則：按讚、暫時聊天也藏風險",
+          "url": "https://infosecu.technews.tw/2026/12/18/chatgpt-privacy-risks/",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "空巴擴大美國製造布局  A350 機身廠擴建逾五成",
-          "url": "https://finance.technews.tw/2026/12/16/airbus-expands-us-manufacturing-operations/",
+          "title": "OTP 退場進入倒數！富邦、台新新光、國泰金啟動「以 AI 制 AI」防線",
+          "url": "https://finance.technews.tw/2026/12/18/out-of-otp-begins/",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "台普威攜手東電、盛齊綠能，投資澳洲五座儲能案場",
-          "url": "https://technews.tw/2026/12/16/top-power-tepco-solar-gipsum-australia-energy-storage-investment/",
+          "title": "川普稱降息有助政府還債  直言華許令人失望",
+          "url": "https://finance.technews.tw/2026/12/18/trump-says-rate-cuts-would-help-government-repay-debt/",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "美貿易代表：美中有望短期延長休兵，將促改善稀土供應",
-          "url": "https://technews.tw/2026/12/16/us-china-trade-truce-extension-rare-earth-supply/",
+          "title": "機器學習將核融合電漿分析從數小時縮至數秒，IEA 示警 AI 同步排擠能源創新資金",
+          "url": "https://technews.tw/2026/12/18/ai-cuts-fusion-plasma-analysis-from-hours-to-seconds/",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "EML、CW-DFB LD 晶片成 AI 時代戰略資產，2031 年市場需求估達 49.5 億顆",
-          "url": "https://technews.tw/2026/12/16/eml-cw-dfb-ld/",
+          "title": "減塑不能只靠消費者，研究：約束生產端減碳效益近三倍",
+          "url": "https://technews.tw/2026/12/18/who-is-to-blame-for-the-plastic-flood-western-policies-shift-toward-controlling-the-source/",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "DoorDash 併購案阻力增  議員憂不利競爭、勞權",
-          "url": "https://finance.technews.tw/2026/12/16/doordash-acquisition-faces-growing-opposition/",
+          "title": "影子圖書館 Anna′s Archive 疑遭執法行動、管理者被鎖在伺服器外，嘆「很可能就此終結」",
+          "url": "https://technews.tw/2026/12/18/annas-archive-which-fed-the-ai-behemoth-is-now-being-devoured/",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "特斯拉前高層升任通用汽車總裁  接班呼聲高",
-          "url": "https://finance.technews.tw/2026/12/16/sterling-anderson-to-become-general-motors-president/",
+          "title": "英特爾 Nova Lake-S 晶粒首曝：144MB BFC 快取＋台積電 N2P 直球對決 AMD X3D",
+          "url": "https://technews.tw/2026/12/18/intel-nova-lake-specs-leaked/",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "波士頓動力與 Veho 合作，Spot 機器狗 2027 年投入美國包裹最後一哩配送",
-          "url": "https://technews.tw/2026/12/16/boston-dynamics-to-deploy-spot-robots-for-parcel-delivery-in-u-s/",
+          "title": "imec 攜手三星、ASML 以 High-NA EUV 單次曝光 18 奈米曲線導線，評估可省 9% 金屬用量",
+          "url": "https://technews.tw/2026/12/18/samsung-imec-and-asml-demonstrate-high-na-euv-single-patterning-of-curvilinear-metal-layouts-at-18nm-pitch/",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "借鏡 Apple 與 Google 收割史！凱基投信破除降規與緊縮三大迷思",
-          "url": "https://technews.tw/2026/12/16/descale/",
+          "title": "美商務部長稱黃樂很快被起訴，參院作證五大重點一次看",
+          "url": "https://technews.tw/2026/12/18/us-commerce-secretary-huang-le-indicted-senate-testimony-key-takeaways/",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "麥可貝瑞逆勢布局港股：京東、美團賣壓有望衰竭",
-          "url": "https://finance.technews.tw/2026/12/16/michael-burry-bets-against-the-trend-on-hong-kong-stocks/",
+          "title": "OpenAI 首款硬體甜甜圈造型 AI 喇叭延至最快 2027 年 3 月，並加入企業應用",
+          "url": "https://ccc.technews.tw/2026/12/18/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "美報告揭露：共軍逾 300 度求購輝達晶片，從核武情蒐到「機器人士兵」成國安新隱憂",
-          "url": "https://technews.tw/2026/12/16/chinese-military-seeks-nvidia-chips/",
+          "title": "iPhone 18 模型機曝光，傳取消相機凸台設計",
+          "url": "https://technews.tw/2026/12/18/iphone-18-dummy/",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "DRAM 價格「意外逆轉」 通用型飆漲、高於 HBM",
-          "url": "https://technews.tw/2026/12/16/conventional-dram-prices-surpass-hbm/",
+          "title": "OpenAI、甲骨文天然氣管線全票獲批，BE 股價大漲逾 10%",
+          "url": "https://technews.tw/2026/12/18/openai-oracle-gas-pipeline-approved-be-stock-surges/",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "台灣地熱如何走向規模化？業者點出四大瓶頸",
-          "url": "https://technews.tw/2026/12/16/taiwan-geothermal-development-bottlenecks-regulations/",
+          "title": "美光砸 250 億美元在紐約州 Marcy 建首座美國 HBM 先進封裝基地，並與 Wolfspeed 簽 6 億美元協議",
+          "url": "https://technews.tw/2026/12/18/micron-to-invest-25-billion-in-marcy-new-york-for-its-first-u-s-advanced-packaging-site-for-high-bandwidth-memory/",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "香港推動發展黃金市場，擬建 500 噸黃金倉庫",
-          "url": "https://finance.technews.tw/2026/12/16/hong-kong-gold-market-500-ton-vault/",
+          "title": "imec 展示 3D NAND 快閃記憶體先進高壓元件，滿足資料儲存與 AI 成長需求",
+          "url": "https://technews.tw/2026/12/18/imec-demonstrates-advanced-high-voltage-devices-for-3d-nand-flash-memory/",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "境外業者導航基準站可涵蓋 70 座軍營，國安局掌握位置全面查緝",
-          "url": "https://technews.tw/2026/12/16/foreign-navigation-stations-cover-military-camps-nsb-crackdown/",
+          "title": "長鑫存儲斥資 26 億港元入股中興通訊約 3%，中國晶片供應鏈綁得更緊",
+          "url": "https://technews.tw/2026/12/18/chinas-cxmt-to-buy-3-percent-stake-in-telecom-supplier-zte/",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "Rapidus 靠輝達加速 2 奈米開發，外媒看 SRAM、製程穩定性挑戰未解",
-          "url": "https://technews.tw/2026/12/16/rapidus-nvidia-digital-twins/",
+          "title": "Google 搜尋新限制！未登入用戶看 30 筆結果就卡關，衝擊 SEO 工具",
+          "url": "https://technews.tw/2026/12/18/google-search-enforces-login-requirement-after-30-results/",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "美而快跨足記憶體轉虧為盈！副董何添順曝 DRAM 與 NAND Flash 兩樣情",
-          "url": "https://finance.technews.tw/2026/12/16/v-color-dram/",
+          "title": "首款 Max 機型走入歷史，蘋果停止 iPhone XS Max 維修服務",
+          "url": "https://technews.tw/2026/12/18/iphone-xs-max-obsolete/",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "射程挑戰 1,000 公里，洛馬首度用海馬斯試射增程型 PrSM",
-          "url": "https://technews.tw/2026/12/16/lockheed-martin-successfully-test-fired-prsm-inc-4-with-himars/",
+          "title": "Meta 強攻企業級 AI 市場，預計 2027 上半年推出「Muse 企業版」",
+          "url": "https://technews.tw/2026/12/18/meta-enterprise-ai-strategy/",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "眾議員大轉彎  籲支持輝達、讚黃仁勳是貝比魯斯",
-          "url": "https://finance.technews.tw/2026/12/16/brian-mast-shifts-stance-to-support-jensen-huang/",
+          "title": "美國會通過法案，至少 15 年禁中國車進口、製造及銷售",
+          "url": "https://technews.tw/2026/12/18/us-passes-bill-to-ban-chinese-cars/",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "假職缺真參軍，科技巨頭聯手揭露俄企濫用 AI 設招募陷阱",
-          "url": "https://infosecu.technews.tw/2026/12/16/tech-giants-expose-russian-ai-recruitment-traps/",
+          "title": "記憶體現貨價格修正，SK 海力士郭魯正澄清：AI 記憶體景氣尚未反轉",
+          "url": "https://finance.technews.tw/2026/12/18/sk-hynix-clarifies-ai-memory-market-has-not-yet-turned-around/",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "換新 SIM 卡更安全！愛立信談 5G SA 優勢：可防堵偽基地台詐騙",
-          "url": "https://technews.tw/2026/12/16/ericsson-2026-5g-sa/",
+          "title": "Gogoro 轉型交出成績單，2026 銷量增長 20%",
+          "url": "https://technews.tw/2026/12/18/gogoro-2026-report/",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "美 FDA 核准血液檢測產品，一次抽血揪出多種癌症訊號",
-          "url": "https://technews.tw/2026/12/16/fda-approves-blood-test-multiple-cancer-signals/",
+          "title": "分析師：英特爾 14A 製程仍朝 2028 年量產目標前進，晶圓代工業務維持穩健",
+          "url": "https://technews.tw/2026/12/18/intel-ceo-lip-bu-tans-execution-is-leading-to-intact-foundry-business-performance/",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "聯電與 Silicon Box 攜手推進面板級封裝解決方案，推動可擴展的 2.5D 與 3D 整合",
-          "url": "https://finance.technews.tw/2026/12/16/umc-and-silicon-box-collaborate-to-advance-panel-level-packaging-solutions/",
+          "title": "觀測 14 年，《科學》：311 地震板塊重啟地震週期",
+          "url": "https://technews.tw/2026/12/18/2014-science-311-earthquake-reactivated-seismic-cycle/",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "特斯拉輔助駕駛獲歐盟成員國支持，可望全境推出",
-          "url": "https://technews.tw/2026/12/16/tesla-autopilot-eu-support-pan-european-launch/",
+          "title": "AIT 密電爆台灣淪 AI 晶片走私樞紐，12 億美元輝達 Blackwell Ultra 恐流入中國",
+          "url": "https://technews.tw/2026/12/18/us-telegram-taiwan-ai-chip-smuggling-hub/",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "蘋果 50 週年遇上「50 號」主機板，賈伯斯親筆編號 Apple-1 拍賣估價上看百萬美元",
-          "url": "https://ccc.technews.tw/2026/12/16/steve-jobs-autographed-apple-1-computer-million-dollar-auction/",
+          "title": "富國銀行看好 2027 年半導體營收成長 42%，AMD、博通列首選，降評美光",
+          "url": "https://finance.technews.tw/2026/12/18/wells-fargo-forecasts-42-growth-in-semiconductor-revenue-by-2027/",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "Anthropic 公司 AI 代理量達員工八倍，卻出現代理自建官僚流程的「瞎忙」問題",
-          "url": "https://technews.tw/2026/12/16/ai-agents-are-running-into-a-busywork-problem/",
+          "title": "莫德納 mRNA 膀胱癌疫苗傳喜訊  盤中狂飆近 28%",
+          "url": "https://finance.technews.tw/2026/12/18/moderna-merck-say-individualized-cancer-vaccine-showed-promising-early-signs-in-bladder-cancer-trial/",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "你的 AI 代理背叛了你，新型病毒鎖定 AI 開發工具",
-          "url": "https://infosecu.technews.tw/2026/12/16/ai-hulud/",
+          "title": "Megaspeed 列黑名單時程惹議，美商務部長歸咎財長及貿易代表",
+          "url": "https://technews.tw/2026/12/18/megaspeed-blacklist-timeline-controversy-commerce-secretary-blames-treasury-trade/",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "美超微整合 DCBBS 主動式服務與 SuperCloud 軟體套件及 AI 驅動維運，提供 99.9% GPU 及 AI 基礎設施正常運作時間保證",
-          "url": "https://technews.tw/2026/12/16/supermicro-dcbbs-supercloud-ai-operations-99-percent-gpu-infrastructure-uptime/",
+          "title": "力旺搭上 PQC 安全升級浪潮，大摩目標價上調至 4,100 元",
+          "url": "https://finance.technews.tw/2026/12/18/ememory-rides-the-wave-of-pqc-security-upgrades/",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "美國加速核能復興，DOE 擴大人才培育及安全訓練",
-          "url": "https://technews.tw/2026/12/16/us-accelerates-nuclear-revival-doe-workforce-safety-training/",
+          "title": "名錶品牌OMEGA線上商店漏洞被濫用，外洩2017至2021年下單客戶個資",
+          "url": "https://www.ithome.com.tw/news/181469",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "【金融業AI轉型】「AI就是IT，IT就是AI」，玉山金控要打造企業級AI基礎架構",
-          "url": "https://www.ithome.com.tw/news/181404",
+          "title": "美國CISA警告思科、Fortinet、Veeam、SAP等22個漏洞遭積極利用",
+          "url": "https://www.ithome.com.tw/news/181468",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "歐盟研議AI代理人共通身分驗證機制，為政府數位服務做好迎接AI代理人的準備",
-          "url": "https://www.ithome.com.tw/news/181402",
+          "title": "Anthropic強化Claude語音功能，支援跨App寫作及以語音交付任務",
+          "url": "https://www.ithome.com.tw/news/181466",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "北美擬強化電力產業供應鏈資安規範，設備部署後仍須定期評估風險",
-          "url": "https://www.ithome.com.tw/news/181401",
+          "title": "PHP發布關鍵安全更新，修補存在逾20年的Apache元件重大漏洞",
+          "url": "https://www.ithome.com.tw/news/181465",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "日本政府揭基層醫療資安落差，針對網攻制定BCP的診所不到3成",
-          "url": "https://www.ithome.com.tw/news/181396",
+          "title": "Mistral公布和Nvidia合作的Mistral 5 NemoChonks模型家族，規模小但效能強大",
+          "url": "https://www.ithome.com.tw/news/181464",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "趨勢科技揭露遭遇利用NemesIIS漏洞的攻擊，合作夥伴入口網站帳密外洩",
-          "url": "https://www.ithome.com.tw/news/181371",
+          "title": "Node.js 26解析JSON有重大漏洞，遠端攻擊者無須登入就能使應用程式當機",
+          "url": "https://www.ithome.com.tw/news/181462",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "疑似AI代理利用Citrix NetScaler漏洞發動攻擊，6小時內完成偵察、組態竊取及建立Shell",
-          "url": "https://www.ithome.com.tw/news/181374",
+          "title": "大同、和泰、寬宏藝術、台智雲揭露資安事故",
+          "url": "https://www.ithome.com.tw/news/181460",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "包含NASA在內的多個美國政府機關遭駭客利用AI工具入侵，破口是NemesIIS漏洞",
-          "url": "https://www.ithome.com.tw/news/181373",
+          "title": "歐盟認定TikTok成癮性設計違反《數位服務法》，開罰19.1億歐元",
+          "url": "https://www.ithome.com.tw/news/181459",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "台船API網站遭駭客未經授權存取，緊急暫停對外連線",
-          "url": "https://www.ithome.com.tw/news/181369",
+          "title": "Anthropic公開數百項AI生物學猜想，提供最高1億美元研究補助",
+          "url": "https://www.ithome.com.tw/news/181458",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "盧森堡政府遭遇利用NemesIIS漏洞的攻擊，駭客入侵多臺伺服器並滲透政府內部網路",
-          "url": "https://www.ithome.com.tw/news/181363",
+          "title": "回顧2026年網路安全態勢，Cloudflare觀察漏洞利用相關流量占比倍增、HTTPS後量子加密採用率逾7成",
+          "url": "https://www.ithome.com.tw/news/181425",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "微軟強化裝置端AI影像處理技術，可改善遊戲串流、手震影片畫質；VSR API首度支援GPU",
-          "url": "https://www.ithome.com.tw/news/181368",
+          "title": "企業加速部署AI，資安防護卻未能跟上，Accenture調查僅一成大型企業具備足以因應AI威脅的安全措施",
+          "url": "https://www.ithome.com.tw/news/181405",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "Google更新Chrome 159，修補236個漏洞",
-          "url": "https://www.ithome.com.tw/news/181367",
+          "title": "NIST發布新版AI風險管理框架草案，強調持續風險評估與AI代理權限控管",
+          "url": "https://www.ithome.com.tw/news/181372",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "Anthropic揭露AI代理人規模已達員工人數8倍",
-          "url": "https://www.ithome.com.tw/news/181366",
+          "title": "美國汽車保護主義再升級　國會拍板15年禁令、中系車封堵直至2042年",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778644_AON7OFQD3AKIL55NKSPUO",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "DIGITIMES Today：三星估2030進入DDR6時代 | 習近平借勢搶攻全球AI治理話語權 | 中國機器人進入生死淘汰賽",
-          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778458_72752A0Y4ADP6V93MJOAG",
+          "title": "Claude新推Quick Write　使用者開口能寫信、改文字",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778658_J0951Z7L6SP9Y7749B7YG",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "宏正跨海應援台韓犀牛外交 助六福村白犀牛赴韓聯姻",
-          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777895_HFQ9FKZ28OAMSN67NQ6V5",
+          "title": "NVIDIA賣12.7萬顆H200晶片給中國　美國商務部長揭放行內幕",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778663_YK77CJ2C5GYTEK41KASY9",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "NVIDIA and Chip Leaders Advance AI-Defined Semiconductor Manufacturing",
-          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778274_UJE1IRAZ8JOQ7D3TOSQK3",
+          "title": "美國財長劃定對中AI晶片出口界線　H200成性能天花板",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778661_K7U5S4K575LW6100EJLPG",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "十銓科技升級打造S845嵌入式儲存方案  聚焦嚴苛邊緣運算",
-          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777899_TLH7LLLULOYQPC8HR0I1E",
+          "title": "NVIDIA收購Hugging Face仍要過歐美監管　高層保證平台維持中立",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778654_6VC5SLMG6QA8O33CWLZ1Y",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "保瑞藥業升級SAP ERP東捷資訊助攻集團資料整合",
-          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778271_98F1E04J837X810OY2RSV",
+          "title": "質疑寬頻計畫偏袒SpaceX　民主黨參議員要求商務部說明",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778655_XJP7JQ3E4RJDN16X0KWOX",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "群義全球OXO超薄塗層  搶進先進封裝與ESG商機",
-          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778085_1Y0LCWVS9GGWU84L68QDB",
+          "title": "逾36次提及「貿易團隊」劃清界線　美商務部長指財長、貿易代表主導對中讓步",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778641_ZLV77FYV37OPG92GXDURZ",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "Canon與年輕世代一同響應國際志工日 親送蔬果溫暖育幼院童",
-          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777893_1S19A5RH8Z95E74TYTR1S",
+          "title": "NVIDIA海外AI晶片改賣為租　傳每小時先收5美元再分潤",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778650_FQX7JYXF42MEVI1771DOQ",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "EnGenius展現AI與網通整合實力 智慧人流管理落地台中轉運中心",
-          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778140_LQS2PD173M9JCH150ZRXX",
+          "title": "PQC導入IC設計　安謀中國推安全IP布局AI與車用市場",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778648_DDR5YTQP53OOQT7E0CERU",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "台積電AZ、德州再擴廠！　近3千億美元投資「關鍵在電力」",
-          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778390_MFC4MZN18QDNU411I6WOT",
+          "title": "第一化成EMB、電動車冷卻模組導入豐田　鎖定2028年放量",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778653_BLW5YKBL6MKIKA29R8ETR",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "成熟工業應用僅3成　台廠看人形機器人「有需求但上工難」",
-          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778396_LIM47FR08TEPQ97OB0G37",
+          "title": "美中AI護欄共識恐添變數　川普時隔一日態度轉趨保留",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778649_J6F7MVOQ3H8R3XLMWZC6X",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "Anthropic簽15年長約租用雪梨資料中心　昆士蘭計畫仍待審",
-          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778438_OLB5N91N2V6WI99HRONSR",
+          "title": "三菱化學攜日本製鋼所攻克6吋低缺陷GaN基板　瞄準2029年度量產",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778646_X5Y7LAB13TC4XF7YBJI9T",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "機器人上工前先特訓　和椿打造250坪數據採集中心",
-          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778391_NBR2N2GLLOOQIP07GTVYW",
+          "title": "美光赴紐約州建美國首座HBM封裝廠　與蘋果、Wolfspeed簽署協議",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778651_JE47FYTZ4R6NBK2NRL458",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "Anthropic揭AI未引爆失業潮　年輕求職者卻先感受寒意",
-          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778399_P3C4M6EF8OLU9XLXST7C1",
+          "title": "長約恐不再是保障？　中國科技巨頭傳要求三星、SK海力士減量降價",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778652_4C47YJL84F42DI3K1SDS1",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "美國空軍CCA首次演習中發射實彈　驗證無人機協同飛行任務",
-          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778263_6JC1BFCG7FU59T2M3OUVS",
+          "title": "美光1QFY27營收暴增366%　2QFY27財測未達高標",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778645_AQE5WHEY5QRIZY4J8U7E3",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "台鋼集團看好AIDC需求延續　光通訊產品明年送樣、後年初放量",
-          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778403_PLD30YLD1AH0ES2M7DKJW",
+          "title": "蘋果強化中國帳戶管理　跨區切換須手機號驗證、等待期90天",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778642_5CY7XDWX3IDUEC3A5JTG2",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "德宏迎E-glass缺貨漲價紅利　2H27拚LowDK2、Q-glass出貨",
-          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778387_C2222U3R9VWOUD6CRHWQ1",
+          "title": "美商務部長聽證會駁斥議員「一派胡言」　稱將推新規追蹤晶片定位",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778638_3HH5FF0S4BT25Q76825Q8",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "科技1分鐘：台日簽署EFA　深化半導體、AI與量子合作",
-          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778465_TRB3V9WR7A0VEX4Q0F0DR",
+          "title": "鎖定AI PC與邊緣運算　勝德國際擴大HPC智慧機櫃PDU布局",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778647_4KR7295E3ET7AR8UXZANP",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "三星MX事業召開全球策略會議　S27定價與數位醫療成焦點",
-          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778409_VJP56MK0L6V9ZFLYUZLD8",
+          "title": "美商務部長參院作證：NVIDIA若未盡責KYC恐吞重罰　稱應對黃仁勳進一步調查",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778639_30953NL54W0IPJ8I0AMTK",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "川普力推SI納入G20公報　習近平借勢搶攻全球AI治理話語權",
-          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778385_OO64M6NY7GFXA56GRKDX8",
+          "title": "DIGITIMES Today：三星、台積電擴大德州投資 | 評析：若北京祭出稀土王牌 | 2027全球科技業的「十大變數」導論",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778596_BTJ46M62L2OX475N2T0VS",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "歐盟放行、中國陷持久戰　Tesla輔助駕駛冰火兩重天",
-          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778411_HE636G6Z2MQPKP0BTXNGH",
+          "title": "精誠獲微軟新版Azure認證 助攻企業AI應用落地",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777901_LPBLNEDDLEFHOW2Z1P0GK",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "電動車邊開邊充電　電裝攜東京大學推動無線供電實用化",
-          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778329_73F2T3VV3CC05Q8RCRCTQ",
+          "title": "愛德萬測試推出HA1210晶粒級針測機 滿足大規模量產測試需求",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777591_L236Z1R78FQTTJ2ZOPO6F",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "AI與量子破解壓力漸增　企業密碼治理能力為數位信任根本",
-          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778378_IDD2JS7885K8DH7QLUK4N",
+          "title": "ROHM發售Solist-AI入門評估套件",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778170_1O12NIP36DRWWZ13Q57VF",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "一般DRAM價格反超HBM　SK海力士為何逆勢提高HBM投片比重？",
-          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778196_8C42XVVJ8UT5JU76BIFYM",
+          "title": "為AI供電：48V分比式電源架構大幅降低熱損耗",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778413_V725TROF0PF2CY4YYNEY9",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "穿戴式晶片商機倍增可期　傳DB HiTek打入Meta AI眼鏡供應鏈",
-          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778407_Y283N70F16M8QL6LOB608",
+          "title": "宏正智慧顯示快速充電器取得設計專利 獨家三模式GUI介面",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777900_VNM8A4WW1DAI6KL1L3OHB",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "三星半導體分紅爭議延燒　合規監察委員會擬直接對話工會",
-          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778300_T662XQET1DKRIAL3NK0DV",
+          "title": "AI讓半導體AOI再進化 MVTec World Tour揭HALCON 26.11新功能",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778437_MH55AR2O26UX1I8XN3X6P",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "出貨稱冠暗藏倒閉潮　中國機器人進入生死淘汰賽",
-          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777461_SZG5VBBZ5VODGN2YUGRN0",
+          "title": "美方禁令力阻中國半導體突圍　「微影設備」國產化率不到2%",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778562_QZR68Z4Q5EJM0C3J8GAYG",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "不讓海信專美　樂金首款「四色LED＋彩色濾光片」Micro RGB電視CES面市",
-          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778383_WQ222RH79PSORQ2V79C08",
+          "title": "美國晶背供電管制台灣未列豁免　採台積A16產品設計時程添變數",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778531_S4S4SU224ZS5EH0TKO4M7",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "Vera Rubin只租不賣後　NVIDIA走向AI基礎設施營運商",
-          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778386_JB02CQD6924QT95DO3BY6",
+          "title": "台鋼啟動科技轉型　動員20家公司搶攻光通訊、AI與能源五大領域",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778548_TN16JSQ33VF1M69D3943N",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "沒有百年造車監管經驗護體　AI機器人普及受限？",
-          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778382_1ES4L0CN77XJM13DH5MEC",
+          "title": "（獨家）達運精密製造力注入生醫產業鏈　微一器官晶片出貨三級跳",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778536_ZPE4N0214Q1ARK5O9HTWV",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "德州變天，Tesla會繼續留在德州嗎？",
-          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778236_3Z93453A28KW7V7R9CTVA",
+          "title": "【動物農莊】鴿們聊華碩超越樂金　成為LGD OLED用監視器面板最大客戶",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778435_NWD3AQAJ43R8034QG4K1N",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "旺季促銷激不起需求浪花　可撓式OLED手機面板價格萎靡",
-          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778370_O632ZKJ08F2T1XLTYWT2U",
+          "title": "半導體賺翻、手機家電卻連虧　三星DX部門主管「全面凍薪」",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778488_PNT5QBJ67T1TCN9TX0ZZ6",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "英特爾晶圓代工出奇招　不綁自家製程、以設計支援拉攏南韓NPU業者",
-          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778346_5IP2NXT55MHYGO5K2EBEP",
+          "title": "Neocloud前途堪慮　緯創林憲銘預估未來2年面臨激烈淘汰賽",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778582_QKG47IV294NT8R1OAH7Q5",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "光學供應鏈兩個世界　台廠搭非紅需求突圍",
-          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778360_V7T4HRXL5KLIZF122JA54",
+          "title": "川習喊合作、華府管制升級　中美晶片「貓捉老鼠」各有盤算",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778519_PGN6S9JE0OJAMRL9B23FJ",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "智駕晶片未受美國BIS新規影響　地平線、黑芝麻釋出合規出貨進展",
-          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778332_KJA4DXVD27ENMW3B917VB",
+          "title": "AI不只吃頻寬　流量與低延遲需求重塑電信網路",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778578_6U34FBI38P5FAF76WFR1V",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "商標申請現端倪　三星次世代手機最快2027「滑」麗登場",
-          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778362_2BZ4ORA25QVEUA3S2PG90",
+          "title": "利機均熱片比重達37%成主力　布局SSD下一波新成長",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778541_RE54T7GB5S8POF0DIX3IY",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "能源將納入新廠或擴產計畫　量化估算成必要條件",
-          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778381_88E2P1A09WUZT20RAXUDT",
+          "title": "臻鼎沈慶芳：AI客戶需求未放緩　美國管制對PCB影響有限",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778518_Y1V48ME22YSAD97IF824O",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "【漫圖秒懂】AI記憶體退熱　記憶體超級週期不再？",
-          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778129_24A24DC91GVNDILW7ZW5A",
+          "title": "AI代理深入企業工作流、人形機器人進駐產線　兩大AI應用迎商轉大考",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777736_VFU88BPC2YTLW07QQ20EY",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "烏前防長預言金屬機器人將接管戰場　籲西方科技巨擘加碼國防AI",
-          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778252_FWM1K51I6YTNXB1DDZVM1",
+          "title": "宏觀TV Tuner提前拉貨效應退潮　2027年寄望車用、智慧家庭",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778540_UOE60DNX3B78DR1PIDDBJ",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "AI改寫全球科技展版圖　CES八大晶片廠集結、IFA首設半導體專區",
-          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778244_CC21Q8P85ODRXA3PHR2TZ",
+          "title": "Google資安模型Gemini Titanium登場　兩天揪出百餘漏洞",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778581_HIY4IS4T95MLIP017HUR0",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "台積電、日月光與美光擴產現廠務商機　二、三線工程商搶進美國",
-          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778393_WQ22KVXKL3BP0Q2RGRMXR",
+          "title": "五角大廈擴軍無人系統　「菁英八強」砸逾百億美元",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778446_JFY5NXHD31A83A7LCM7H0",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "AI智慧座艙走向標配　車用鏡頭剛性需求浮現",
-          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778359_7Q646QB24VUO1WLCPMCIV",
+          "title": "評析：若北京祭稀土王牌反制MATCH法案　台積電赴美擴產恐難置身事外",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778507_YRO4FB601U6IH660PDJ5W",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "大讚玉晶光量產速度　3M執行長：EBO需求「非常龐大」",
-          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778363_1Z34ZWNM54LMTA4X9962X",
+          "title": "【動物農莊】鴿們聊資安新挑戰　三星、SK海力士開始防範智慧眼鏡",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778364_URL2SUMS7AHPUA338B2GA",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "跨足記憶體模組迎轉折　美而快2027年營收佔比挑戰過半",
-          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778388_FV1496OO7Q1NC09GNST28",
+          "title": "【Amy & Dr. Chip】Nscale資金壓力升高　Elon Musk：新雲端更難借錢",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778282_7U81GB0D9GD5IN127THVD",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "樂金Innotek砸3兆韓元擴產ABF載板　南韓、越南雙基地搶AI載板商機",
-          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778431_Q2V32Z5J4MRGQS0AC3011",
+          "title": "與美光攜手記憶體「美國製造」　蘋果布局供應鏈延伸雙重意義",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778554_BLG4S4JR6OEA7K3BZULKJ",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "愛立信周大企：5G SA將成新服務啟動開關以及6G的敲門磚",
-          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778402_FDN3FBI01DU4T01X8SNMG",
+          "title": "科技1分鐘：電子精密製造跨入生醫　器官晶片成新興研發工具",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778609_6IF5U8H415HN828ZHYJ5L",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "華為攜手泰國地方電力局　450MHz專網布局智慧電網",
-          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778459_VY75UY3T41GABOLEEJL1B",
+          "title": "（導論）AI盛世下的隱憂　2027年全球科技業的「十大變數」",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778555_J7A68HHB4OUHAB6JU46ZL",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "【動物農莊】美國眾議院通過新法案　禁售中國汽車至2042年",
-          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778267_KZV17WJN7NFOCI67ININ2",
+          "title": "施振榮造車夢「完成一半」　庫得電動物流車拚台灣市佔20%",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778492_D4939LFOL4YUBT17C74KN",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "三星估2030進入DDR6時代　LPDDR搶進AI伺服器掀世代交替",
-          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778397_TI02NJXCLBQZJR6NMIF2H",
+          "title": "（專訪）台灣電腦王國變AI供應鏈核心　是德：下一戰場在6G、新能源車與太空資料中心",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778611_Z4L5JUZ12AK6KI0IGJLTB",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "美國MATCH法案通過率逾9成　荷蘭攜ASML可能轉攻維修豁免",
-          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778366_IAS2TAM476FUSA52BFI61",
+          "title": "再生能源規範、電網限制夾擊　澳洲資料中心開發恐落後亞洲",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778589_8GW6IEJZ7O7KQ2LAY105F",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "為台灣經濟與就業注活水　經濟部專屬優惠政策獲國會支持",
-          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778379_VEE4KQLL6Q32MHLKUYQB8",
+          "title": "半導體撐起台灣近半經濟成長？　韓研究揭台韓產業依賴度差異",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778173_EW408TQR8CPKX32XQ8Y6W",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "日野小型電動貨車增設2噸級　ARCHION整合策略再下一城",
-          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778414_A5N3CDT32V84RA30X6RSA",
+          "title": "美國太空司令部揭四大戰力缺口　盟國資源整合與衛星部署雙軌並進",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778509_4014A6JG1BMYE684BNEN9",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "南韓政府攜SKT、Kakao、KT共同上陣　推免費AI代理「全民AI」",
-          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778334_BA42BWZV4TI93739H7OPV",
+          "title": "三星、台積電擴大德州投資　Abbott卸任前力築美國先進晶片製造重鎮",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778553_IIP41YCY66Y9QM2QW3SIW",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "【Amy & Dr.Chip】NVIDIA改變海外供貨模式　從晶片銷售轉向掌控AI算力",
-          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778262_A4M34RSI5YWNCF3U2MC64",
+          "title": "南韓Rebellions搶攻全球主權AI　台灣製造供應鏈扮關鍵角色",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778317_L6747L6I0P20AN8P2KQWC",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "巴基斯坦證實引進殲-35　中國第五代戰機外銷布局浮上檯面",
-          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778240_HRK15ONP5K5A0BL7ESRS8",
+          "title": "經濟大好無人囤地！央行宣布工業區閒置土管退場",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778534_6JQ66QVS2297I05CDXB8I",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "美國中資車禁令波及在地製造　比亞迪加州巴士廠拉警報",
-          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778408_BIS38EYS1M5XBU7EUTV3M",
+          "title": "NVIDIA改推AI晶片租賃　營收、折舊成本認列添變數",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778546_SLB6NDCS3ET8TF7NDNCZ9",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "三地製造搭配美國品牌通路應對關稅　岳豐2027審慎樂觀",
-          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778384_ARR4FLZZ7EYG695JH2WRK",
+          "title": "亞馬遜收購RIVR掀物流競爭　波士頓動力攜Veho搶最後一哩商機",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778549_G5W47UOP5YACSK8423IXZ",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "美國晶片條款闖關再敗、輿論從嚴　業者出口不敢押注鬆綁",
-          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778419_5SD3I3942ZN0068XUPOPS",
+          "title": "Kakao、Naver收緊搜尋API　南韓中小AI開發商恐失資料來源",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778277_3H93ZW7S6LLQM18Q62NC5",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "AI供應鏈面臨估值修正　華城變壓器訂單仍排至2030年",
-          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778392_5FL41ZVR8C08JK3TKDRA4",
+          "title": "【動物農莊】北海道太空港蓄勢待發　2028年新發射場可射衛星",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778239_M7D32NDH2AJ509L9HTOLT",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "【Amy & Dr. Chip】HBM不再是最貴的記憶體　SK海力士在賭什麼？",
-          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778265_4XG3VVOL5SIYEN674F8W3",
+          "title": "華興低溫照明成長動能發威　續攻全球食品與飲料設備市場",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778515_I0C68INM00JVAC6V5W9ZB",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "AI從單點提效走向全域整合　台灣製造業鴨子划水加速布局",
-          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778401_AIA5OJBJL13TQL2AVTQZQ",
+          "title": "三星、SK海力士2027營益上看千兆韓元　AI榮景暗藏反轉危機",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778415_MD931JV42J2IVK4G888EV",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "OpenAI承諾協助澳洲防禦網攻　稱開放權重是安全破口",
-          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778279_17M12CMQ84GVHI8OCWXHY",
+          "title": "【Amy & Dr. Chip】開發者也難掌握　Anthropic內部最強AI竟會隱瞞",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778460_RR75TU585IQQXA15M2L6X",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "讓 AI 成為高效協作團隊一份子，Atlassian 拆解企業 AI 規模化三大決策關鍵",
-          "url": "https://techorange.com/2026/12/16/atlassian-ai-teamwork-graph/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "title": "半導體換料，為何不能說換就換？",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778400_KC53PXLQ1ADTN7LZ3NWZ4",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "NVIDIA 首款決策模型 Nemotron 3.5 Decision 登場：快速、精準雙模式，AI 代理小型判斷更省",
-          "url": "https://techorange.com/2026/12/16/nvidia-nemotron-decision-model-for-agents/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "title": "H2U永悅健康加速訂閱制轉型　力拚2030年平台營收破億",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778544_J2B4LAFP5CM3Y332SX3MW",
           "tier": 2,
           "seen_count": 1
         },
         {
-          "title": "芬蘭總統在 G20 示警半年內恐有 AI 災難，稱失控 AI 代理「一定」牽涉其中",
-          "url": "https://techorange.com/2026/12/16/g20-stubb-ai-catastrophe-warning/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "title": "2027年為自駕服務商業化元年？　勤崴可望迎獲利新動能",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778493_I2Q5I6Q181JV4J4XCZITK",
+          "tier": 2,
+          "seen_count": 1
+        },
+        {
+          "title": "圖表1分鐘：台積電拍板德州建廠、三星加碼泰勒投資",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778601_L2A525JR1F18YC03VRVPO",
+          "tier": 2,
+          "seen_count": 1
+        },
+        {
+          "title": "科技產業營利頻創高峰　政府加碼重大公共建設",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778533_WBU4D21547QX4L2OW2O7G",
+          "tier": 2,
+          "seen_count": 1
+        },
+        {
+          "title": "自駕事業跨入貨運　Kakao Mobility最快2027實際驗證",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778436_8IV5SPT42P7Y20727YSM0",
+          "tier": 2,
+          "seen_count": 1
+        },
+        {
+          "title": "AR眼鏡瘦身到45g　中國Micro LED光學引擎跑在前頭",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778491_6OW5J9838LJ9QU2HO1KQT",
+          "tier": 2,
+          "seen_count": 1
+        },
+        {
+          "title": "從造紙廢水到24小時基載綠電　永豐餘葉惠青談「轉廢為能」與法規破局",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778485_X9X3FZ4N9KVQYF4CD5RR8",
+          "tier": 2,
+          "seen_count": 1
+        },
+        {
+          "title": "AI供應鏈促綠電採購量倍增　三大因素左右市場供需和企業採購",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778543_HQW4JBDP54PWA922WC107",
+          "tier": 2,
+          "seen_count": 1
+        },
+        {
+          "title": "中國設數位身分、歐盟開放數據　南韓盼提升EV電池資訊可信度",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778113_KSD0S5RH2N9OCJ2IGQE45",
+          "tier": 2,
+          "seen_count": 1
+        },
+        {
+          "title": "（專訪）晶片加速迭代壓縮驗證週期　是德羅大鈞揭AI擴展瓶頸「傳輸」",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778389_FME2CA3R9ZESY28KK8JB0",
+          "tier": 2,
+          "seen_count": 1
+        },
+        {
+          "title": "記憶體飆漲　市調估今年手機ASP創「歷年最大漲幅」明年恐更貴",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778565_2R66EJ7M5689AR6SSB84Z",
+          "tier": 2,
+          "seen_count": 1
+        },
+        {
+          "title": "淡出低毛利LED標準品價格戰　李洲2027多角化布局",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778516_74N49XTC217G1E55PATH4",
+          "tier": 2,
+          "seen_count": 1
+        },
+        {
+          "title": "【漫圖秒懂】資金壓力大　NVIDIA放寬亞馬遜付款展延最長364天",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778421_BIK5BEN61NANCT2XJKQOZ",
+          "tier": 2,
+          "seen_count": 1
+        },
+        {
+          "title": "首艘國造潛艦海鯤號引國際關注　台船董座駁斥2027年1月交艦說法",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778537_H2Z49IYN4GFRRQ600BEE0",
+          "tier": 2,
+          "seen_count": 1
+        },
+        {
+          "title": "商品究竟該打幾折？從 Gap 到美妝品牌，用 AI 評估降價的必要性",
+          "url": "https://techorange.com/2026/12/18/ai-pricing-tools/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "tier": 2,
+          "seen_count": 1
+        },
+        {
+          "title": "Robinhood Chain 迷因幣熱潮退燒，熱門平台 Pons 豁免機制遭指控被用來套現",
+          "url": "https://techorange.com/2026/12/18/robinhood-chain-pons-rug-pulls/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "tier": 2,
+          "seen_count": 1
+        },
+        {
+          "title": "Google 付 10 億美元和解兒少隱私案，FTC 點名 Gemini 預設開啟、搜尋 AI 關不掉",
+          "url": "https://techorange.com/2026/12/18/google-ftc-1-billion-coppa-gemini-default-on/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "tier": 2,
+          "seen_count": 1
+        },
+        {
+          "title": "【科技早餐】Apple 砸 85 億美元鎖定記憶體供應！機器人占網頁請求六成",
+          "url": "https://techorange.com/2026/12/18/apple-micron-memory-supply-cloudflare-bot-traffic/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
           "tier": 2,
           "seen_count": 1
         }
       ],
       "no_signal": true,
       "deep_count": 0,
-      "watch_count": 118
+      "watch_count": 134
     }
   ]
 }
