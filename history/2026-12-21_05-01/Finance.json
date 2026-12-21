@@ -1,0 +1,32 @@
+{
+  "category": "Finance",
+  "timestamp": "2026-12-21_05-01",
+  "stories": [],
+  "watchlist": [
+    {
+      "title": "China keeps loan prime rates unchanged for 19th straight month in Dec",
+      "url": "https://www.investing.com/news/economic-indicators/china-keeps-loan-prime-rates-unchanged-for-19th-straight-month-in-dec-5097394",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "Oil rises as Iran tanker attacks fuel supply disruption concerns",
+      "url": "https://www.investing.com/news/commodities-news/oil-rises-as-iran-tanker-attacks-fuel-supply-disruption-concerns-5097436",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "Oil prices up as Middle East attacks stoke supply uncertainty",
+      "url": "https://www.investing.com/news/commodities-news/oil-prices-rise-on-supply-worries-stoked-by-middle-east-attacks-5097399",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "Gold edges higher as traders await U.S. inflation data, assess dollar strength",
+      "url": "https://www.investing.com/news/commodities-news/gold-edges-higher-as-traders-await-us-inflation-data-assess-dollar-strength-5097375",
+      "tier": 2,
+      "seen_count": 1
+    }
+  ],
+  "no_signal": true
+}

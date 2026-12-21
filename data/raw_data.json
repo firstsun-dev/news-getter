@@ -1,34 +1,14 @@
 {
-  "Strategy": [
-    {
-      "source": "Harvard Business Review",
-      "category": "Strategy",
-      "tier": 2,
-      "role": "professional",
-      "title": "Striking the Optimal Balance Through Changing AI Token Economics",
-      "link": "http://feeds.harvardbusiness.org/sponsored/2026/12/striking-the-optimal-balance-through-changing-ai-token-economics",
-      "content": "Sponsor content from Micron.",
-      "fingerprint": "b674dfae1e8b8d44db58016d1d62e70638152c525b3a3edeefa86cd7a1112443",
-      "seen_count": 1,
-      "sources": [
-        {
-          "name": "Harvard Business Review",
-          "tier": 2,
-          "role": "professional"
-        }
-      ]
-    }
-  ],
   "Global": [
     {
       "source": "BBC News",
       "category": "Global",
       "tier": 2,
       "role": "professional",
-      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-      "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-      "content": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
-      "fingerprint": "aec9b3356666164c21e0367dda987215e940b006e0962969d21759ac96e61170",
+      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "content": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+      "fingerprint": "c6dcc552771270a9db49480e9ecb90e1689005f2e26b7c17b49222ed89c2d376",
       "seen_count": 1,
       "sources": [
         {
@@ -43,10 +23,10 @@
       "category": "Global",
       "tier": 2,
       "role": "professional",
-      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-      "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-      "content": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
-      "fingerprint": "da1a2bfb0891841bf69b77a8a01fa4e72b48f1fe5fdf3fdefc4d32a56f4e5ead",
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "content": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+      "fingerprint": "399748b67a3cac3af0c2093f8c6dd909cd254e65f5e46e98e79f6de4c1a9b792",
       "seen_count": 1,
       "sources": [
         {
@@ -61,10 +41,10 @@
       "category": "Global",
       "tier": 2,
       "role": "professional",
-      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "content": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-      "fingerprint": "3040a44c85de53a002930ce91b15bcb0bba7064286232e19cd0f32d1d2bf3c87",
+      "title": "Stanford student charged with rape is back in class - many on campus want to know why",
+      "link": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
+      "content": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
+      "fingerprint": "4a3bd1a27d734686e829942b695520f475f486907cb7eb6897d494195dcd028e",
       "seen_count": 1,
       "sources": [
         {
@@ -79,10 +59,10 @@
       "category": "Global",
       "tier": 2,
       "role": "professional",
-      "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
-      "link": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
-      "content": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
-      "fingerprint": "80e66cf9c5a8ae67eba9fb9508962b005b91f363d6d22344edd2823ed3057b1d",
+      "title": "US braces for storm that could bring Christmas travel disruption",
+      "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+      "content": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+      "fingerprint": "7897fa763b3e6ea7e0bef6b417fb7ab52c3395c1f27d0c9edbf94f85992b52c3",
       "seen_count": 1,
       "sources": [
         {
@@ -97,10 +77,10 @@
       "category": "Global",
       "tier": 2,
       "role": "professional",
-      "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-      "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-      "content": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
-      "fingerprint": "2c631a0759f50e9a1a8f45c20e3d5d6befd1d87e46f52ba815104bd4111a3f0c",
+      "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+      "link": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+      "content": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
+      "fingerprint": "cda59aa5513af2394f6c13f687334edb03ea1a80f80833f00ac6694d363d4aa0",
       "seen_count": 1,
       "sources": [
         {
@@ -115,10 +95,10 @@
       "category": "Global",
       "tier": 2,
       "role": "professional",
-      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-      "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-      "content": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
-      "fingerprint": "ce4f5c93d251e836ddd1592b45066ef2f7465290cd34bbb67e3ba06353a46fb8",
+      "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
+      "link": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
+      "content": "The foreigners paid smugglers to go to Malaysia but were taken to a Thai camp instead, police say.",
+      "fingerprint": "e7ce2640cd55c537fe9f52eab842c103877ea09dbdd3467dbcd170293f46512b",
       "seen_count": 1,
       "sources": [
         {
@@ -133,10 +113,10 @@
       "category": "Global",
       "tier": 2,
       "role": "professional",
-      "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
-      "link": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
-      "content": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
-      "fingerprint": "79ec5dcd8c9bf25fb6b4a294e449ffea2c1b6255a795e1b081dec690b483b94f",
+      "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
+      "link": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
+      "content": "William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.",
+      "fingerprint": "77d998b08e27569131173f959950f07dd7e7784ad88d656986f812ea8c91c312",
       "seen_count": 1,
       "sources": [
         {
@@ -151,10 +131,10 @@
       "category": "Global",
       "tier": 2,
       "role": "professional",
-      "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
-      "link": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
-      "content": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
-      "fingerprint": "8f57fdb11ffa581b80d47636142e0e98d3c1e1c842628e0646120f46d6d9602c",
+      "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+      "link": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
+      "content": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
+      "fingerprint": "0607d222a3241f7740f079711391ade26b9ed34a059203478f922dbb2f2814fd",
       "seen_count": 1,
       "sources": [
         {
@@ -169,10 +149,10 @@
       "category": "Global",
       "tier": 2,
       "role": "professional",
-      "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-      "link": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
-      "content": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
-      "fingerprint": "112950f810608be6647445c6751adceda0ccc61be10deb2dcd6ae30e8ee6fa18",
+      "title": "Storm to cause 'problems with Christmas travel' in the US",
+      "link": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
+      "content": "BBC's weather presenter Tomasz Schafernaker explains what to expect ahead of the Christmas holidays in the US.",
+      "fingerprint": "299b219c6c0fd9486f06fb41c18b01108fd069b1172a008acb1ed7bc9dba04c5",
       "seen_count": 1,
       "sources": [
         {
@@ -187,10 +167,10 @@
       "category": "Global",
       "tier": 2,
       "role": "professional",
-      "title": "German states back commission to assess possible ban on far-right AfD",
-      "link": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-      "content": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
-      "fingerprint": "98b3216cadce4f2657eeac80cc99f44712e79fde77048501ab9d44cc47b47952",
+      "title": "'Dunesday' helps smash US box office record with $465m weekend",
+      "link": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
+      "content": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
+      "fingerprint": "60a6b06ae00b2a9f6706136ba6b2118c3ca022df18087d35e6d66a08a29ced9f",
       "seen_count": 1,
       "sources": [
         {
@@ -205,10 +185,10 @@
       "category": "Global",
       "tier": 2,
       "role": "professional",
-      "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
-      "link": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
-      "content": "Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to racial profiling.",
-      "fingerprint": "4faab88f81e4b72e14118e03617897f5c5541af01b6d757a6604bd20b5f0062e",
+      "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+      "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+      "content": "Thomas Massie does not back down on Sunday, calling the first lady's comments a political \"distraction\".",
+      "fingerprint": "231f0c25082d262625e2cf6a7c42cba8670c964de9d96f081bcd94daab27ae1a",
       "seen_count": 1,
       "sources": [
         {
@@ -223,10 +203,10 @@
       "category": "Global",
       "tier": 2,
       "role": "professional",
-      "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
-      "link": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
-      "content": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
-      "fingerprint": "46caf4f167d91de22bfc751333495f0ef992a8914f6638d2a6739c9b9ef57997",
+      "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+      "link": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+      "content": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
+      "fingerprint": "89a53e119fa4c38ce9d2d867ae472e06f0fca3321ef1fdbacc5779af9e878898",
       "seen_count": 1,
       "sources": [
         {
@@ -241,10 +221,10 @@
       "category": "Global",
       "tier": 2,
       "role": "professional",
-      "title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
-      "link": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
-      "content": "The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.",
-      "fingerprint": "63b195ec733b9c8ce813e5cd65fc14b77551458a53f2591ba76d5a1504b151b5",
+      "title": "We're optimistic about the new Spanish government",
+      "link": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
+      "content": "Some think the new administration will be good for the economy, but others say it is too right wing.",
+      "fingerprint": "80b1f8fea3242c344cbac6b1d2cd0e441a8f0b9d63e33410a08fe039e2373272",
       "seen_count": 1,
       "sources": [
         {
@@ -259,10 +239,10 @@
       "category": "Global",
       "tier": 2,
       "role": "professional",
-      "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
-      "link": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
-      "content": "Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.",
-      "fingerprint": "374e92f1621e3ab50d8004a69ac9732e65ff2541eb29639e5d9dff65f0a902d9",
+      "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro?at_medium=RSS&at_campaign=rss",
+      "content": "Energy minister Tim Hodgson told the BBC that the completing the proposed Pacific Link pipeline would that Canada is a reliable partner.",
+      "fingerprint": "f6331991909ed7b8a9e74653d1023736c2771c5da594afa0d1cf24e0e7eec6ff",
       "seen_count": 1,
       "sources": [
         {
@@ -271,56 +251,22 @@
           "role": "professional"
         }
       ]
-    },
+    }
+  ],
+  "Economics": [
     {
-      "source": "BBC News",
-      "category": "Global",
+      "source": "The Economist",
+      "category": "Economics",
       "tier": 2,
       "role": "professional",
-      "title": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
-      "link": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
-      "content": "Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.",
-      "fingerprint": "c2124e05d806c046bde87c10a159e3d76c68687767020630ebb519f6002eb2b7",
+      "title": "Which economy did best in 2026?",
+      "link": "https://www.economist.com/finance-and-economics/2026/12/20/which-economy-did-best-in-2026",
+      "content": "Our coveted gong considers GDP, stock-market returns, inflation and jobs",
+      "fingerprint": "8924c85e4979104a541d34ed5be85cc547bd0e63b196277883d6e689f77c8808",
       "seen_count": 1,
       "sources": [
         {
-          "name": "BBC News",
-          "tier": 2,
-          "role": "professional"
-        }
-      ]
-    },
-    {
-      "source": "BBC News",
-      "category": "Global",
-      "tier": 2,
-      "role": "professional",
-      "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
-      "link": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
-      "content": "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.",
-      "fingerprint": "50b3a0211ab55a1d5753495d8f5359d64837d35a851cda96243e69eb6f79dbcf",
-      "seen_count": 1,
-      "sources": [
-        {
-          "name": "BBC News",
-          "tier": 2,
-          "role": "professional"
-        }
-      ]
-    },
-    {
-      "source": "BBC News",
-      "category": "Global",
-      "tier": 2,
-      "role": "professional",
-      "title": "A little boy's thank you letter takes this Indian film to Oscars",
-      "link": "https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss",
-      "content": "The 10-year-old in a strict boarding school in a remote village of Ladakh struggles to write to his Spanish sponsors.",
-      "fingerprint": "57d123a7e115ce434bfef72e90366a251966fee715d1362f6bc773e66b6d2418",
-      "seen_count": 1,
-      "sources": [
-        {
-          "name": "BBC News",
+          "name": "The Economist",
           "tier": 2,
           "role": "professional"
         }
@@ -333,118 +279,10 @@
       "category": "Finance",
       "tier": 2,
       "role": "professional",
-      "title": "Trump threatens to pull troops from South Korea unless Seoul pays more",
-      "link": "https://www.investing.com/news/economic-indicators/trump-threatens-to-pull-troops-from-south-korea-unless-seoul-pays-more-5095733",
+      "title": "China keeps loan prime rates unchanged for 19th straight month in Dec",
+      "link": "https://www.investing.com/news/economic-indicators/china-keeps-loan-prime-rates-unchanged-for-19th-straight-month-in-dec-5097394",
       "content": "",
-      "fingerprint": "352178a80d4ec492a3b45052e2e6623a8314f8637afb8bc4030b87560e3e8062",
-      "seen_count": 1,
-      "sources": [
-        {
-          "name": "Investing.com Bonds",
-          "tier": 2,
-          "role": "professional"
-        }
-      ]
-    },
-    {
-      "source": "Investing.com Bonds",
-      "category": "Finance",
-      "tier": 2,
-      "role": "professional",
-      "title": "US consumer sentiment improves in December, but inflation concerns remain",
-      "link": "https://www.investing.com/news/economic-indicators/us-consumer-sentiment-improves-in-december-5095300",
-      "content": "",
-      "fingerprint": "f4eca7a08444ac9643c1aead926ed58ee6ebbc833fa5ddd55e0ca7bd1de8e4ac",
-      "seen_count": 1,
-      "sources": [
-        {
-          "name": "Investing.com Bonds",
-          "tier": 2,
-          "role": "professional"
-        }
-      ]
-    },
-    {
-      "source": "Investing.com Bonds",
-      "category": "Finance",
-      "tier": 2,
-      "role": "professional",
-      "title": "Fed’s Williams says the AI boom will likely push interest rates higher",
-      "link": "https://www.investing.com/news/economic-indicators/feds-williams-says-the-ai-boom-will-likely-push-interest-rates-higher-5095352",
-      "content": "",
-      "fingerprint": "763e5ddafbb1efcb753aed199aedd6e50a01c069ea30398e7bdaa82ef766f2df",
-      "seen_count": 1,
-      "sources": [
-        {
-          "name": "Investing.com Bonds",
-          "tier": 2,
-          "role": "professional"
-        }
-      ]
-    },
-    {
-      "source": "Investing.com Bonds",
-      "category": "Finance",
-      "tier": 2,
-      "role": "professional",
-      "title": "Libya faces import-financing squeeze after US suspends central bank transfers",
-      "link": "https://www.investing.com/news/economic-indicators/libya-faces-importfinancing-squeeze-after-us-suspends-central-bank-transfers-5095272",
-      "content": "",
-      "fingerprint": "85b1d5c520d0c41c68237eb91dfab2940f424421f921bb8be389f269305699f8",
-      "seen_count": 1,
-      "sources": [
-        {
-          "name": "Investing.com Bonds",
-          "tier": 2,
-          "role": "professional"
-        }
-      ]
-    },
-    {
-      "source": "Investing.com Bonds",
-      "category": "Finance",
-      "tier": 2,
-      "role": "professional",
-      "title": "Michigan consumer sentiment surpasses expectations, signals optimism",
-      "link": "https://www.investing.com/news/economic-indicators/michigan-consumer-sentiment-surpasses-expectations-signals-optimism-93CH-5095260",
-      "content": "",
-      "fingerprint": "844eec9f989a4bc6a9b7b59b521370ff6dd7aaf6b4095295023ef36c2a0dbbdc",
-      "seen_count": 1,
-      "sources": [
-        {
-          "name": "Investing.com Bonds",
-          "tier": 2,
-          "role": "professional"
-        }
-      ]
-    },
-    {
-      "source": "Investing.com Bonds",
-      "category": "Finance",
-      "tier": 2,
-      "role": "professional",
-      "title": "Canadian retail sales fall by less than expected in October",
-      "link": "https://www.investing.com/news/economic-indicators/canadian-retail-sales-fall-by-less-than-expected-in-october-5095222",
-      "content": "",
-      "fingerprint": "722d769f74e7aa0bec00674ed39cf6987b743fe8720163eef74f2b1b85ba3b09",
-      "seen_count": 1,
-      "sources": [
-        {
-          "name": "Investing.com Bonds",
-          "tier": 2,
-          "role": "professional"
-        }
-      ]
-    },
-    {
-      "source": "Investing.com Bonds",
-      "category": "Finance",
-      "tier": 2,
-      "role": "professional",
-      "title": "US current account widens sharply in third quarter as AI spending boosts imports",
-      "link": "https://www.investing.com/news/economic-indicators/us-current-account-widens-sharply-in-third-quarter-as-ai-spending-boosts-imports-5095214",
-      "content": "",
-      "fingerprint": "fbf0694529dbe9663c968980dac329a5990646b9684ac8535c662c7e7fa60a9f",
+      "fingerprint": "9adfa342f2aa7e0d001fac53cc8698f8dfd5cc14d49b1cf499d07224ef5b8bf4",
       "seen_count": 1,
       "sources": [
         {
@@ -459,10 +297,10 @@
       "category": "Finance",
       "tier": 2,
       "role": "professional",
-      "title": "Russia accuses Ukraine of Black Sea escalation",
-      "link": "https://www.investing.com/news/commodities-news/russia-accuses-ukraine-of-black-sea-escalation-5095983",
+      "title": "Oil prices up as Middle East attacks stoke supply uncertainty",
+      "link": "https://www.investing.com/news/commodities-news/oil-prices-rise-on-supply-worries-stoked-by-middle-east-attacks-5097399",
       "content": "",
-      "fingerprint": "4c10da2700272570640b9bffa522431483eb411fb942e5ffc3554168dc743400",
+      "fingerprint": "2ed2b49efce4a279d25b21f7dc8c8c8ce809be09975d7a6e0e527d9b2948551f",
       "seen_count": 1,
       "sources": [
         {
@@ -477,10 +315,10 @@
       "category": "Finance",
       "tier": 2,
       "role": "professional",
-      "title": "US Senate passes farm bill, sending bipartisan legislation to Trump’s desk",
-      "link": "https://www.investing.com/news/commodities-news/us-senate-passes-farm-bill-sending-bipartisan-legislation-to-trumps-desk-5095340",
+      "title": "Oil rises as Iran tanker attacks fuel supply disruption concerns",
+      "link": "https://www.investing.com/news/commodities-news/oil-rises-as-iran-tanker-attacks-fuel-supply-disruption-concerns-5097436",
       "content": "",
-      "fingerprint": "2d3ae723b3216bf2bfd4311188a5fa0f989e0f0cf361da00d757afc03b69ab62",
+      "fingerprint": "048d5368f01fbcff25cc8a733023d1ef2f7cc9af5b1e9760795412942eb821df",
       "seen_count": 1,
       "sources": [
         {
@@ -495,284 +333,14 @@
       "category": "Finance",
       "tier": 2,
       "role": "professional",
-      "title": "Trump administration maintains oil, gas leasing ban near New Mexico’s Chaco Canyon",
-      "link": "https://www.investing.com/news/commodities-news/trump-administration-maintains-oil-gas-leasing-ban-near-new-mexicos-chaco-canyon-5095842",
+      "title": "Gold edges higher as traders await U.S. inflation data, assess dollar strength",
+      "link": "https://www.investing.com/news/commodities-news/gold-edges-higher-as-traders-await-us-inflation-data-assess-dollar-strength-5097375",
       "content": "",
-      "fingerprint": "b5510bffc987676de1e0adb6beaa51cfddb0472c91c3525bfd5d73b421e7a911",
+      "fingerprint": "4fe3b969dc70deaa397bc31a6ad6ffe01db0524ed94b723beea93efadae20ea3",
       "seen_count": 1,
       "sources": [
         {
           "name": "Investing.com Gold",
-          "tier": 2,
-          "role": "professional"
-        }
-      ]
-    },
-    {
-      "source": "Investing.com Gold",
-      "category": "Finance",
-      "tier": 2,
-      "role": "professional",
-      "title": "Brent posts best weekly advance since September after spate of tanker attacks",
-      "link": "https://www.investing.com/news/commodities-news/oil-steady-after-twoday-rally-as-iran-tanker-attacks-threaten-supply-5094053",
-      "content": "",
-      "fingerprint": "9646c8a73d10b38a10acae128d36278f7abb686af3a1dd2b3ffc0e6d68b44442",
-      "seen_count": 1,
-      "sources": [
-        {
-          "name": "Investing.com Gold",
-          "tier": 2,
-          "role": "professional"
-        }
-      ]
-    },
-    {
-      "source": "Investing.com Gold",
-      "category": "Finance",
-      "tier": 2,
-      "role": "professional",
-      "title": "US biofuels industry scores major win as Senate passes farm bill with year-round E15",
-      "link": "https://www.investing.com/news/commodities-news/us-biofuels-industry-scores-major-win-as-senate-passes-farm-bill-with-yearround-e15-5095414",
-      "content": "",
-      "fingerprint": "c6a817af847b1fbac4f776e0fd3149355cdd10e3040be588e2a4668e89c412c2",
-      "seen_count": 1,
-      "sources": [
-        {
-          "name": "Investing.com Gold",
-          "tier": 2,
-          "role": "professional"
-        }
-      ]
-    },
-    {
-      "source": "Investing.com Gold",
-      "category": "Finance",
-      "tier": 2,
-      "role": "professional",
-      "title": "Gold drops about 2% for the week as dollar surges on reinforced Fed rate hike bets",
-      "link": "https://www.investing.com/news/commodities-news/gold-prices-hold-gains-as-dollar-rally-stalls-tech-stocks-revive-risk-appetite-5094025",
-      "content": "",
-      "fingerprint": "038b56f784823dcf2d756143bfde5ce749ffa4dc17d71102befb173372b61cd4",
-      "seen_count": 1,
-      "sources": [
-        {
-          "name": "Investing.com Gold",
-          "tier": 2,
-          "role": "professional"
-        }
-      ]
-    },
-    {
-      "source": "Investing.com Gold",
-      "category": "Finance",
-      "tier": 2,
-      "role": "professional",
-      "title": "Oil set for weekly gain on Middle East tanker attacks",
-      "link": "https://www.investing.com/news/commodities-news/oil-slips-but-middle-east-tanker-attacks-reboot-risk-premium-5094046",
-      "content": "",
-      "fingerprint": "6cfb677f0534b086d14bb92e6d1998101d3079fe5e5662e03ab25ec2bfd99ead",
-      "seen_count": 1,
-      "sources": [
-        {
-          "name": "Investing.com Gold",
-          "tier": 2,
-          "role": "professional"
-        }
-      ]
-    },
-    {
-      "source": "Investing.com Gold",
-      "category": "Finance",
-      "tier": 2,
-      "role": "professional",
-      "title": "US retailers must identify origins of some beef under farm bill",
-      "link": "https://www.investing.com/news/commodities-news/us-retailers-must-identify-origins-of-some-beef-under-farm-bill-5095518",
-      "content": "",
-      "fingerprint": "3e10e2720914207c8c01ea344e10e0048b7c24683b01be6fd14d695eee185edc",
-      "seen_count": 1,
-      "sources": [
-        {
-          "name": "Investing.com Gold",
-          "tier": 2,
-          "role": "professional"
-        }
-      ]
-    },
-    {
-      "source": "Investing.com Gold",
-      "category": "Finance",
-      "tier": 2,
-      "role": "professional",
-      "title": "Spanish judge drops Betancourt investigation for now over missing US testimony",
-      "link": "https://www.investing.com/news/commodities-news/spanish-judge-drops-betancourt-investigation-for-now-over-missing-us-testimony-5095487",
-      "content": "",
-      "fingerprint": "2187a30ce07b9acc4577f80c6927772d269bac3435853b897d71f4503a79d99b",
-      "seen_count": 1,
-      "sources": [
-        {
-          "name": "Investing.com Gold",
-          "tier": 2,
-          "role": "professional"
-        }
-      ]
-    },
-    {
-      "source": "Investing.com Gold",
-      "category": "Finance",
-      "tier": 2,
-      "role": "professional",
-      "title": "Exclusive-Brazil’s J&F, owner of meatpacker JBS, aims for investment grade rating from 2028",
-      "link": "https://www.investing.com/news/commodities-news/exclusivebrazils-jf-owner-of-meatpacker-jbs-aims-for-investment-grade-rating-from-2028-5095452",
-      "content": "",
-      "fingerprint": "5b168d93f5ffc6296447896da4f1f6266c5f2e50f7cec2253b01890fb1738101",
-      "seen_count": 1,
-      "sources": [
-        {
-          "name": "Investing.com Gold",
-          "tier": 2,
-          "role": "professional"
-        }
-      ]
-    },
-    {
-      "source": "Financial Times Markets",
-      "category": "Finance",
-      "tier": 2,
-      "role": "professional",
-      "title": "US soldier who bet on Maduro capture convicted in Polymarket trading case",
-      "link": "https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1",
-      "content": "Special forces operative made more than $400,000 from prediction market trades on Venezuela raid",
-      "fingerprint": "5128542510a4f2b7e2af99ec3eba00350cbc1bcc9c8045b6d24912619fdcd04b",
-      "seen_count": 1,
-      "sources": [
-        {
-          "name": "Financial Times Markets",
-          "tier": 2,
-          "role": "professional"
-        }
-      ]
-    },
-    {
-      "source": "Financial Times Markets",
-      "category": "Finance",
-      "tier": 2,
-      "role": "professional",
-      "title": "US stocks extend gains after one-day surge",
-      "link": "https://www.ft.com/content/ac21d00c-5b60-4c5b-8d37-207ae080376f?syn-25a6b1a6=1",
-      "content": "Wall Street reverses early losses to add to Thursday’s big rally",
-      "fingerprint": "5bca06fc66982fde3d3e215fed0bf404a5f88f6ceed718b5267d8cbd23599c2a",
-      "seen_count": 1,
-      "sources": [
-        {
-          "name": "Financial Times Markets",
-          "tier": 2,
-          "role": "professional"
-        }
-      ]
-    },
-    {
-      "source": "Financial Times Markets",
-      "category": "Finance",
-      "tier": 2,
-      "role": "professional",
-      "title": "Citi duped by staff to take on client owned by sanctioned bank, US alleges",
-      "link": "https://www.ft.com/content/2c74d4a4-008d-412b-96cf-ba8b365b8aaa?syn-25a6b1a6=1",
-      "content": "Czech steelmaker secretly owned by Russian state-run bank VEB approved as a borrower despite compliance warnings",
-      "fingerprint": "1ad3e3763e06f54953e5031f3ff02e28478efb6f072a59a566b5d9bd38815eba",
-      "seen_count": 1,
-      "sources": [
-        {
-          "name": "Financial Times Markets",
-          "tier": 2,
-          "role": "professional"
-        }
-      ]
-    },
-    {
-      "source": "Financial Times Markets",
-      "category": "Finance",
-      "tier": 2,
-      "role": "professional",
-      "title": "Robinhood users trading with Grok AI can opt out of human controls",
-      "link": "https://www.ft.com/content/19e602c3-bd41-4c7c-9541-901cce97d725?syn-25a6b1a6=1",
-      "content": "Retail-focused brokerages are competing to make AI available to traders",
-      "fingerprint": "3ded192b8ebf9b6b6d4a1b2e97015a3c737a60ac8f2a64ffbe79416513d81124",
-      "seen_count": 1,
-      "sources": [
-        {
-          "name": "Financial Times Markets",
-          "tier": 2,
-          "role": "professional"
-        }
-      ]
-    },
-    {
-      "source": "Financial Times Markets",
-      "category": "Finance",
-      "tier": 2,
-      "role": "professional",
-      "title": "It is back to basics for investors",
-      "link": "https://www.ft.com/content/78e73d8c-1ef8-4301-9bc1-616503642dfa?syn-25a6b1a6=1",
-      "content": "2026 shows debt matters, sober corporate governance matters, voters matter and exuberance has its limits",
-      "fingerprint": "053a4f3a2adaf03536f79db50fca73571b2c82ab78a3d0f7f215f6bf4591d926",
-      "seen_count": 1,
-      "sources": [
-        {
-          "name": "Financial Times Markets",
-          "tier": 2,
-          "role": "professional"
-        }
-      ]
-    },
-    {
-      "source": "Financial Times Markets",
-      "category": "Finance",
-      "tier": 2,
-      "role": "professional",
-      "title": "Directors’ Deals: Metlen chair increases family stake",
-      "link": "https://www.ft.com/content/21252d5b-a72b-4a30-b0f7-ae389e4b05ae",
-      "content": "Group works to offset the effect of fluctuating commodity prices",
-      "fingerprint": "d090cac8836771d2b6d7e3d84e304e4a2e86381876fe133175f31968e9deea30",
-      "seen_count": 1,
-      "sources": [
-        {
-          "name": "Financial Times Markets",
-          "tier": 2,
-          "role": "professional"
-        }
-      ]
-    },
-    {
-      "source": "Financial Times Markets",
-      "category": "Finance",
-      "tier": 2,
-      "role": "professional",
-      "title": "Germany’s MTU considers counter-offer for UK aerospace group Melrose",
-      "link": "https://www.ft.com/content/666cbe51-a150-4f6d-ba28-e54ff9235e17?syn-25a6b1a6=1",
-      "content": "Group approaches FTSE 100 company as it threatens to gatecrash £8.8bn takeover by Bain and Advent",
-      "fingerprint": "4fa6e382164853e53f12aac1c8a063e7a888f64efc9524aef0f96323d83b3003",
-      "seen_count": 1,
-      "sources": [
-        {
-          "name": "Financial Times Markets",
-          "tier": 2,
-          "role": "professional"
-        }
-      ]
-    },
-    {
-      "source": "Financial Times Markets",
-      "category": "Finance",
-      "tier": 2,
-      "role": "professional",
-      "title": "Today in market democratisation: uninhibited Grok day-trading",
-      "link": "https://www.ft.com/content/b80438e8-2eab-4164-b85b-d9b5fb0b4fa6",
-      "content": "Because you’re not worth it",
-      "fingerprint": "e985ba2811cb824118841caa7d2360c10568050d6e2a6b182351bc456de4dc37",
-      "seen_count": 1,
-      "sources": [
-        {
-          "name": "Financial Times Markets",
           "tier": 2,
           "role": "professional"
         }
@@ -785,10 +353,10 @@
       "category": "Investments",
       "tier": 4,
       "role": "aggregator",
-      "title": "Berkshire Hathaway Vs. The S&P 500: Five Years Later (NYSE:BRK.B) - Seeking Alpha",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdjhXR1hEUF94TUNNX1FQZjV0bEVNMWtIMkxrNWVpZS1aMU9XM0t6bkw4LXBxZDd0ZVV0VkZ6RzFCcERFVnpBSlZMSFNxQ3VlUVVlTG1LcmoxWS1IbHVsdThFLS1RYmNqaE1fS0dJRFcyaGVMWFItb0ZkY1FlYUhZMzlVenpRZWROclN2TXo1OA?oc=5",
-      "content": "Berkshire Hathaway Vs. The S&P 500: Five Years Later (NYSE:BRK.B) Seeking Alpha",
-      "fingerprint": "c535f7b1e3aff736b3a41077caccdbac25d9af3df76d87a52a8a44a96fc47b5f",
+      "title": "Elon Musk joins Trump's former AI czar in slamming Warren Buffett's will. His wife and kids got 0.1% of his $160B riches - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcXpIWHhVWHRRa0xmcjVHb2ZNdzFqSVp6S0UzbUtnUVNTUjBLeTM5SDRPeEZVR29NaW1EZUZWZ2ExS2JiZ1Z0VFkwSGI4OTh0YlhGamFvTVNPanVaSFg1Y0tmRjVBWlB0RmpwQ0N5cHd1SnNJT0FRWThfNlNMUmZtcENwT2hLN25MdVRiVlppTjV2R1dWV0ZYYw?oc=5",
+      "content": "Elon Musk joins Trump's former AI czar in slamming Warren Buffett's will. His wife and kids got 0.1% of his $160B riches Yahoo Finance",
+      "fingerprint": "ff01ccecfbf74a7c0a73f7d4685a6fabce44f89e5b586e082c55f3ee21e6c536",
       "seen_count": 1,
       "sources": [
         {
@@ -803,10 +371,10 @@
       "category": "Investments",
       "tier": 4,
       "role": "aggregator",
-      "title": "Top Research Reports for TSMC, Berkshire Hathaway & AstraZeneca - Nasdaq",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdFRSNTNKaDRLUmxOMFpmdm01TW9XMnRWWjJ0X2l0R3ZfOUQ0NnlZR2ZQeWxZSE9zbmhaSndVeTdqWHRJUXd5SExkdkZ1Ty05emRZRXFvblFFM2lfZV9uRXMxcjljTnJkcmI3d1lwbTdReUs2VXN1V0lhLTFtVjY4eFlVbGJfM3dhSlU5bWtBY2pjdw?oc=5",
-      "content": "Top Research Reports for TSMC, Berkshire Hathaway & AstraZeneca Nasdaq",
-      "fingerprint": "aba20ede6e6d3c757692bbaabea88542c30c1967dc881715e1da5af86e07deda",
+      "title": "Berkshire Hathaway makes another move on airline stock down 15% - TheStreet",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQekE1bnFsVFY2M1dRNFBWUzh3VE42LUl6cm9tRzlzNmRkQ3QzWEdWOXlnN1A0TkFtOVpENXdhWmliTTFPUXhkMlZPa0hUQmFCZ1ZtY1gtbm9XYldmNGl3SzdsTDAxNjNxUEZBSGtnNlhPMVVrLUstXzhjV3FOTjRpUWctSWVCT3hLSWNpUnlObkNVN1FJbFhyX1YyZkJ2d3F3NHZtTHhBWnAtN0pndWNCeElXUldPT2NiSWluSE9EZmc5LVZfcmdFMDVVS2VIblVN?oc=5",
+      "content": "Berkshire Hathaway makes another move on airline stock down 15% TheStreet",
+      "fingerprint": "6f2ce34fa38cc578637c3e94ff9ba48f164108f24d709e71eddb1fcd178153cf",
       "seen_count": 1,
       "sources": [
         {
@@ -821,10 +389,10 @@
       "category": "Investments",
       "tier": 4,
       "role": "aggregator",
-      "title": "Berkshire Hathaway buys $308.4M in Delta Air Lines stock - Investing.com",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVGZPcWJkcjVibTJHMUJPTlFWNnpkRDRpdHlLa05TRXNJUUJ2MS02V1JoWVFQQWQ4YXljb2g4R1N5Nk44X1JaN1AzTU1GYnI5YUh6U0Ezbm1CMGExQ1Z6Wjd0d2l0UW54STZxY0E5Q0U2ZVI0bE9kVmtPTGtMZVZpRTNRaGpKV1cxd0FKLXZaRFlXQ0RUUTZKTXVtaDZOdk9OWW45V0RrbXVrREN2SmdtR3Y2dmFaclFUTlh3?oc=5",
-      "content": "Berkshire Hathaway buys $308.4M in Delta Air Lines stock Investing.com",
-      "fingerprint": "494f9209bfecd19471bfc843bbbc6425583deb399d41f1bfb353ff68c5373f00",
+      "title": "Berkshire Hathaway’s Delta Air Lines Stake Now Tops 10% - Barron's",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQN2drZGZfUnVzX0pyZGR6SHhtUEJTRWFqd3FLdlEwaEMtVVdIeE80Q0pNS1R6SFdkaVdoa2szOVhPMzBMZmQyWDBmblhONmtseC0zUFdnM1BVdEJSX2d1OGtYaEhzSTFicTNNWW9IWHZlVjVCZEI4cF9nTERHS2lxS2RwTlZVMTRWZmc?oc=5",
+      "content": "Berkshire Hathaway’s Delta Air Lines Stake Now Tops 10% Barron's",
+      "fingerprint": "a7ae262a723fd0a70f65f69f24fa7a8293a8ee4e14854e25871c420acfff6e06",
       "seen_count": 1,
       "sources": [
         {
@@ -839,10 +407,10 @@
       "category": "Investments",
       "tier": 4,
       "role": "aggregator",
-      "title": "Berkshire Hathaway Adds Delta Air Lines (DAL) Stake - GuruFocus",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZGVwVU1NYlQxNTFjTjVLOGNKRy1qdFlPTHhTZGtXRUQwd3N2QmhfNnFmc25oaFlWdHo2RFUzMXpCSGg4bC1NV09HVjVQWFpxVS0tdG9zWXZDS1JmNDl4Nm1XR3VyT3ZzZGZOUlJOOVdJSndXTWNWQWhWb3AwWEJNcEJFLXc2enFZZHJRS01DNnpSUQ?oc=5",
-      "content": "Berkshire Hathaway Adds Delta Air Lines (DAL) Stake GuruFocus",
-      "fingerprint": "df2c1da895dfaa061e195170b98acc1efa799b8feba58c2adc43be684d5bf85c",
+      "title": "Berkshire Hathaway (BRK.A) Is Turning Rate Hikes Into Bigger Buybacks - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeENzQXVsSjQxZzRTdUFpWmwyakhHZU9vVl9ERGFobGFTVktaemwtLXg4NjFicVJMTk15b0dTdEk3WF8wV0s2WjVzR3RIR0ZCSWprT2JYN2toTnZ6Snlyc1p2dXRhZzNwSi0tMFp2U2I5dVM4cVpuR1dWckg1a2p2RWVKVzg5VGJ0RWttRWdnRUh1a09UMVh5REU1dS1WR2Z0bGc?oc=5",
+      "content": "Berkshire Hathaway (BRK.A) Is Turning Rate Hikes Into Bigger Buybacks Yahoo Finance",
+      "fingerprint": "c7e2f27eeb07a1f2122e71950086fc5e800a3cf65bea7e266e24883215c97d3b",
       "seen_count": 1,
       "sources": [
         {
@@ -857,10 +425,10 @@
       "category": "Investments",
       "tier": 4,
       "role": "aggregator",
-      "title": "How did Omaha's biggest stocks perform Friday? Here's the Dec. 18 report - Omaha World-Herald",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObzlKM0FIMmZJcEwtTnJzMDdMa2txVm9aWlNua3dqVW9rNDY0bkIyZ0IxWmNsSHVjY3RCZGE0VzF1RXhaNVNxRnRzVk1iTm40amhKVTJDNlh1MDAtZ3E0WldCX2F3TEpRb2JIWmtCNkM5VFJ3cnJGbGt4MmN4d3QwNEZvRm5CamNTNFdvUDRQQUQ?oc=5",
-      "content": "How did Omaha's biggest stocks perform Friday? Here's the Dec. 18 report Omaha World-Herald",
-      "fingerprint": "2dd7212afa99ddab6f8f1fb524fd87b9311498e6b62aa676d50e10680c44d016",
+      "title": "Berkshire Hathaway Buys $308 Million in Delta Air Lines Stock and Raises Ownership to 10.6% - The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOb1lmdW5Cdmc2QXQ3QTF1TmVlM2FTaEZMSXN2RFNHQWtuaUJtYUpKX3N0a011OEIwWmM3VWJJVWw2V0hrcnVkd3hTTnB6OXJuRlFLWjBaeTk0MTd1ZXFJSkU1bWFGT2RmTUNVbjBjQVNiWkpLcWpUZlA5SkhBOHQ4VmU0R1BtU1BfR3dLWGpia211UEo2TFZXZmtiZ3VBZnZ2WmxPM2xwLWsxZXhvdmtNNDRXZE5KUVNvbEMzbEx3S2o2OHd3emFlclpUY1UzdURBSEpaczVZREM1UGY3alpQNHEtaG9pRTBqTGxYcHVMSmtKRVJlSGNCeEp5WlYzTFJzTEE?oc=5",
+      "content": "Berkshire Hathaway Buys $308 Million in Delta Air Lines Stock and Raises Ownership to 10.6% The Globe and Mail",
+      "fingerprint": "9f7e0a44368434b95cc33d6c13bf9f2fc51012364e08ad51c2532052fe388907",
       "seen_count": 1,
       "sources": [
         {
@@ -875,10 +443,10 @@
       "category": "Investments",
       "tier": 4,
       "role": "aggregator",
-      "title": "Warren Buffett’s Timeless Wisdom and AI’s Reality Check - The Motley Fool",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOFVraG50a3RmMUR1dlNIa0p5ZU03eXg4OVB3aU5kN0RUSXJPdGx3N0RXckZZcEZlT0I1VjduZEtUYS1OT0ZwZXZVMEFKWGdYdDFGejZxcWNfRi1rMVVJLXZ4QTRsSndxaVljWGlJU3JNd2NpRlFVOEluSzVUR3VJcXB3QUVNeVlSdGFEcDZ1dGMwaE9weU1kSmZfWWw?oc=5",
-      "content": "Warren Buffett’s Timeless Wisdom and AI’s Reality Check The Motley Fool",
-      "fingerprint": "f2c4614b70c41b4ad49650b52173a5a717f89a445241630edabad94eb00f8cfd",
+      "title": "Warren Buffett’s Portfolio Gets a New ETF: How Does BERK Compare With Berkshire? - Coinpaper",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMkVfektQc2JkU3I0bDcwaU56am9KN3lDWUFKWHlYWGdfVUlhNEF2YUExTE9HNGtaYnVaWE0yRVVSMHhXY2dzM1R5WW5lcTh6TFkwRkNpQWh6R2ZIUHUxbVZsR2F6VTQxMlh3SEtrOGVEZVJwTVFHc1VOWjlBenhuc3VwdkZmUFppNGFYOTA1WFIxcHR3Nzl5QWNoQXpkeHgwMklraTVqdEhUUQ?oc=5",
+      "content": "Warren Buffett’s Portfolio Gets a New ETF: How Does BERK Compare With Berkshire? Coinpaper",
+      "fingerprint": "72666269f1bbd2529f05f0d972f138165839a5477f67c34e2985e2d628b5bc5a",
       "seen_count": 1,
       "sources": [
         {
@@ -893,10 +461,10 @@
       "category": "Investments",
       "tier": 4,
       "role": "aggregator",
-      "title": "Berkshire Is Losing on Its Lennar Investment. What It Might Do Next. - Barron's",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAzdWpqbGlDQm1RNHFzekpKZHZVdzFCM29SN215Y1labS1NdE1mcUFFSDh3TEJzQXBYWjVZdE10V3hKOXJySmhoaHR0OEE4Zmx4QkZQX3IzZ2FXN1F5NjNYdEY2aVdzTWh5cEVGUWpwNC1McWRBLTZWejZSZ0x4QQ?oc=5",
-      "content": "Berkshire Is Losing on Its Lennar Investment. What It Might Do Next. Barron's",
-      "fingerprint": "bb0f9fa7aebe61a2758ef0bee3bda6af61dc1c3a7fe8d967a5dac6ae3a15effe",
+      "title": "\"Moats Are Lame\"? Musk's $1.8 Trillion SpaceX IPO Puts Warren Buffett's Favorite Idea to the Test. - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMmN5R19naEQ3MHZlaEdpQWNqNFo2clVZU0s5SDdxVGhZeUJrcEhFdnR0a1lvU095d25lQXdrSnpFenlEZTdqODdIdDVZRVRHb0FxYWVNTUU0Rks5UGJrRWZNN0V0eXo3UHgwc3JOcThzNnBRLXFMY0JjQ2ZhTVVyN3lfZW9zekVlcTZRWEROcHI3eGhMRDJSdXBHM25NS05mQVhSRFZyZlpOUFVXZHJRcnh0VE1PSWtteGJwNA?oc=5",
+      "content": "\"Moats Are Lame\"? Musk's $1.8 Trillion SpaceX IPO Puts Warren Buffett's Favorite Idea to the Test. The Motley Fool",
+      "fingerprint": "3a180c3ab52c4f48fd95db1624bba449e9264c4adac7d7631bfb927cb5db0902",
       "seen_count": 1,
       "sources": [
         {
@@ -911,10 +479,10 @@
       "category": "Investments",
       "tier": 4,
       "role": "aggregator",
-      "title": "Berkshire Hathaway Class B Tokenized Stock (Backpack Securities): Funding, Investors, Team and Key Events - CryptoRank",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZXo4bVNEWE4wM3lhbUYwYktsdmotNnZuODVicUZFWTlGQmN0YlJIOFMwZHljWlR6SFBMaXdhVHRDOTlhMmRRTXQ3aXlfcHhFbVhROXlxcEtsSkxnRUNRcFl3Xzl5RDBJUEV3U1dDYTg0VFpMRUdOWW45T0NxWjB3cFJhVTlZclVlM1FOSE94bURxeUhi?oc=5",
-      "content": "Berkshire Hathaway Class B Tokenized Stock (Backpack Securities): Funding, Investors, Team and Key Events CryptoRank",
-      "fingerprint": "a756ec8d79022b03a36d34b7752bf89305b63f16d82b6c2df78b6ada50cc52a7",
+      "title": "The Savings Game: What we should have learned from Warren Buffett - Orlando Sentinel",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNazZqcDBrdGFYclFIaTBnMTZkOFNJSmhCTXd0YXNnc3NwLUdudFRIUjFnbV9LcWdIaEMzUVpDRWZTMXhKNTVLVnRFZ2pyYU0wN1pMUjlzUkgxLWJLeTNLVUhMdUY2S29FWVNQZHBXZ2dlUDJVY21RZjVDb0d6bTg0UUxKQTdIWWI1U2I3ZmxicjIzRDh5a3ExTktZVENGUUYzWFpJVHFEV2JsMHdR?oc=5",
+      "content": "The Savings Game: What we should have learned from Warren Buffett Orlando Sentinel",
+      "fingerprint": "4f7599c32c7e667eddfbf6367cc188ab1062e11a7fe199cd84434ea49254c64e",
       "seen_count": 1,
       "sources": [
         {
@@ -929,10 +497,10 @@
       "category": "Investments",
       "tier": 4,
       "role": "aggregator",
-      "title": "Warren Buffett Revealed Who Actually Wins (and Loses) in the Stock Market - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORVBpc1l5R1A5S0drb09BTUJ6NWsycWl5OWdaaFBZcUtnMTVYS2Z3ZWlzQXhMUkI0TEJ6blVRQXMxWDB6SUx3UHplVU1aV3FYZUUwRnQ0aE9MRmFORnNXRVNRVFFVMTJaS0diRTd3X3RLTnRmendZcHU2Q2hheGxJRGNIRm1DZVVPMVNUd0tKbTRhWGNqclFuVnVfTW5Jb0lUamM2MQ?oc=5",
-      "content": "Warren Buffett Revealed Who Actually Wins (and Loses) in the Stock Market Yahoo Finance",
-      "fingerprint": "2b3020f62152f2ce2efb2ff92136c70ff1fda5f0fcfc7a1e5ce714edb7cf9511",
+      "title": "Warren Buffett Drove Her to the Airport. Here’s What Stuck With Her - Morningstar",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQ0tTQmlrVGtTLVY3N3dPRlRYOEMxYV9famJhejEyWGxRMTB6Zi1ad0YzSUo4RnJWUkN1azB4akQxamV4VVpRdE5xdGdfRmJMLW1hZ1BkVThDUUM2ZlM3aDkzRWJRS3p4ZTkyVUZTY0RacXo1WFpBUmhvUG11THFGWEFWNTYzV2JIcWZ3SE45VkYxUWkxdzVObkREMmFJQQ?oc=5",
+      "content": "Warren Buffett Drove Her to the Airport. Here’s What Stuck With Her Morningstar",
+      "fingerprint": "c0e8ecbcf8e3f1327b8ebe66d357751e003823071214b9fea68a4d4cef4319b6",
       "seen_count": 1,
       "sources": [
         {
@@ -947,10 +515,10 @@
       "category": "Investments",
       "tier": 4,
       "role": "aggregator",
-      "title": "‘No, I Doubled the Position’: Charlie Munger’s Epic Response After Elon Musk Tried to Talk Him Out of BYD - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVVpKdWE0MnZoVnR3eFBoLUZwRVRLS1l3THdQSXJBUnJwZS00YWQtZEl1dWNjTnNwNkgydDdnd2xlN3dtbFBsUTdIMEw1VDE3UHh5UWlhNzBGYktRYlB4cEZWVWdaWjRqRHpoY2lrNzdUcnFCYjNxeU9Ra2VaRmVZNzBrZE0wUTcxalhhMEpjNjFacmNtaFRQVlR0NUlXSUk4?oc=5",
-      "content": "‘No, I Doubled the Position’: Charlie Munger’s Epic Response After Elon Musk Tried to Talk Him Out of BYD Yahoo Finance",
-      "fingerprint": "2c88c3c986d5ba677cf76255f5b8ced8e42e3840ffdf45e32a1ef44c89a109dc",
+      "title": "How Warren Buffett viewed a changing Miami - The Business Journals",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObTlkYXN6QktiaDZpdFhQOFUzeUlqOWtId19xN1oxcFpkX3o3TldFeV9zdDEwVTFaS2pHYWNkQ1hWNGl5a1cwR3NOb0ZPOXVvVzkwZU8wNHdXQUZZVmU5cmRLSHVLYlc3OUE2aUV6anRMTFdXS185Z2xCTjZlTzRVV0I3cWVsVko5SWhad0hxR2JGZEM4ZXdTYjBJTEZCU0k?oc=5",
+      "content": "How Warren Buffett viewed a changing Miami The Business Journals",
+      "fingerprint": "f3f9398ef215cd9d3ff40e5809596ea39c4759b4b63fd0b30c9a55c8bc8cc072",
       "seen_count": 1,
       "sources": [
         {
@@ -965,10 +533,10 @@
       "category": "Investments",
       "tier": 4,
       "role": "aggregator",
-      "title": "Warren Buffett’s $20 million emergency trust is the estate-planning move worth copying, billionaire or not - Fortune",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQY3NuYUhFV0xZYWlkWWo5R1VPV3l5QzdGQ2gwb3Y2YWV1emZJUmNuc3NudWNzeVo2aENlNjltcUczS19Ycl9iZGZ6MTdGbXJfYmZuM2dIZUlIWkx5Q3QzQnFya2xWcDZWT2dWdnYtYzZUUEx1SEI3WHpIejhqb2dkZWhFeFdocUU?oc=5",
-      "content": "Warren Buffett’s $20 million emergency trust is the estate-planning move worth copying, billionaire or not Fortune",
-      "fingerprint": "8dd5948ffd2a477480ae9c22b571d206f48a2e8a5b83b775be7947633b0549ea",
+      "title": "Warren Buffett's final chapter: Focus on the future of Berkshire and his giving - Omaha World-Herald",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQclN1TWMyOXozenMwSENNNnQ5amF2ci1jVVRZbm9KZ3VackFmSDFlZUE1R1hZekpCUjhQazRVekdkeDJXUzIyalZGVDB3U0Q5OWk2OWtJUzFGQ2djeGFtWWNHY09ScGNIOEduNlpBMzFuNm5WWFE5d05xeEN2bmJiWlZCc082WV9DZW1paG0zcks?oc=5",
+      "content": "Warren Buffett's final chapter: Focus on the future of Berkshire and his giving Omaha World-Herald",
+      "fingerprint": "9698b1a0f67ddccda8efcbe1a4b8eeba1f15959c92d6c4bd620a87bff501b421",
       "seen_count": 1,
       "sources": [
         {
@@ -983,10 +551,10 @@
       "category": "Investments",
       "tier": 4,
       "role": "aggregator",
-      "title": "Where Warren Buffett’s Giving Pledge stands today | The Week US - The Week",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNkhiaVBHNUdlRHNJZGFreHlhbVM5QlR1LWdBXzdnanlWZDJrbGtERlZ3cWZGX3Z4TWpuU1hOZjY2dW1UZWRPM25GdkY0ejU3UkVYejJET1FKMFhIemZkMzJsaVJrOU9aNlRWQy14VVdtOTFwTi13M01JbEU2UVFqc0VWR01BUzhTbXpJUkdaRQ?oc=5",
-      "content": "Where Warren Buffett’s Giving Pledge stands today | The Week US The Week",
-      "fingerprint": "209f2a4c3ebc5009d9f3288cca49813fedd78b941188094bac9d3596e1b638aa",
+      "title": "The investment of a lifetime: Warren Buffett's story told in many parts - Omaha World-Herald",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTjdMM24yeXhRbWZHajNDVUpmRWQ0bDQtVjJqWVJjMEZHMlk1X0xJbDJ3WVppLUdQZjJXV1ZyNE1QWnFTbXZ1R2dubHBFRm9TQVVBMk1NU2hPUDVBaDFYZzNpMy1qd3RRY1Y0WmpkRmxBREliaWUxOE1RQkNMUmgzS0pESUtJMXVMZVFOeWxEMTFNVG1N?oc=5",
+      "content": "The investment of a lifetime: Warren Buffett's story told in many parts Omaha World-Herald",
+      "fingerprint": "a90560cecc84328b0ee9b3d71d59a6c50bb9c4a1e4c9ebd9b036bc4d68873735",
       "seen_count": 1,
       "sources": [
         {
@@ -1001,10 +569,10 @@
       "category": "Investments",
       "tier": 4,
       "role": "aggregator",
-      "title": "We Asked AI to Run the ‘Buffett Rule.’ 10 Stocks That Made the Cut. - Barron's",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcVVvR1Z5OEhXU0V2RlpOX1hhUXF1MkdBRUs1Znd0OGFjTnlKMktFWE5HbnVpSVd1U01VcW1sRkswZGN1cXJqQ0hmUDEyTzF4SE9qSFV6SkRocXJRdmQzRmRmZlo5YXMzMDJsdXlCTnBkNUl0S0wxMEJHRFF5bGN5NzZsS2ozb2hPb3ZR?oc=5",
-      "content": "We Asked AI to Run the ‘Buffett Rule.’ 10 Stocks That Made the Cut. Barron's",
-      "fingerprint": "588e9e4b6f1c1fba51525513f2705ada94469ce848b45a8e173395d2ea3f743e",
+      "title": "Pospisil: From paperboy to owner, Warren Buffett has a long history with newspapers - Omaha World-Herald",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUXNjUTFjaFhoMFNjZ1k4TENSSFF6Y3NmRzVpZzRGXzhnLXhORHNXeGw3QllPVDItLVZHd3ZOakx4V0xfNjRZUFNzU254dXY4ZkdtREQxdnRYOXliQmxKNU9FelQ1OGtEWXJYRVZuc3I0dTE0T2J2RXRTSnRPY0x1R3J1WG1MRG9SVjAtNUNZVEY?oc=5",
+      "content": "Pospisil: From paperboy to owner, Warren Buffett has a long history with newspapers Omaha World-Herald",
+      "fingerprint": "8f415650b2d04b8fe9337fe38766248248a7fef1a0261730a1d53db30e8a1b04",
       "seen_count": 1,
       "sources": [
         {
@@ -1019,160 +587,14 @@
       "category": "Investments",
       "tier": 4,
       "role": "aggregator",
-      "title": "Warren Buffett was worth billions, but let the stock market pick his McDonald’s breakfast every morning - TheStreet",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNlBrVHB3bHFndDBJanJyQUNaWk12TW1CcHFqNXpGXy1NN2FtQUNUT1ZwSjU3dVdaV3dmOWo3M0dQU3JUQy03Z2NnUkhCa2lFVXBYSDBOVW10TTFKTm83OFBlRUpSVlJlX0JoY3V4cjVzSl9sOE9JcThQNzZxWmZUaXBiVDZRY0t0NWROQmRPLW5sOXVwNTBtbkZNdHkzZUZfZnJERHE1QjBXc2RQWjlGdVRtd3ZyVWIyR1hkT2dsdWp1TGF5MVZVMUF0UUxGRUkybF9J?oc=5",
-      "content": "Warren Buffett was worth billions, but let the stock market pick his McDonald’s breakfast every morning TheStreet",
-      "fingerprint": "09ba2de715011419ce58a9b9a668197ec2198996efaf1bb0f63d661021838e47",
+      "title": "From Warren Buffett to Jensen Huang: Global corporate newsmakers of 2026 - Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTDNXLTNQSHd4ekppelc2TzNteHY4eHVGVmJYRHZpYkV0RF9iMFNVUVc5ZmYxMXVOWmRZQ3BJdGlFUC1zangwQVFWVWpFTVp0OHQ2UHJZZG4wWkJDZVBTUGY2UDVwU1NaZHA5VDBBaXJvZWJYU3FyeEUyX2lXQmxibDFSLTIwTmNIMTNOeEtTYWpzV3lUMXBrT0FIaElOcmNySHY2MEhReXEzcjhpbWFrY1hJME9TUkNIZ3ZZeGtCNmZWRmFCaWZaQjVTOUJNUGFQOGfSAdcBQVVfeXFMTmpqc2xWZUx3RC1qMUpSNWNad0VBQzN6dW1iV0N6SHQ4a01xSU9EaThCVTYzSW9jSVZmMzZUTVIwVVdnVGI5ZUJSZ1o4OG1rUUZsYkNtaTFuNUt2MGUxejlIMUEydC14YVlTODBVcnhQR3R0dzBmUVN3c3lfMVByZ0tqMmdUREdiWnNvenpoMjJoeVlaaWc5dWtUWVc2RUI1MkdsZ3VJTDZ6dk5sUzNtM0lOZTFwSGhGSGNYMllPb1JMZlJvM3kzUzh6eEUwanV5WlhYSkFlUTQ?oc=5",
+      "content": "From Warren Buffett to Jensen Huang: Global corporate newsmakers of 2026 Business Standard",
+      "fingerprint": "94e841fa83e058f20f38e48370c82f4699cd5c312f030d3e72bf15ba63dcd352",
       "seen_count": 1,
       "sources": [
         {
           "name": "Google News: Berkshire",
-          "tier": 4,
-          "role": "aggregator"
-        }
-      ]
-    },
-    {
-      "source": "Google News: Berkshire",
-      "category": "Investments",
-      "tier": 4,
-      "role": "aggregator",
-      "title": "BRK.B 10% owner Berkshire Hathaway bought $308M of shares (Form 4) - Quantisnow",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMDdsV1BGZWlxOTNuQVFIb094eWtBaWZFNXB3VVhEbmFfS05XNzZuNVVpbVBQMmllT0lRdldpbUY1c283UExEVFFkYkc4YmVSVTM1YWNGM2NNOURLLWoyU3lNUlZheThVT3RsNXRzS09qa0NIMDNtR2xEZkxQeXROV29kbDBSazJnZVphSTR5ZlRmRi0zS3BzNUtKbVlpRUNkOENVcVcxWnRmYU9pMjRF?oc=5",
-      "content": "BRK.B 10% owner Berkshire Hathaway bought $308M of shares (Form 4) Quantisnow",
-      "fingerprint": "eefe175e5b8de4218a07f4c83dca893187c31a7ed7e848672a9ce2d529cd7094",
-      "seen_count": 1,
-      "sources": [
-        {
-          "name": "Google News: Berkshire",
-          "tier": 4,
-          "role": "aggregator"
-        }
-      ]
-    },
-    {
-      "source": "Google News: Berkshire",
-      "category": "Investments",
-      "tier": 4,
-      "role": "aggregator",
-      "title": "Form 4 Delta Airlines : BERKSHIRE HATHAWAY INC (10% Owner) For: 16 December - Investing.com India",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbkdVbUt3SlpYTndxSFVLY1JyVmxqVU9NeDdoQmcyMU1WLXJKVW1ZeXRQeWM1dU41YmxzdUNPb3BUOTNHMjFvVmo0cC1yMEtPWXpXRGtUUDJjb2lvR3FYR245Skc0Vk1PeEczQzl6Q01UaVB5RXdjb2dnaE9XdDZDa2psd3h4eVJrNzltNDJYN0s1NTZKc25nM0o0cjNxcnZER0VuRkt3bDlLbS1LbDdUY052YWtFemRqRzN3TnNhVkNwcUU4bjItYTVxOA?oc=5",
-      "content": "Form 4 Delta Airlines : BERKSHIRE HATHAWAY INC (10% Owner) For: 16 December Investing.com India",
-      "fingerprint": "681d71191f35984153c5090e94e1e49b4267da55d3f9ea41d942d073ab738757",
-      "seen_count": 1,
-      "sources": [
-        {
-          "name": "Google News: Berkshire",
-          "tier": 4,
-          "role": "aggregator"
-        }
-      ]
-    },
-    {
-      "source": "Google News: Berkshire",
-      "category": "Investments",
-      "tier": 4,
-      "role": "aggregator",
-      "title": "Market rundown: Coke pays Berkshire, Anthropic stock leaps, and Micron disappoints - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTlBYQUNQYmNJc3Rpa3RSNkVaSGkxVlRhVG1UUmVVRDl1TU5IMzJ2YThSd0xfY3AwMGRVN3hvc1ZwSkxManRsSUVscmN2aW1jMVNvLTBIQUJBUTZwTjlpVkhRNzlaTFEyMjRyd0QxOEoxR1g4RlFkbThJS0pvWWlKb3JCcFBtQlk1NVBEUUQ0VUxyU0ZUekxIR0FicUY3RDNRdk0zUkhtdlE5VXVZeG01SkRMTkdVTk14OHRqeW1EZnlSdVl6?oc=5",
-      "content": "Market rundown: Coke pays Berkshire, Anthropic stock leaps, and Micron disappoints Yahoo Finance",
-      "fingerprint": "018530d088a600b5f203c48084315c01eb623ab6056090c91121634274f40ee6",
-      "seen_count": 1,
-      "sources": [
-        {
-          "name": "Google News: Berkshire",
-          "tier": 4,
-          "role": "aggregator"
-        }
-      ]
-    },
-    {
-      "source": "Google News: Berkshire",
-      "category": "Investments",
-      "tier": 4,
-      "role": "aggregator",
-      "title": "Delta Air Lines 10% Owner Purchased Shares Worth Over $308M - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcjRhSlp1X0lXdV9jYTFsRVplcDlmY3RxdVN6NTQ1eEM1WlViT2JOOUFUbURvRWh2YUlwNDVEMVdkM2JpTUdydjFfSllYb1doMXVyelZ2TGFQeVowcy13cFRnVXJfOFc5ZFF1RnVwdFRYWkhDMXJfaHctRC16NzUyQTJobUVwRUp3dk54MWxDRDQ0czFTS2t2RnljYnRoWUI4THpEWnBaMFNGQmc2a0MzUThDbk5PYS02QXFF?oc=5",
-      "content": "Delta Air Lines 10% Owner Purchased Shares Worth Over $308M TradingView",
-      "fingerprint": "6f24f1a74c2434026c2672eb02ec0ad2ca898a18f7b55299ed8f97c3632945a9",
-      "seen_count": 1,
-      "sources": [
-        {
-          "name": "Google News: Berkshire",
-          "tier": 4,
-          "role": "aggregator"
-        }
-      ]
-    },
-    {
-      "source": "Google News: Berkshire",
-      "category": "Investments",
-      "tier": 4,
-      "role": "aggregator",
-      "title": "Lobbying Update: $260,000 of BERKSHIRE HATHAWAY ENERGY lobbying was just disclosed - Quiver Quantitative",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObXFtZkgyQWNpZExwUC14cmtEOGZkN3VFU011WTM5VWkwWk9sN2dWczE5Y0UtZW0ybFVqdXZTRFZPaVVMT28yVUJYZzktazAydGsyNW4zQ29xMmxabU5rczc4UWZOTFdxRmtCTmlqcHdjYmREYUdrejhmQktkX05vRVVPZzhtSDN1WndGMUg2NmdvQnQwVi1zTkRjbjZfR2VFVWxwb01rYjJQQmQ1U0hzTGh6SlFxM0NGbG9FckJB?oc=5",
-      "content": "Lobbying Update: $260,000 of BERKSHIRE HATHAWAY ENERGY lobbying was just disclosed Quiver Quantitative",
-      "fingerprint": "2c0f5215e5a624dac8c9abd8f51b0cb075eee2f7d6314fb3f72c3caa0ab4c18c",
-      "seen_count": 1,
-      "sources": [
-        {
-          "name": "Google News: Berkshire",
-          "tier": 4,
-          "role": "aggregator"
-        }
-      ]
-    },
-    {
-      "source": "Google News: Berkshire",
-      "category": "Investments",
-      "tier": 4,
-      "role": "aggregator",
-      "title": "Warren Buffett’s 10-Year Rule Applied to a $650,000 IRA: $5,500 a Month in Retirement Income - 24/7 Wall St.",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQS2ZUVUdLcDhTSm1SMmpwTS1nY2M3eng5TGhxT0w3bWhNM24yQWVlYU9FN0xUTUJNOEtVTk1DTy1qejZKVmJKQkN6UDJ1NFNXQ2hBeDBjNE9WSk1TckY4MEI3cEZXdGlWVDR3U2l1emNmeVRRMmhzeEJTNzQtWUVhUmRUZ09FMWg1bDRhQ2NnSWtXbU15SDhzcTcxclM5dS1sYjAxWU1ZNjNJUlBjVEhzZXdUaVU1T2w3bXNTbXp3MVJuVkV5M0YweVBB?oc=5",
-      "content": "Warren Buffett’s 10-Year Rule Applied to a $650,000 IRA: $5,500 a Month in Retirement Income 24/7 Wall St.",
-      "fingerprint": "ee4176855d09c236b464fd83b473b433c681a0238932680561d1e2f91e438155",
-      "seen_count": 1,
-      "sources": [
-        {
-          "name": "Google News: Berkshire",
-          "tier": 4,
-          "role": "aggregator"
-        }
-      ]
-    },
-    {
-      "source": "Google News: Berkshire",
-      "category": "Investments",
-      "tier": 4,
-      "role": "aggregator",
-      "title": "Form 4 DELTA AIR LINES, INC. For: Dec 16 Filed by: BERKSHIRE HATHAWAY INC - StreetInsider",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTDNTZVdETEpvdDBTT2xmcE1fS2dpRTBTR0RrOXlyUTVFTFJDU1I4azdVWmlBcFpqc25vRmpDTUhKbW8zRUY3aHFlZFlzby10eGoyOGhnZ3lDU0hkcHktT1dBcW4xRVRzV1dUV0tJRHRGdjRhelVkMDBSekZqbXFHQWZwWGNYWkctMXpuTnZEX0tLRjJmcHkzODhUR2taMGVPRTFGUnNLZU9kUFZfWEdJeUFoellBMVMyZUxTdUZUSVNSU3ZyT2NnZVc2VW8tM09W?oc=5",
-      "content": "Form 4 DELTA AIR LINES, INC. For: Dec 16 Filed by: BERKSHIRE HATHAWAY INC StreetInsider",
-      "fingerprint": "30e9badc940f15f514ae4e02d36907771ed38baa9bcf3e1d0acd66fa3283dde7",
-      "seen_count": 1,
-      "sources": [
-        {
-          "name": "Google News: Berkshire",
-          "tier": 4,
-          "role": "aggregator"
-        }
-      ]
-    }
-  ],
-  "Energy": [
-    {
-      "source": "Google News: 離岸風電 太陽能",
-      "category": "Energy",
-      "tier": 4,
-      "role": "aggregator",
-      "title": "美國首批大型離岸風電完工 總裝置容量推升近九倍 - 商傳媒",
-      "link": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxQV25vbi1OM0VjVEtDNmpNVDQ4eURvdDlkUk80NUthSktsQVQydGdBTmhFY05PTjlHdTctbG9hMnhYQ0hUOVhFdk5paUxhLW9uMUlhTW9zZ05OM0RhUEx1MHRidkI5TUdPdktMYi1nSksxc19pclFHSUNraXE4bG83YzRjUWM5MzBqQlh0NXhWdDVNb2VSWk16dF9mVk9WbnpaZUI0R2p3WW5kQnBYaXRRR3RLbDlOMTNYdjlBUGtjWl9EQVBVdXZsdVFpMXpzODZLSFhST0hnZWg1YjhaSG9FazRDcmtiYTRZQm03Mnp6X2dyOTJfZHg4VHUyOGNYOG8tZkFSZVl1VXk0Qk90VTlWUzlMSndmeXBubVVRazV1TXBrNnRHdDV2R1VjWm81UF9UcU9Da2hTY0VKVDhzT252U2dSQUREVGVhbW4tX29JS2hRNU8yUG8zRWRXVDl2OVFlZXZTbm9yN1owWUJvRkx0SFZTZnRwSEFLTElmMQ?oc=5",
-      "content": "美國首批大型離岸風電完工 總裝置容量推升近九倍 商傳媒",
-      "fingerprint": "618cdd1cf9b58fec60cd6ad6c80d6a1c5421a29432c9fdae691f2f62d37798e9",
-      "seen_count": 1,
-      "sources": [
-        {
-          "name": "Google News: 離岸風電 太陽能",
           "tier": 4,
           "role": "aggregator"
         }
@@ -1185,10 +607,10 @@
       "category": "Technology",
       "tier": 2,
       "role": "professional",
-      "title": "AI 揭露密碼學弱點、NSA 催促後量子遷移，EE Times：晶片硬體信任根恐成瓶頸",
-      "link": "https://infosecu.technews.tw/2026/12/19/ai-crypto-vulnerabilities-nsa-post-quantum-migration-ee-times-hardware-root-trust-bottleneck/",
-      "content": "美國國家安全局（NSA）12 月 2 日要求國安系統「立即加速」轉換至後量子密碼學（PQC）。EE Times […]",
-      "fingerprint": "1d3463838fdbaff9d7493ff446f4717b1ec5e6b3fa8658e1996c32cf0acdcabc",
+      "title": "任天堂新專利曝光：用小型 AI 模型壓縮遊戲檔案，品質無損、體積更小",
+      "link": "https://technews.tw/2026/12/21/nintendo-patent-filing-details-ai-trick-for-shrinking-game-files-without-losing-quality/",
+      "content": "任天堂（Nintendo）於 2026 年 12 月 17 日公開一項仍在審查中的專利申請，內容涉及一種利用小 […]",
+      "fingerprint": "6a650e4da109d701776ae1c064ff304d1039f8355d169fec0805e55dbac152dd",
       "seen_count": 1,
       "sources": [
         {
@@ -1203,10 +625,10 @@
       "category": "Technology",
       "tier": 2,
       "role": "professional",
-      "title": "Anthropic 市值突破 2 兆美元！納入那斯達克 100 指數再添成長動能",
-      "link": "https://finance.technews.tw/2026/12/19/anthropics-market-cap-surpasses-2-trillion/",
-      "content": "人工智慧公司Anthropic週五股價大漲12%，市值首度突破2兆美元。截至美東時間2026年12月18日收盤 […]",
-      "fingerprint": "671dfced9700af299eb11475524ee65975bdc41488d9dba7d162719f87c5eb2d",
+      "title": "NASA 首度公開太陽風 3D 影像，「隱形的風」原來像海膽一樣向四方伸展",
+      "link": "https://technews.tw/2026/12/21/nasa-solar-wind-3d-images/",
+      "content": "美國太空總署（NASA）的 PUNCH 任務近日公布首批太陽風三維（3D）影像，讓原本難以直接觀測的「太陽隱形 […]",
+      "fingerprint": "df17162e756eda69b2c348db0cbf974b8fd897a7d02720bb80454161f0400af5",
       "seen_count": 1,
       "sources": [
         {
@@ -1221,10 +643,10 @@
       "category": "Technology",
       "tier": 2,
       "role": "professional",
-      "title": "OpenAI 語音操控電腦功能 Skydive 推 Windows 版，Plus 用戶每週免費試用一小時",
-      "link": "https://technews.tw/2026/12/19/openai-skydive-windows-plus-users-free-trial/",
-      "content": "OpenAI 宣布 ChatGPT 的語音操控電腦模式 Skydive 登陸 Windows 桌面應用程式，並 […]",
-      "fingerprint": "bb9cb908ceec41b62eb5b8f8c8b6878e0186e3d8efda7f5d29a8166f99e1a66a",
+      "title": "輝達晶片疑遭走私，星國重查 Megaspeed、必要時修法",
+      "link": "https://technews.tw/2026/12/21/singapore-prepared-to-change-the-law-where-necessary-to-protect-u-s-chips/",
+      "content": "美國官員指控新加坡雲端運算公司 Megaspeed 將輝達高階人工智慧（AI）晶片轉運至中國。新加坡內政部長尚 […]",
+      "fingerprint": "046fa5197edb746c0337dd64dc8c9480e81a9b1f84b6009f73505fbc55a36dfa",
       "seen_count": 1,
       "sources": [
         {
@@ -1239,10 +661,10 @@
       "category": "Technology",
       "tier": 2,
       "role": "professional",
-      "title": "從〈魔獸世界〉公會會長到 Twitch 新任執行長，吉列特揭打遊戲練出的 6 大管理能力",
-      "link": "https://finance.technews.tw/2026/12/19/6-lessons-twitch-new-ceo-learned-from-wow/",
-      "content": "亞馬遜（Amazon）旗下直播平台 Twitch 3 日宣布，2027 年 1 月起由史蒂芬·吉列特（Step […]",
-      "fingerprint": "50dd75ec9c3955b827743955006f871fcfbfc8ede70b8140d03579743f2b8119",
+      "title": "OpenAI 內部研究：Codex 決定的研究設計半年增 16 倍，連研究員都難以掌握",
+      "link": "https://infosecu.technews.tw/2026/12/21/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/",
+      "content": "OpenAI 自家團隊的新研究顯示，11 月程式代理 Codex 研究設計決策數量是 4 月 16 倍，但較重 […]",
+      "fingerprint": "66b9084916432ba6e171c3cafa06753f2cd551fbdafcf114b75ea10f4474b4f1",
       "seen_count": 1,
       "sources": [
         {
@@ -1257,10 +679,10 @@
       "category": "Technology",
       "tier": 2,
       "role": "professional",
-      "title": "Nvidia 回聘黃仁勳內幕曝光，董事會曾諮詢美國國家安全官員意見",
-      "link": "https://finance.technews.tw/2026/12/19/inside-story-revealed-why-nvidia-re-hired-jensen-huang/",
-      "content": "根據路透社取得的一封董事會信函，人工智慧晶片大廠輝達（NVIDIA）董事會向美國聯邦參議員科里・布克（Cory […]",
-      "fingerprint": "4b8599ca1a866d7c5793d7d4cd5dcd5c28b23532dd729d624daff05160846845",
+      "title": "美參院通過強化科技出口管制法案，擬收緊對中晶片與設備出口",
+      "link": "https://technews.tw/2026/12/21/us-senate-passes-tech-export-control-bill-tightening-china-chips-equipment/",
+      "content": "輝達（Nvidia）及執行長黃仁勳捲入醜聞、國會議員要求嚴格限制中國取得美國敏感科技的壓力升高之際，美國聯邦參 […]",
+      "fingerprint": "5a812bf4850609c003755dba862afff4acb53e463c7408bb3cd86f3a1817ea95",
       "seen_count": 1,
       "sources": [
         {
@@ -1275,10 +697,10 @@
       "category": "Technology",
       "tier": 2,
       "role": "professional",
-      "title": "OpenAI 推 GPT-Live-1.2，ChatGPT 語音可邊說話邊看即時影像與分享螢幕",
-      "link": "https://technews.tw/2026/12/19/openai-gpt-live-1-2-chatgpt-voice-real-time-video-screen-sharing/",
-      "content": "OpenAI 更新 ChatGPT 語音，GPT-Live-1.2 可在聆聽與說話的同時處理鏡頭或螢幕畫面，i […]",
-      "fingerprint": "ebfafe76c6a64954795c589c9975a01ca343b86371746f148173f7f93c07e384",
+      "title": "輝達 4 款晶片輸中喊卡！中國 AI 供應鏈迎重組，華為拚出貨成長 10 倍",
+      "link": "https://technews.tw/2026/12/21/morgan-stanley-see-china-ai-gpu/",
+      "content": "近期中國積極扶植本土供應鏈，美系外資摩根士丹利（大摩）在最新報告中指出，華為昇騰擴大出貨規模，加上輝達暫停對中 […]",
+      "fingerprint": "59b7c85f2de125353147f6d64be72e16efc84f0bbbb7ee980d44c162dc92bb23",
       "seen_count": 1,
       "sources": [
         {
@@ -1293,10 +715,10 @@
       "category": "Technology",
       "tier": 2,
       "role": "professional",
-      "title": "AI 接手例行工作後，專家籲企業重新設計留給人的任務",
-      "link": "https://finance.technews.tw/2026/12/19/when-ai-takes-the-routine-work-redesign-what-remains/",
-      "content": "AI 代理（AI agent）能在數秒內處理完例行工作，卻可能把耗時數小時的棘手案件留給專業人員。薩盧賈（Ra […]",
-      "fingerprint": "078d94329b8b7742de1881101f6f387c27e2e4a2378bef0ad7ed7ea44c81dc39",
+      "title": "HBM 當紅  三星今年七成獲利仍靠傳統 DRAM",
+      "link": "https://technews.tw/2026/12/21/traditional-dram-still-accounts-for-70-percent-of-samsungs-profit-this-year/",
+      "content": "人工智慧（AI）熱潮帶動高頻寬記憶體（HBM）需求爆發，但三星電子（Samsung Electronics）最 […]",
+      "fingerprint": "261769bc1e6ffe565e5f982485ddcb08c25df8ad53a4bd8fdd496deadd19d921",
       "seen_count": 1,
       "sources": [
         {
@@ -1311,10 +733,10 @@
       "category": "Technology",
       "tier": 2,
       "role": "professional",
-      "title": "Google 推出 Gemini Helium 模型，稱可將部分程式開發成本降低 20% 至 30%",
-      "link": "https://technews.tw/2026/12/19/google-gemini-helium-model-cuts-dev-costs/",
-      "content": "Google 於近日發表 Gemini Helium，鎖定除錯、多步驟辦公任務等大量工作，聲稱程式開發回合速度 […]",
-      "fingerprint": "4aeef79b29707168065a9ffeeb0045a26867f6386f5a820a696b952b67f6b26b",
+      "title": "緯謙主權 AI 算力平台上線，營運商機從算力延伸至應用服務",
+      "link": "https://technews.tw/2026/12/21/wiadvance-wimaas/",
+      "content": "緯創集團旗下緯謙科技（WiAdvance）今日宣布 WiMaaS 國家主權 AI 算力平台正式上線，整合國家高 […]",
+      "fingerprint": "18df717edba2b5dc76d250e96e0b7771f14e19c031f926e7d4b08ff3c03e7f40",
       "seen_count": 1,
       "sources": [
         {
@@ -1329,10 +751,10 @@
       "category": "Technology",
       "tier": 2,
       "role": "professional",
-      "title": "技嘉土城 AI 算力中心開幕：葉培城直球回應轉運風波，GB300 新機台與商用算力搶手滿載",
-      "link": "https://finance.technews.tw/2026/12/19/gigabyte-computing-power-rental-yeh-pei-cheng-controversy/",
-      "content": "技嘉旗下專攻 AI 伺服器的技鋼科技，10 日啟用位於土城的 AI 算力中心，並由新成立的子公司「技算力」負責 […]",
-      "fingerprint": "aaa1d9dc5fcae3dbddb903a1bded518be014d2c048c40abfc58a37ea6d9d42aa",
+      "title": "校園吹起反 AI 風潮，LinkedIn 創辦人警告：Z 世代別錯失最大求職優勢",
+      "link": "https://technews.tw/2026/12/21/linkedin-founder-warns-students-rejecting-ai-risk-competitiveness/",
+      "content": "LinkedIn 共同創辦人里德·霍夫曼（Reid Hoffman）近日表示，大學校園裡對人工智慧（AI）抱持 […]",
+      "fingerprint": "6972929588d5276cfe9757924ba31fd977a9049abdc6c769483ccfa9db865788",
       "seen_count": 1,
       "sources": [
         {
@@ -1347,10 +769,10 @@
       "category": "Technology",
       "tier": 2,
       "role": "professional",
-      "title": "中國科技大廠要求重談記憶體長約，陸行之：韓系大廠供需優勢恐面臨挑戰",
-      "link": "https://finance.technews.tw/2026/12/19/major-chinese-tech-firms-seek-to-renegotiate-long-term-memory-contracts/",
-      "content": "南韓《韓國經濟新聞》（KED Global）報導指出，中國三大科技大廠阿里巴巴（Alibaba）、字節跳動（B […]",
-      "fingerprint": "91d5beaacdaf4b6940e1383c653e8c3372a439f1dda300e0249b2196c3698746",
+      "title": "日政府傳編列「1.9 兆」預算  援助 Rapidus、Noetra",
+      "link": "https://technews.tw/2026/12/21/japan-allocates-1-9-trillion-yen-to-support-rapidus-and-noetra/",
+      "content": "日本政府傳出將編列約 1.9 兆日圓預算，對日本晶圓代工廠 Rapidus 及日本「國產 AI」研發企業 No […]",
+      "fingerprint": "31281d9f417554413927456f4a54a386300ae01293dcedb12ed0171d691f19a3",
       "seen_count": 1,
       "sources": [
         {
@@ -1365,10 +787,10 @@
       "category": "Technology",
       "tier": 2,
       "role": "professional",
-      "title": "華為 AI 晶片擴產遭遇 HBM 瓶頸，客戶被要求自備記憶體",
-      "link": "https://finance.technews.tw/2026/12/19/huawei-faces-hbm-bottleneck-in-ai-chip-production-expansion/",
-      "content": "隨著美國持續收緊對中國高頻寬記憶體（HBM）的出口管制，加上輝達（NVIDIA）部分合規AI晶片對中國市場的出 […]",
-      "fingerprint": "5c9f727a346d0439f5d987c75c2577525c8451053ccdd46dbe878b2d79df645d",
+      "title": "耐用又可生物分解，新材料挑戰塑膠霸主地位",
+      "link": "https://technews.tw/2026/12/21/durable-and-biodegradable-new-material-challenges-plastics-dominance/",
+      "content": "走進任何一家大型超市，從瓶裝飲料、蔬果、肉品到熟食，幾乎所有商品都離不開塑膠包裝。塑膠憑藉低成本、重量輕、防水 […]",
+      "fingerprint": "526292182c21e9188ee24f3fddc2064b7045a5b915ba9b4502a81e26ab8924b9",
       "seen_count": 1,
       "sources": [
         {
@@ -1383,10 +805,10 @@
       "category": "Technology",
       "tier": 2,
       "role": "professional",
-      "title": "便宜 270 倍、速度快 100 倍，Memories.ai 推視覺模型套件正面挑戰 OpenAI Astra",
-      "link": "https://technews.tw/2026/12/19/robot-vision-model-breakthrough/",
-      "content": "總部位於舊金山的 AI 研究團隊 Memories.ai 於 12 月 8 日推出名為「Memories Re […]",
-      "fingerprint": "ab8ff853dbbe2b13459f82adb445a9f767c99a7fa0c6f769588fae973c0ef0fb",
+      "title": "一次看懂 Google Maps 顏色與線條，塞車路況、街景、大眾運輸與單車道全解析",
+      "link": "https://technews.tw/2026/12/21/google-maps-colors-lines-secrets/",
+      "content": "Google Maps 不只是導航工具，地圖上的顏色與線條其實各自代表不同資訊。一般使用者最常看到的綠、橘、紅 […]",
+      "fingerprint": "714ad656f42e49f37636628d6cba12d7c6bb2a1e3214851d61c07c731481201e",
       "seen_count": 1,
       "sources": [
         {
@@ -1401,10 +823,10 @@
       "category": "Technology",
       "tier": 2,
       "role": "professional",
-      "title": "美國出口管制再擴大！台灣新增 10 家企業遭列實體清單",
-      "link": "https://finance.technews.tw/2026/12/19/10-more-taiwanese-companies-added-to-entity-list/",
-      "content": "美國商務部工業與安全局（BIS）於 18日宣布，新增47個實體列入出口管制「實體清單」（Entity List […]",
-      "fingerprint": "519014c0b097268f0679ebe4461b6fe5d17386b891ed6f09461e9f7ae9e80690",
+      "title": "〈沙丘：第三部〉導演維勒納夫：片中「沒有 AI」，但不反對別人用",
+      "link": "https://technews.tw/2026/12/21/dune-director-says-theres-no-ai-in-the-film/",
+      "content": "2026 年 12 月 18 日上映的〈沙丘：第三部〉（Dune: Part Three），導演丹尼·維勒納夫 […]",
+      "fingerprint": "d071385f8e73d9ba337266a99c26d5c55c0d53f8b354838d68ef7c7b5e7b2e17",
       "seen_count": 1,
       "sources": [
         {
@@ -1419,10 +841,10 @@
       "category": "Technology",
       "tier": 2,
       "role": "professional",
-      "title": "AI 載板成為新瓶頸，日本百年企業揖斐電讓輝達、英特爾搶著要產能",
-      "link": "https://technews.tw/2026/12/19/ibiden-abf/",
-      "content": "AI 晶片需求持續爆發，供應鏈瓶頸正延伸至 AI 載板。日本百年企業揖斐電（IBIDEN）憑 AI 載板技術， […]",
-      "fingerprint": "e9025d9657ae64ff23995b6f7c82d00a254f1dfd3a5938446bdb322ac954be87",
+      "title": "FAA 吹哨者示警國會：AI 航路系統 SMART 倉促上線，航管人員「困惑又沮喪」",
+      "link": "https://infosecu.technews.tw/2026/12/21/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "content": "美國聯邦航空總署（FAA）航管專家 Michael Rejent 向國會吹哨揭露，指控 AI 航路建議工具 S […]",
+      "fingerprint": "3de0d0583833edbd24a490292c4e87f490d26972fd897881c1c025f7b6a70bcf",
       "seen_count": 1,
       "sources": [
         {
@@ -1437,10 +859,10 @@
       "category": "Technology",
       "tier": 2,
       "role": "professional",
-      "title": "ICEYE 雷達衛星結合 LUMI 超級電腦，加速洪災野火應變",
-      "link": "https://technews.tw/2026/12/19/covering-the-fastest-computers-in-the-world-and-the-people-who-run-them-18/",
-      "content": "芬蘭衛星業者 ICEYE 4 日以 SpaceX 獵鷹九號火箭再發射三顆合成孔徑雷達（SAR）衛星。擴充衛星星 […]",
-      "fingerprint": "048ae588af97f4bfac01dc9e67df34ee092815f4520ac7462bdb3fb44d5637cf",
+      "title": "擔心「AI 車諾比」，Google DeepMind 研究員離職轉戰 AI 評估組織 METR",
+      "link": "https://technews.tw/2026/12/21/google-deepmind-researcher-neel-nanda-resigns-over-ai-safety-concerns/",
+      "content": "Google DeepMind 研究員尼爾·南達（Neel Nanda）於 2026 年 12 月 18 日宣 […]",
+      "fingerprint": "1ee92d9dd4544c6eebf8da5e73cd6450ee596bebd436c4ead214cbb6bed0f233",
       "seen_count": 1,
       "sources": [
         {
@@ -1455,10 +877,10 @@
       "category": "Technology",
       "tier": 2,
       "role": "professional",
-      "title": "台股股災逼出「真金」股！光看在手訂單就知底氣超厚，卡位遭錯殺好股",
-      "link": "https://finance.technews.tw/2026/12/19/taiwan-stock-crash-solid-stocks-order-backlogs-oversold/",
-      "content": "台股大跌超過萬點，市場人心惶惶，但這波無差別下殺，勢必有個股遭到錯殺。而從財報中的「在手訂單」金額觀察，則有機 […]",
-      "fingerprint": "c0e387f0358deaa0ed893dec3f81fdac0941b2704c66b76b313c4cb94903a7f7",
+      "title": "Epic Games 更新服務條款 2027 年開始禁止以旗下遊戲訓練 AI，引外界批雙標",
+      "link": "https://technews.tw/2026/12/21/epic-games-is-all-in-on-ai-just-not-when-its-own-intellectual-property-is-involved/",
+      "content": "大力擁抱生成式 AI 的 Epic Games 更新服務條款，2027 年 1 月 21 日起禁止以從授權產品 […]",
+      "fingerprint": "7522a1f75d3fdc7ad82181da285a4dbd51602c6d98c35e07abf3e7b2820b0e8c",
       "seen_count": 1,
       "sources": [
         {
@@ -1473,10 +895,10 @@
       "category": "Technology",
       "tier": 2,
       "role": "professional",
-      "title": "十款 AI 皮膚癌檢測 App 實測，沒有一款能同時通過準確度門檻",
-      "link": "https://technews.tw/2026/12/19/stop-trusting-ai-dermatology-apps/",
-      "content": "美國西北大學（Northwestern University）醫學團隊近期進行的一項研究指出，市面上 10 款 […]",
-      "fingerprint": "0ef8b71825677719c62e872ad05f87e3eef8127b5d77367e613011c19b4fdaa8",
+      "title": "AI 獲利流向美中科技巨頭，歐洲恐面臨工作與稅收雙重流失",
+      "link": "https://technews.tw/2026/12/21/europe-warned-of-threat-to-tax-revenues-from-ai-revolution/",
+      "content": "專家警告，人工智慧加速導入後，歐洲政府長期依賴的勞動稅收基礎可能面臨壓力；若更多工作被自動化取代，各國必須及早 […]",
+      "fingerprint": "8982914ce23244efe7bd6511c98051937d3a23d2248b49b07b6bb8f8448dd2f9",
       "seen_count": 1,
       "sources": [
         {
@@ -1491,10 +913,10 @@
       "category": "Technology",
       "tier": 2,
       "role": "professional",
-      "title": "最年輕「死亡」星系仍藏大量氣體，恆星停產之謎加深",
-      "link": "https://technews.tw/2026/12/19/massive-gas-reserves-persist-around-a-dead-galaxy/",
-      "content": "天文學家在目前已知最早停止形成恆星的星系周圍，發現了大量可用來形成新恆星的氣體。這個名為 RUBIES-UDS […]",
-      "fingerprint": "b247d27eec0d73b1e4b944279b9d01dc3b8a20b3fa18ae0f2c47bc0344000202",
+      "title": "看好航空業？波克夏增持達美航空股份至逾 10%",
+      "link": "https://finance.technews.tw/2026/12/21/berkshire-hathaway-raises-delta-air-lines-stake-to-over-10-percent/",
+      "content": "已故股神巴菲特打造的投資巨擘波克夏（Berkshire Hathaway）持續加碼達美航空（Delta Air […]",
+      "fingerprint": "1eff5b3bc2324d8d48e6b2ab1b40f9a4e7a66eefb978c7cf50114dfed40c61ab",
       "seen_count": 1,
       "sources": [
         {
@@ -1509,14 +931,716 @@
       "category": "Technology",
       "tier": 2,
       "role": "professional",
-      "title": "天王星與海王星磁極恐在數十年內劇烈漂移，電腦模擬揭冰巨星異常磁場之謎",
-      "link": "https://technews.tw/2026/12/19/uranus-neptune-magnetic-poles-drift-decades/",
-      "content": "美國德州大學奧斯汀分校（UT Austin）等研究團隊的電腦模擬顯示，天王星與海王星內部的極端條件，可能讓兩顆 […]",
-      "fingerprint": "242a3c4578e2029d0c7d35e5ec6a9b9d086c98dc05bd14428115d800303b1375",
+      "title": "Meta 推出開放權重模型 Muse Glimmer 1.5，單張遊戲顯示卡就能在本地執行",
+      "link": "https://technews.tw/2026/12/21/meta-muse-glimmer-1-5/",
+      "content": "Meta 於 2026 年 12 月 18 日發表開放權重模型 Muse Glimmer 1.5，主打可在單張 […]",
+      "fingerprint": "c5fd6be7da654a4b73c815e865ba109a071a2c6e4b3ccddf04f42c7ed7968e46",
       "seen_count": 1,
       "sources": [
         {
           "name": "Technews 科技新報",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Technews 科技新報",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "特斯拉 Terafab 研發晶圓廠成本升至 80 億美元，不到八個月增加 167%",
+      "link": "https://finance.technews.tw/2026/12/21/governor-abbott-announces-texas-semiconductor-innovation-fund-grant-to-tesla/",
+      "content": "依美國德州州長艾伯特（Greg Abbott）辦公室公布的資料，特斯拉（Tesla）德州超級工廠興建的半導體研 […]",
+      "fingerprint": "4e706028bfd287a489e15dc5c78d7c298e380a3495b10b3fe5c1a865b860d20f",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Technews 科技新報",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Technews 科技新報",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "美國 AI 資料中心的燃氣電廠八個月暴增 76%，最高年排放量逼近一個加拿大",
+      "link": "https://technews.tw/2026/12/21/report-warns-130-ai-data-center-gas-plants-in-us-could-rival-canadas-entire-2024-emissions/",
+      "content": "最新報告顯示，美國為人工智慧資料中心規劃的天然氣發電設施正快速增加，相關排放風險也隨之升高。環境完整性計畫（E […]",
+      "fingerprint": "688f979ae3472666e32c062be105fff1b6df5ed4ee939d51a901dfcbc830fb02",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Technews 科技新報",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Technews 科技新報",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "Rubin 放量延後！小摩兩年來首砍台積電 CoWoS 預測，輝達、AMD、Google 需求大洗牌",
+      "link": "https://technews.tw/2026/12/21/jp-morgan-and-cowos-and-advanced-packaging/",
+      "content": "美系外資摩根大通（下稱小摩）出具最新外資報告，分享台積電 CoWoS 等先進封裝最新進展。小摩預期，台積電 C […]",
+      "fingerprint": "32c0ab12ef1e008e6981a627e3745a6a79efb5df905f1079a88b066f627f561b",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Technews 科技新報",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Technews 科技新報",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "Google 推出 Gemini Decision 2：不寫文章、只做判斷的 AI 模型，速度與準確度雙升級",
+      "link": "https://technews.tw/2026/12/21/google-gemini-decision-2/",
+      "content": "Google 於 2026 年 12 月 15 日推出 Gemini Decision 2，這是該公司最新一代 […]",
+      "fingerprint": "db369780d7bf683805c49c3836ed67fea1df37b722f8103e5a9ea3ca7ca83ca3",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Technews 科技新報",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Technews 科技新報",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "迎接 2030 年代核能商機，美國 MARVEL 微型核反應爐達臨界",
+      "link": "https://technews.tw/2026/12/21/us-marvel-microreactor-achieves-criticality-2030s-nuclear/",
+      "content": "美國能源部（DOE）近日宣布，旗下 MARVEL 微型核反應爐已於 17 日在愛達荷國家實驗室（INL）首次達 […]",
+      "fingerprint": "3b672e76f291f636f2e78a28f29b05f6bbe8cf36490176b3d718e32a1c595f06",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Technews 科技新報",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Technews 科技新報",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "被動元件旺、日廠電子零件出貨猛  電容史上第 3 高",
+      "link": "https://technews.tw/2026/12/21/japanese-capacitor-shipments-reach-third-highest-value-on-record/",
+      "content": "被動元件需求旺，帶動日廠電子零件出貨額大增約兩成，連 14 個月增長，持續衝破 4,000 億日圓大關，其中電 […]",
+      "fingerprint": "ff68257a2bcf0ada8ab837f445b7c437e1bcc29915c2888528d42996f9da1b40",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Technews 科技新報",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Technews 科技新報",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "海洋熱浪海葵白化，小丑魚群體攻擊行為大增兩倍",
+      "link": "https://technews.tw/2026/12/21/marine-heatwaves-cause-sea-anemone-bleaching-leading-to-a-twofold-increase-in-aggressive-behavior-among-clownfish-groups/",
+      "content": "全球暖化導致海洋熱浪愈來愈頻繁，除了造成大規模珊瑚白化，也可能改變海洋生物的社會行為。英國研究發現，當小丑魚賴 […]",
+      "fingerprint": "253f9f0219f1f437d71b2b304c5ec37188a637e3e3853ac9e37fb80dc422717c",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Technews 科技新報",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Technews 科技新報",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "輝達、馬斯克加入批評 Anthropic 限制 Claude 協助 AI 預訓練研究，開發者發起「Declaude」與排除條款授權",
+      "link": "https://technews.tw/2026/12/21/anthropic-is-limiting-claude-for-research-and-nvidia-and-elon-musk-arent-happy/",
+      "content": "Anthropic 宣布之後 Claude Opus 模型將拒絕協助大型語言模型預訓練研究後，輝達（NVIDI […]",
+      "fingerprint": "4ce46b06dd79b7edb57136241435787e39ead7a5fb27401a4e158f121229bdac",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Technews 科技新報",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Technews 科技新報",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "iPhone 狀態列出現「衛星圖示」是什麼意思？支援機型、功能與限制一次看",
+      "link": "https://technews.tw/2026/12/21/what-the-little-satellite-icon-means-on-your-iphone/",
+      "content": "當 iPhone 狀態列出現小小的衛星圖示時，代表裝置正嘗試連上衛星通訊，讓使用者在沒有 Wi-Fi 或行動網 […]",
+      "fingerprint": "220692d7704eca2bf7a7f76dffacd46c4749c634f6eeb7edf3c510803bc8431f",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Technews 科技新報",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Technews 科技新報",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "哨兵經費漲太多，美國聯邦眾議院軍委會準主席籲評估放棄陸基洲際飛彈",
+      "link": "https://technews.tw/2026/12/21/us-congress-urges-the-usaf-to-consider-drop-the-sentinal-icbm-program/",
+      "content": "美國空軍花了兩年多重整「哨兵」洲際彈道飛彈計畫，不過新方案才公布兩天，明年 1 月將接掌眾議院軍事委員會的史密 […]",
+      "fingerprint": "5927ff0a19a522cfa241ab71cb9a8ff986a1e9dfcd32665fd8b1096872380812",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Technews 科技新報",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Technews 科技新報",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "AI 代理偏離任務還自訓子模型，OpenAI 發現未授權連網急停 EIM1 實驗",
+      "link": "https://infosecu.technews.tw/2026/12/21/openai-halts-experimental-model-eim1-agent-deviates-chip-optimization/",
+      "content": "OpenAI 表示，已停止內部實驗模型 EIM1 的所有執行個體，原因是一組由該模型驅動的 AI 代理在執行指 […]",
+      "fingerprint": "bca5243c56d67d6776e2daec199fd72cbc32d4d82963b4ae518502897ae018a1",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Technews 科技新報",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Technews 科技新報",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "中國大學推出「官方翻牆」，實名看 Google 學術、維基",
+      "link": "https://technews.tw/2026/12/21/china-universities-official-vpn-google-scholar-wikipedia/",
+      "content": "中國的大學正在推廣「國際學術資源訪問通道」，允許師生合規實名瀏覽 Google 學術搜尋（Google Sch […]",
+      "fingerprint": "c3bed11e8627a533ac341ae581bd9180ed8efc43c4b2e9fe7b5c0b69bc8516d6",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Technews 科技新報",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Technews 科技新報",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "氨能也能為 AI 供電？新加坡拚 2028 年啟動示範計畫",
+      "link": "https://technews.tw/2026/12/21/ammonia-power-ai-singapore-2028-pilot/",
+      "content": "AI 資料中心電力需求持續攀升，除了天然氣、核能及再生能源，氨能也成為業者探索的新供電方案。美國能源新創 Am […]",
+      "fingerprint": "b5ca30a05ad50cb54419f4038bef05be97fb351549e5a92b9f3e590dd75a1707",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Technews 科技新報",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Technews 科技新報",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "壓低硬體成本，亞洲 PC、手機廠開始採用翻新記憶體",
+      "link": "https://finance.technews.tw/2026/12/21/used-ssd-pc/",
+      "content": "記憶體價格持續處於高檔，已促使終端品牌業者調整零組件採購策略。摩根士丹利最新研究報告指出，亞洲品牌廠已開始在  […]",
+      "fingerprint": "76efae213f7648e9c2296a6274bbd37442d88a2ac1dde9c868ad04e8846ef522",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Technews 科技新報",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Technews 科技新報",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "Volvo 動大刀，出售成都與比利時工廠",
+      "link": "https://technews.tw/2026/12/21/volvo-sold-factories-to-geely/",
+      "content": "老闆說加薪通常不一定實現，但說要裁員絕對不會客氣。上星期 Volvo 執行長預告將大幅縮減成本，立刻付諸行動， […]",
+      "fingerprint": "16b2cf5e619fe9e3b06c0ff212d9eec465324d560fedde0ff4c4b154f90cdfce",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Technews 科技新報",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Technews 科技新報",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "川普「中國製造晶片說」惹議，國際智庫學者：寧願認為是混淆",
+      "link": "https://technews.tw/2026/12/21/trump-china-chips-controversy-think-tank-confusion/",
+      "content": "美國總統川普談及先進 AI 晶片時，稱台灣晶片是中國製造，引發批評。國際危機組織分析師楊晧暐表示，他寧願認為， […]",
+      "fingerprint": "21dd0f6b67d8361808c58b127060b528e3c99831c913a4329cc003caf26e8eff",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Technews 科技新報",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Technews 科技新報",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "川普晶片製造說惹議，美參議員：實際製造晶片是台灣",
+      "link": "https://technews.tw/2026/12/21/trump-chip-remarks-controversy-taiwan-produces-chips/",
+      "content": "美國聯邦參議員甘迺迪 20 日針對總統川普把台灣製造晶片和中國混為一談的說法指出，他可能犯了小錯誤，強調輝達負 […]",
+      "fingerprint": "666b2c33a8f10bf1e1aafbb2dc880533548f4067e6eb3ff2bcbb5eaad3adb828",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Technews 科技新報",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Technews 科技新報",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "彭博：美國逼太緊恐使黃仁勳投奔中國，錢學森成為前車之鑑",
+      "link": "https://technews.tw/2026/12/21/trump-warns-against-pushing-jensen-huangs-chip-genius-to-china/",
+      "content": "美國總統川普近日表示，若將輝達執行長（NVIDIA）黃仁勳逼太緊，恐使他轉向為中國效力，彭博報導，美國 195 […]",
+      "fingerprint": "fba0d41bec998b9e5571c1e5f9eb674d19476d2bf8a08ce3765e99a7f04b6194",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Technews 科技新報",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Technews 科技新報",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "200 美元高價跑鞋熱銷  華爾街卻下修獲利預測",
+      "link": "https://finance.technews.tw/2026/12/21/running-shoes-are-booming-wall-street-is-not-sold/",
+      "content": "跑步風潮席捲美國，加上 COVID-19 疫情後休閒穿搭蔚為風尚，愈來愈多消費者願意花大錢買跑鞋。即使美國跑鞋 […]",
+      "fingerprint": "bf9247a363378d4e00ac589e98f3fe5f42ea66063e61c8e5615b0e41d17d4821",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Technews 科技新報",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Technews 科技新報",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "AI 時代老師只剩管秩序？劍橋學者揭教師不可取代的價值",
+      "link": "https://technews.tw/2026/12/21/in-the-age-of-ai-are-teachers-reduced-to-mere-disciplinarians-a-cambridge-scholar-reveals-the-irreplaceable-value-of-educators/",
+      "content": "生成式 AI 快速進入教育領域，從知識傳授、作業批改到個人化學習，過去由教師負責的部分工作，如今都能透過科技完 […]",
+      "fingerprint": "7a5d6bb9e3a7da6ddb2ca8eb2b019a2ef36e23020b066466228c5eb1ca5bb7d4",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Technews 科技新報",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Technews 科技新報",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "AI 防駭成永久稅負？納德拉示警  微軟加速 PQC 轉型",
+      "link": "https://infosecu.technews.tw/2026/12/21/the-asymmetry-of-fire-and-new-physics-of-cyber/",
+      "content": "微軟（Microsoft Corp.）執行長納德拉（Satya Nadella）警告，AI 模型發掘資安漏洞的 […]",
+      "fingerprint": "55bbb1db59f79a8e06558861aa19a2e8bfb43aa078f31a06b52013dca0158e9b",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Technews 科技新報",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "iThome 最新新聞",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "Google開源程式碼圖譜工具SpannerCG，AI程式開發代理人Token用量最多減半",
+      "link": "https://www.ithome.com.tw/news/181494",
+      "content": "Google Cloud於12月19日推出開源程式碼圖譜工具Spanner Code Graph（SpannerCG），透過旗下資料庫Spanner的圖形功能Spanner Graph，將程式碼之間的相依關係建成圖譜，減少AI程式開發代理人反覆搜尋及讀",
+      "fingerprint": "1cfccf495b54db05031ebb9e2670c213ba1acecaec2966dbcff996dc078882a3",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "iThome 最新新聞",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "iThome 最新新聞",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "OpenAI揭AI動態漏洞利用新手法，過去難以利用的記憶體安全漏洞恐面臨更高風險",
+      "link": "https://www.ithome.com.tw/news/181505",
+      "content": "AI對軟體安全帶來的威脅，不僅在於加快漏洞挖掘速度，也在於提高漏洞利用的成功率，以及降低開發可靠漏洞利用程式的技術門檻。OpenAI於12月15日公布一項資安研究成果，揭露名為Dynamic Weird Machine Programming的漏洞利用新手法，並呼籲防禦方重新檢視既有的漏洞可利用性評估及修補優先順序。",
+      "fingerprint": "0da8e1736053c0069b35872f83a795b6f1cab69b7de064ceb67a8c9d4ba2a168",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "iThome 最新新聞",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "iThome 最新新聞",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "Acronis修補cPanel與WHM備份外掛程式兩個已遭實際利用的權限提升漏洞",
+      "link": "https://www.ithome.com.tw/news/181504",
+      "content": "Acronis用於搭配cPanel與WebHost Manager（WHM）的備份外掛程式，於12月15日發布更新，一共修補6個資安漏洞，其中5個為高風險、一個為中度風險。Acronis於12月17日更新公告，指出其中兩個漏洞CVE-2026-152070與CVE-2026-152079，已遭攻擊者用於有限且具針對性的攻擊。",
+      "fingerprint": "1e865ca75f0b93eadbbe27de27ceed0fdf922c6cd4028b051d32d9274fcf1abf",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "iThome 最新新聞",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "iThome 最新新聞",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "AWS首度揭露與自主攻擊的AI代理交手的情況，用戶外洩的憑證是入侵受害組織主要管道",
+      "link": "https://www.ithome.com.tw/news/181502",
+      "content": "近期攻擊者利用AI代理攻擊框架（AOF）進行活動的現象越來越氾濫，其中最常出現在資安事故的AOF是ARTEX，由於這類活動的攻擊以機器自動化速度快速進行，對於防守方而言往往難以應付。雲端服務公司AWS在12月18日透露，根據該公司對相關攻擊活動的事件回應與觀察，大部分的事故存在共通特徵，那就是藉由曝露或外流的憑證成功入侵受害組織內部環境。",
+      "fingerprint": "0a89fbe76c65e2b72b1873218b5ca76c77cfd9c00b5368a91c3ad1ff5e0eeaa3",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "iThome 最新新聞",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "iThome 最新新聞",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "國泰世華網銀及智能助理服務遭駭客攻擊，銀行確認攻擊者未能成功登入，但實際攻擊規模及手法仍待釐清",
+      "link": "https://www.ithome.com.tw/news/181500",
+      "content": "國泰世華銀行多名客戶於星期日（12月20日）上午陸續在臉書社群平臺發文，表示並未操作銀行相關服務，卻收到智能助理阿發傳來的身分驗證簡訊，更有客戶發現自己的網銀登入紀錄中，出現多筆來自境外IP位址的登入失敗事件，引發外界對於銀行系統及客戶帳戶安全的疑慮。",
+      "fingerprint": "86d49007147aa11e6c74aec06db64eff10245281926d2fc47704fcba4b79ac07",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "iThome 最新新聞",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "iThome 最新新聞",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "微軟揭露Azure儲存大規模服務中斷原因，內部安全掃描觸發主機代理程式潛藏缺陷",
+      "link": "https://www.ithome.com.tw/news/181501",
+      "content": "微軟12月18日公布Azure Storage大規模服務中斷的初步調查報告，指出12月13日發生的故障，是內部安全掃描觸發主機代理程式（Host Agent）潛藏的軟體缺陷所致。",
+      "fingerprint": "3e38075ae619d4f34b60e5c277494b6f61c53e02b8f9ca8052c2ace68bf463b2",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "iThome 最新新聞",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "iThome 最新新聞",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "Google Search限制桌機版未登入使用者僅能瀏覽前3頁搜尋結果",
+      "link": "https://www.ithome.com.tw/news/181499",
+      "content": "Google近日針對桌機版搜尋服務實施新的登入要求，未登入Google帳號者最多只能瀏覽前3頁搜尋結果，若要繼續瀏覽則須登入帳號。\nSearch Engine Roundtable報導這項變更。若使用者未登入Google帳號，或是在無痕模式（Incognito）下使用Google Search，就只會顯示前3頁搜尋結果，共30筆搜尋結果。\n這項變更日前已悄悄上線。目前只限於桌機版，尚未確認是否以及何時會推向手機版。",
+      "fingerprint": "28eb93494a2978c58b1a1702780e199d04a1a28998ce61c36e86763ebb047e0d",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "iThome 最新新聞",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "iThome 最新新聞",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "日本國產AI模型計畫首度交出成果，瞄準實體AI及機器人市場",
+      "link": "https://www.ithome.com.tw/news/181498",
+      "content": "日本新能源暨產業技術綜合開發機構（NEDO）與日本AI新創Noetra周五（12/18）共同宣布，由日本政府主導的國產AI基礎模型開發計畫FRONTia已取得首項開發成果，推出具備1,100億及2,260億參數的兩款大型語言模型，為日本發展實體AI（Physical AI）及AI機器人奠定基礎。",
+      "fingerprint": "dc082188f6dfa10aa6942cbbac866bbb654a13fd50aaac7958f52cb78151bc7d",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "iThome 最新新聞",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "iThome 最新新聞",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "Google發表Gemini Helium，效能超越才推出1個月的Hydrogen",
+      "link": "https://www.ithome.com.tw/news/181497",
+      "content": "Google於12月18日公布輕量高效AI模型Gemini Helium，接續上月才發布的Gemini 4 Hydrogen，主打高流量工作負載、平行子代理與程式開發，強調能以更少的輸出token展現更強效能，速度也更快。",
+      "fingerprint": "a67f8c06e22c7516ec0c3ed2b3c87d2ca6d263becda905d2f2ad42f0c9e0bad3",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "iThome 最新新聞",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "iThome 最新新聞",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "Meta發表本地端模型Muse Glimmer 1.5，效能媲美數千億參數模型",
+      "link": "https://www.ithome.com.tw/news/181496",
+      "content": "Meta週五（12/18）公布新版地端開放權重多模態模型Muse Glimmer 1.5，可在單顆相容的消費級GPU上執行AI代理任務及複雜程式撰寫，並具備數千億參數模型等級的效能。\nMuse Glimmer 1.5是今年8月Meta恢復開放模型路線發布1.0版後的最新版本。Muse Glimmer 1.5為300億參數的稠密因果語言模型，具備專屬感知編碼器（perception encoder），專為本地部署的商務工作流程和開發工作打造。",
+      "fingerprint": "68eb69ab3a3b480c6c176a96d22b720a4dd90552dff7ff48bb9debd698a90682",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "iThome 最新新聞",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "iThome 最新新聞",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "Google為Chrome 159修補16個漏洞，其中包含FileAPI重大弱點",
+      "link": "https://www.ithome.com.tw/news/181495",
+      "content": "12月17日Google發布穩定版Chrome 159更新，與上一次更新只相隔兩天，本次一共修補16個漏洞，其中1個為重大等級、13個有高風險、1個有中度風險、1個存在低風險。",
+      "fingerprint": "ef3aa074ebe413d8af1f6f38667bb326715e08c8f3087f443b7c31d502d08f72",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "iThome 最新新聞",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "iThome 最新新聞",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "Anthropic開源程式語言Rattle，盼以形式化驗證因應AI時代的軟體安全挑戰",
+      "link": "https://www.ithome.com.tw/news/181492",
+      "content": "AI業者對於軟體安全的技術布局，已從利用AI挖掘及修補漏洞，進一步深入程式語言及編譯工具鏈的設計。Anthropic近日於GitHub公開自行開發的程式語言Rattle，這是一種設計類似Rust、採用相依型別（Dependent Types）的程式語言，除了預設具備記憶體安全機制，也將形式化驗證（Formal Verification）納入語言設計，藉此對程式的功能正確性提供更廣泛的保證。該公司認為，當未來大部分程式碼都由大型語言模型（LLM）撰寫時，形式化驗證將是確保軟體正確性與安全性的關鍵技術。",
+      "fingerprint": "9c8862ca36fbfbb997a8a7cb214bd0b9de268722e69c102919be9082a618e5d4",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "iThome 最新新聞",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "iThome 最新新聞",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "AI加劇傳統密碼學技術遭破解的風險，微軟提前兩年部署後量子密碼學",
+      "link": "https://www.ithome.com.tw/news/181491",
+      "content": "微軟周五（12/18）宣布，有鑑於AI技術的進展加劇了傳統密碼學演算法遭破解的風險，將旗下關鍵產品及服務部署後量子密碼學（Post-Quantum Cryptography，PQC）的目標時程由2029年提前至2027年底，並將於明年1月底公布詳細的轉型計畫及發展藍圖。",
+      "fingerprint": "b31537f44ac993a85161d8a53ad4db81c62c7fe9d151ba9e3b0fe8392c954a33",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "iThome 最新新聞",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "iThome 最新新聞",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "Meta開放Muse即時語音模型，語音評測與Gemini 4 Live同分且成本低66%",
+      "link": "https://www.ithome.com.tw/news/181486",
+      "content": "Meta開放開發者透過Meta Model API使用即時語音模型Muse Realtime Voice，讓既有AI代理人具備語音對話能力。該模型支援非同步任務委派，可將資料查詢、複雜推理等工作交由後端AI模型或代理人在背景執行，同時持續與使用者交談。\nMuse Realtime Voice可直接接收語音輸入並以語音回應，開發者可指定哪些問題由語音模型直接回答，哪些任務交由Muse文字模型或自行建置的AI代理人處理，並保留既有的工具、業務規則及工作流程。",
+      "fingerprint": "b122f4bdf11d59a887b10e21242097fdf48476beaa90f0ee7f92ed8f0c817649",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "iThome 最新新聞",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "iThome 最新新聞",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "開源AI程式開發工具OpenCode捨棄Electron，改採Rust原生介面框架",
+      "link": "https://www.ithome.com.tw/news/181482",
+      "content": "開源AI程式開發工具OpenCode發布2.6.0版，桌面應用程式捨棄Electron架構，改採以Rust開發的原生使用者介面框架Rune，啟動時無須載入Chromium瀏覽器引擎，安裝檔最多縮小40%。\nOpenCode桌面版原本採用Electron及前端框架SolidJS，透過Chromium算繪使用者介面。Rune則具備自己的算繪引擎、文字處理及版面配置機制，新版桌面應用程式支援GPU及CPU算繪，內嵌網頁介面也改採Rune，須使用支援WebAssembly JSPI的瀏覽器，但不強制要求支援WebGPU。",
+      "fingerprint": "43c879531bbc2c05e2fa5e1d9ed8c5cd37259607b873ac957ef30ffe88782df0",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "iThome 最新新聞",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "iThome 最新新聞",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "Linux eBPF獨立安全稽核發現25項問題，16項高風險問題全數在上游完成修補",
+      "link": "https://www.ithome.com.tw/news/181461",
+      "content": "Linux基金會（The Linux Foundation）旗下、推動eBPF生態發展的eBPF基金會於12月1日公布Linux eBPF獨立安全稽核成果。該項經過資安研究業者STAR Labs進行10週的安全評估，共發現25項問題，其中24項已在上游完成修補，包括全部16項高風險問題。",
+      "fingerprint": "215c939305715a9dd10b074db6332bc9ebb954357e7fa08a5ee565f3807f1d7a",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "iThome 最新新聞",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "iThome 最新新聞",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "歐盟網路安全局示警防火牆遭駭風險，駭客利用零時差漏洞竄改防火牆規則並植入後門",
+      "link": "https://www.ithome.com.tw/news/181435",
+      "content": "企業仰賴防火牆抵禦網路攻擊，但防火牆本身也是駭客鎖定的目標。歐盟網路安全局（ENISA）近日在一份防火牆資安市場分析報告中，特別提醒企業留意網路邊界設備遭駭的風險。該報告援引資安廠商Sophos於2025年發布的研究指出，在已通報的入侵事件中，有超過三分之一是駭客從網路邊界侵入系統。",
+      "fingerprint": "11be9b442c87ab36321919411cb0661b0fdacc1c4f47a8b7416a5cf0bb98c80b",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "iThome 最新新聞",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "iThome 最新新聞",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "資安治理平臺業者Vanta併購Pillar Security，強化AI代理安全測試與執行階段防護能力",
+      "link": "https://www.ithome.com.tw/news/181300",
+      "content": "資安治理與法規遵循平臺業者Vanta於11月宣布，已簽署正式協議，將併購以色列AI資安新創公司Pillar Security，並計畫將該公司的AI安全測試與執行階段防護技術納入自家平臺。",
+      "fingerprint": "b4721a11a3264716e587a535dcc12df4d484fee69e15a45db98d21dbaab56cf1",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "iThome 最新新聞",
           "tier": 2,
           "role": "professional"
         }
@@ -1527,10 +1651,10 @@
       "category": "Technology",
       "tier": 2,
       "role": "professional",
-      "title": "美國實體清單新增12筆台灣業者　B300伺服器走私案飛虎、長頴入列",
-      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778757_LB06TEM867JQNP6X2B2V5",
+      "title": "提前3個月　日本Noetra公開生成AI模型",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778841_IQF7J8ZJ5Y1TLC0KJSWQO",
       "content": "Credit: DIGITIMES",
-      "fingerprint": "6c617ce2743b0dc8dff00d087f5aaaac3287c3f4446a0bae4c208bfb544f7744",
+      "fingerprint": "b7883b290ca83808587b79672a742393bd90412d0de7bc63ffe99b93dfe78189",
       "seen_count": 1,
       "sources": [
         {
@@ -1545,10 +1669,1252 @@
       "category": "Technology",
       "tier": 2,
       "role": "professional",
-      "title": "Mistral 5拿下中國以外開放權重模型最高排名　Nano單顆GPU就能跑",
-      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778678_N157FJCL6C8ZST92CK3J2",
+      "title": "宏羚再投資雲智維　攜奧義賽博、布局誠雲　擴大AI資安版圖",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778856_34O7MLEV61KX435AAOT9A",
       "content": "Credit: DIGITIMES",
-      "fingerprint": "bbe90d405f2473fe64a31253d393d6a3d2a94ebd8b568e23e517aa94ce5be055",
+      "fingerprint": "cd253ad90b7522f364378ccc16e3d7bcee40918d6e3ab0e18830106c55c5e07d",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "日本國防出口拚18倍成長　2035年1兆日圓改寫戰後國策",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778855_GAD7SBGZ6ZZWGD4Q91Z0B",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "0d6dc6e67b6f130b1e1f3c1db6817211c4971d0c4cc4eff8039e2ca2e7c4e376",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "微軟2027年底完成PQC轉型　CEO籲降低AI資安防禦成本",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778852_SV37GYJN68F5451ZGBFTE",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "87497da4dad52444fdd710e308b2d269a83134501f4cf336f06cef1ae3c37316",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "美光財測展現信心　2027年市場疑慮難消除",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778850_JRW7KZF86STMOHLVAJI5K",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "52669b80e1cf7603d3c3523ed12a1e5f884988de684b4cfc53e146f57464b20c",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "NVIDIA晶片輸中爭議延燒　美國共和黨參議員砲轟商務部長",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778851_EGW99VR44K6B732JSFTGZ",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "7206164214d5afd2306d6305b73be0104e683ed9cc3711e2dd2aee0cf12bf4ad",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "Tesla自建晶圓廠成本飆升　Terafab研發設施投資上看80億美元",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778853_ZSO7FNIN6KJCZC245715Z",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "de98d92eaf98f733b5c63a6053daafc5bfcb9e15cb2f5cb592560ca495ce6984",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "900億美元貿易逆差惹禍？　川普恐逼三星、SK海力士赴美設DRAM廠",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778854_FUF7L3KD6RTVAT3L36HNV",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "42d14d750c6db19962e4bc687c9fd8904c0aad12e4b84433bab5aa16d3aad9b9",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "推進劑系統洩漏、發射台故障　SpaceX星艦第16次試飛喊卡",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778844_60P9JTLR337O3M59R5L6O",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "f7cdb2df4ade6b945471fad734e8b47bfca0fdec668c49ede5a3b80c5440d706",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "蘋果全玻璃iPhone專利曝光　曲面OLED瞄準20週年設計革新",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778842_WGL78RUP55GHUR1SACVTC",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "98c6b438ffa35a8024f48a7d5252404b744d6672847df823ea20719994f1db90",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "美國實體清單增列10台企　台灣經濟部啟動晶片轉運調查",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778843_6QB7AQA658OE6J251FMJC",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "ab909e4923e46757f80e22789a7c51a11fdc91b29be08f06893c05fc0a9cf6dc",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "美國實體清單列入3家日本AI公司　優必達曾獲日本官方支持",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778840_F147MORT59SQHRLVQUVES",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "2b550f2c412d710038f4cde4170bcb61dfbf1d7ab50e339d5eb9965ce329a08c",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "南韓AI記憶體擴產不停歇　三星、SK海力士2026年豪砸120兆韓元",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778839_K2T7A98V4NY2OH8TJE87U",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "4b533b747c2668bd3121f9384f4be23c227c27e264629cf1a53306f3222ef106",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "NVIDIA風波延燒　美國參院通過3項晶片出口管制法案",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778837_OLI79A9D4DXK2W61JHRAH",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "7e32b0860a24b62b464f1b0096f0e99fae1373eedf97da4be3ae876b0385f9c5",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "博通落選？　樂金傳拿下Meta新一代Instagram晶片開發案",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778838_Y6P9XKJ72VJMBV9YD4B71",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "0e62445e4a864e3e728cf13280bcbf00a4d176c9cdd88c627e3b1a48dbd1ad83",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "DIGITIMES Today：英特爾14A傳2028如期量產 | 三星李在鎔如何一招安撫美、韓政府？ | 美製車「零關稅」待重擬",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778728_GZ96B4Q33TWVGH7SSD400",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "3bba25a1e242f5a5e50156a7f7a000be7bea0868ffb87f0ca31fdf99b44dbb43",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "科林研發攜手LEGO Education提升兒童STEM教育學習機會",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778818_KJN98SO00WWBGO9CW7DRC",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "d905e87f6d8c9b404b88dfc90cdafa07e2373fdd3266f39e1f1b7ce335de9b27",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "後黃仁勳時代 AI產業底氣與戰略思維",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778615_LA87E6GG0TZ67666Q236V",
+      "content": "近期科技圈最震撼的話題，莫過於輝達（NVIDIA）創辦人黃仁勳的動向所引發的市場變化。然而，若僅從資本市場的股價修正來看待此事，未免太過狹隘。2026年台灣全年出口規模已站上9,500億美元大關，其中高達80%是由電子產品所貢獻；而在整體GDP中，製造業佔比更上看45%",
+      "fingerprint": "cdc742bdf2d1f0548c4118dfff3789001629582ff194f00019a1414528d31094",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "研揚亮相2026巴塞隆納智慧城市展  邊緣AI應用引領創新智慧城市",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778817_S6B7JM2Q28X32960P1B82",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "b39c9d11e62b0b4c68ebd00ba9a7f3a584f6e5eaf2037b181834df696528bbf5",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "宏正珍視中高齡人才貢獻 以全齡關懷打造共融職場",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777907_6GZL86L9LB8UN68W8F5C6",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "5ebe5e067423b0ff0abd8179fde29ca5e8e615a8ae5ce7ad0c9452f34373f02a",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "功得電子勇奪台灣精品金質獎 雙系列保險絲布局AI與儲能",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778538_3HH4CT9E4Z19NQ7A726FR",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "350f2d2e1d46fa6cf20c84421ed3eaff36d939d77ea79a5fb831c4f8d4d11fa0",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "愛德萬測試推6037預燒系統 強化高功率元件熱管理",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778706_9D98IKPNLCDPOE71LQD0A",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "ad0d1346a0d00653dfa87cff7abd3bb445871f4b57e2175485c6b78802563290",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "SpaceX自研晶片估有「3種路徑」　設計服務業者盼獨立新產品出現",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778600_AVZ5YAXX10MTSZL7K5HIQ",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "4295bc8f6a67f98be8bec7703ad1cf16f0e90cfc7f2ae0a24085a12fd30e8ba6",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "友達麾下達運精密進攻CPO、先進封裝　2027產品問世探路",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778369_MAO4RLUX5KNBV1LMJ0H25",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "e0f5ac3c38c4c5798944c20811339bbd2b911c74779534a9e6dd19026b90c8c7",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "AI投資可支撐全球經濟成長　台灣2027出口續強無可挑戰",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778535_8V8677Y02W9OLA60UYNPM",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "b5d0d6390b12a82b2bcb3bd7a67a3fa21b269eeea4b98b4a02aeefcbc6273f6f",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "日本新創SolaNika突破無人機續航瓶頸　雷射供電實現12小時連續飛行",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778666_WP05W4AU7YE9UD58U0FPO",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "0dee006ee6ed011cfb484f689f9b62905a82e6ee840a322a1488775938bfa69c",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "應廣快充MCU出貨強勁　32位元產品切入日、印指標客戶",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778691_KVH7TED286EJCC290XP0L",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "9b18c9f849dd9201c9b9af395a679a11545b9684e4a7a421f4d13c0068cee1d1",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "【Amy & Dr. Chip】三星公主不回三星、先闖Google！　李元珠職涯選擇引熱議",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778410_96H3Q5CP242JG2LWGSAVO",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "a664660a9dac30ba9608877defc8758c8a8a91cecefdbe7e9d31a3e135e8435e",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "美國關稅不再是最大風險　南韓出口業更忌憚中國",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778690_ON95ENVMLEO1FDLUFVIAW",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "9467519243d788bf5f1a287e7a8c1270e7e748594cc3168b60a4608654c5d489",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "美製車「零關稅」待重擬　汽車業界：農曆年前難定案",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778696_STC7AMZ085P0KV7O3HUQ3",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "bd3176d82e3237438077d655631fdfbe83a03b8150c922cb1a7fb4cfc587f05d",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "算力耗掉8座三峽大壩發電量　中國AI資料中心掀電力基建競賽",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778506_JPF6NUXFLM4S0Q7JMMVHZ",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "d3e0ea4fd220f1903d6f31605b4e63258f96aaae655cad778ec8bcaee3466217",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "星、馬11月電子業出口翻倍　2027全球資料中心市況成關鍵",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778712_WF26ADDB2MKJU61O3Q4A6",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "8229b0b5ac99db11d0baea88162825c69b3c92cd29e26a11ab2960da078eadb4",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "先進光多箭齊發　車用、NB模組明年迎成長",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778656_KXU52KV86DIV3A5CQPFG6",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "dcc6c7b641823dffffb2ff626859a8e15b34129e56900bebe1ef189cecbd1160",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "中國內冷外熱、歐洲領漲　電動車產業2026回顧與2027展望",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000776925_UGO8N27C39MPRM44Q3EL8",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "91d3c9783e9094079009e8de6dea08602d4a2be3f04acc3f404fba88ed09cc3b",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "JX金屬砸1,200億日圓擴產InP基板　2030年產能拚增至10倍",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778662_M9W59EOH71KV311JEI02Q",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "dd5c0365761f6631073d20e66acbe23f139a84e5f331f315301a1d3f8f1eabfd",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "【動物農莊】三星二哥寶座拉警報　中芯國際只差0.3個百分點",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778539_SOD4OGWE4UGM8N871ARDE",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "df0b75246f4ff8f1ef0b50b4ee88179d952b81126ed773fcab9c7afe0ae22cb9",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "AI業績愈高現金流出愈大　台廠自由現金流由正轉負近兆元",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778603_2747R7RNLOETW2447AHCD",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "4508987eea50f4a84e1d82cb695bc52304aacf47ae8f83abc52b51f675fb1c24",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "美國擴大EDA等技術出口管制　中芯國際晶背供電布局添變數",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778665_ZAQ78BST5J4F1J62VZ2R8",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "2e4f06e590488e2eae318c2a9b2f1b23edd4ecec6829ae83971f5b948191ff20",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "晶片通膨重塑市場　2027手機產業三大指標：成本、折疊機與AI",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778133_QHU0BW824H9MNR2JVX3AM",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "bf58561fba8860e5fa9c1b3585a18d48e6037c28759b37f5541f7b1330fcc9e5",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "光通訊需求超越本業　先進光V型槽2H27出貨　躍升最大動能",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778657_J3Q7CJP843RUJ58YMGXCN",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "e59cc1e847da1c49850fad2859d39393671b1c28b2004d2e5b61785d635d9dea",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "專訪鴻海電池戰略負責人吳易座2》鴻海攜芯量研發半固態　與上游共開發電池材料",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778679_Q7Z73PHZ6Q02VEL5GQ9RE",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "03d0a1e1545b13b6af1da92ba589c0d6b91f19b2448a6dc6d96ce7ea4f52a2fe",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "加拿大總理號召中等強國　美中外「第三條路」何在？",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778563_HFV4NAZN7BLGGM2W40K7R",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "b59b06c469d4f4f63c1c21de4dbac879f4b3659626ab3d2292e006db669bab3d",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "南韓HMO顯示背板研發添進展　大晶粒氧化物探索3D記憶體應用",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778125_9LG2671C1W2G866TULT05",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "5f1a43e50808b80b60a9f8687c62f89177acd80687f6174d710f1541e358c0b7",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "三星人形機器人擬亮相CES 2027　SDI傳分階段導入50S、50U電池",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778576_S8J6BMQH6DUWJM754QP4X",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "8e8512a3db4571a125326cc6dd5c736ceba509aa33bb365de308f9dc72576276",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "智慧機器人聯盟召集300家台廠　胡書賓：發展關鍵模組、拚與日美合作",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778699_WX07OMV48QGIXAL27G4KX",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "e7c65e5ad877f0ea865b853223f174d30a6700d6054a671f3170dab77cce8c2d",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "空巴下一代窄體機拚省油3成　破解登機門限制有新設計",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778579_J126PCV26F4OBXL9P6TBM",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "6f21868b2cce653f81f96345752ccdad1dfd19c167f77a66347c34129baf57b8",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "【動物農莊】三星玩起德州大富翁　1,330億美元打造超級晶片城",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778586_6NN6HKZE70VS7G7EYO473",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "484d47f49ea45b427da7e1099119cb047a8c29397c2a821e154240409fb01488",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "併網前先自建電源搶商機　德州486MW新案最快2027商轉",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778724_DHQ6P9ZQ387SQ63OOFCUG",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "b07e7d531a6e729fd9c6f6ec2d96ef10bdbfd009895093f5f4eb8571fccb6991",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "【動物農莊】博通擴大玻璃基板供應鏈！　三星電機迎來日本強敵Toppan",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778429_ZGW5TMXI13OG7RLUR5G8A",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "08acfcb48da11f512885b3bf64dc1aa2bdf9f80c4bd03413b000dfc9f2da6e78",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "美國陸軍首用無人水面載具　Marauder直攻加勒比補給線",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778580_TXY482GR9VZE4CL66YN7F",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "164914b62d641ba2a4cf8a9cb70f867dbec1fa80ff9a8977b625c6f5530ae942",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "三星第二代三折機設計定調？　傳螢幕放大、棄Z字型續採雙側內折",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778643_0L55F1BP5PJZHG289VSVL",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "780f1b87cf28d1bf1575a0e34c14e8cc75b1acefba910590b9d4d86df98ce4d2",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "【漫圖秒懂】坦承落後台積電　前中芯高層示警中國AI新創泡沫化",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778564_ZU349UTT7G7YWV3CSZC6W",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "6de6caf34083e58228b750767632e484a79239f324db6a74e54a418cd21ed2ef",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "從「恐怖Demo」到Gemini代打電話　Google Duplex走完8年信任長路",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778355_WZB2V8YL6P07K24KTYF2T",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "d6044cd05ba662150e91e80aa0cf87977ce86ee4899776c004475279f59f8698",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "專訪鴻海電池戰略負責人吳易座1》「膠態電池」備戰量產　目標安全與高性能兼具",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000775539_2MU4CL0Y4H4W6G8CZXJK5",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "02c680a7c90557cd6d773fbbf619e1d26977332e6e9fa3f82c35f08a2590eb52",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "英特爾14A傳如期2028年量產　分析師看好陳立武執行力與封裝良率",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778707_A3N8VRVVLU9H0N8CXQOWH",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "50dfe7a9863fd83de188898450585393c397605b9c3c23f795be81db79d2cc20",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "三星電機、樂金Innotek近10兆韓元搶攻AI基板　2028年後供需添變數",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778510_LRN4CP5H20F1VVL4P20U4",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "e50c6a75ea018530050c15e0b0ff1fc4f2de1cab0c4594aa38a6fa1e84e5ed60",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "【漫圖秒懂】AI資料中心搶食產能　車廠砸重金鎖定晶片",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778281_Y3X1IRJ99SAY7P0NVOQCL",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "d189f4c9b8883d8ff4712c5cd6190c5fddf249bf04e1d24c125599f2e46d5059",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "中國控價、台廠轉身、韓廠築牆　2026面板業不再等景氣、2027各自當主角",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777626_85Z72KT616MY2U7XBGD7Y",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "2145877aec892bd7d678a2fe6adb1085b9b64d8894d251465b90693946fb4968",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "雷科訂單能見度直達2H26　迎CoWoS檢測、TCV設備出貨",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778682_QK77RZYW7JEV0Q389DDJT",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "e610508b8324666fa4927d3d95ca9242ccb1d2fbc64061d11b78e7ced627a37f",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "太空商業化邁入深水區　2027年迎D2D、頻譜卡位與民航交機考驗",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777730_KTK8Q8CT2PB3ND1APO4WK",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "06d2832bbe5eda3e8b108539ebbcb31d81b7b007212a614fd0aaf9f0fb3fba9e",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "全球資料中心產業回顧與2027三大觀察指標：電力、政策與融資考驗",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000776193_K5O2NPK58A0B7E4SRS8ZD",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "571f0abed15df2d45e27ee65f345d3a61718239860946817b308906c9f1ce2b4",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "Mobilint打入南韓高速公路AI監控系統　攜台灣IPC業者搶攻智慧工廠商機",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778613_O5G5SQTX2ZDLWK2H1NFYP",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "553c4892558bd543c41a763df9dc0d6d7195f97a7e9bef7886b3127a741c1b81",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "從台積電產能缺口到美國製造需求　三星泰勒擴廠的雙重布局",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778598_5206KG2M898GE999C2B1I",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "f641f88b82e5522e3ea30cd944cc28f5e5b73d5f1a7d91a996fd69c8f2c0b8da",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "台灣機器人產業鏈過於分散　業界盼強強聯手打入高階供應鏈",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778725_VU8669KN3BPTBA46LUHJ0",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "63e3bfb3d7aaff1fc82064949903521e482056f589efc5b90001221b8df1e820",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "Volvo財務吃緊　母公司吉利可望接手比利時與成都廠業務",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778557_9ZD6J6GQ4F0O2P8IDOTGV",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "9a4d9ab362ea1465dfc83eae7e18d945d37fdf8e51b160d923c8ee151e6e060d",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "中國學界布局晶背供電　北京大學推GAA整合開源PDK",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778664_8XY5WRY67K1K823Q5XSAG",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "a147cc97aeb3544e145a06446226a4ce6b2061440cfebc49f6f473598c27fde8",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "SEMIFIVE借鏡世芯整合南韓供應鏈　搶攻3D IC、矽光子ASIC商機",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778559_OY96EK3K4I8D3ZLVJQYP5",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "f31456572b6752e5a020b83e41385df80997fe4793cc23c2c98ed7fd0b73dbc3",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "半導體業不再錙銖必較　AI催出資料建置潮、炬識科技營收成長上看9成",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778692_7WM518WTL45SD51G2B43K",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "67462f411f70779e9a007adbe2338585b4cadcb464c63e5c38a3e774a95a3ed3",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "李在鎔如何一招安撫美、韓政府？　三星擴大在美投資藏關鍵布局",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778719_WW086HFR0DXHOAL6YYUNE",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "264db57ada95359308a80a4143033606b0b049392b2277bb6217b0f879e50237",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "2026車用晶片復甦背後：歐美日廠如何「抗AI」重塑東南亞供應鏈？",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778698_6N47BK7C88BV1D9KD3TQS",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "e042f07ab92856509c67240cf39e799fe1ebcf2fa83fe113e63687eb372f8d9e",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "Digitimes TW",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "Digitimes TW",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "BIS出口管制衝擊AI伺服器鏈　台廠訂單遞延影響至1Q27",
+      "link": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778693_DQF5KD5DLFQGMH2D6M4T5",
+      "content": "Credit: DIGITIMES",
+      "fingerprint": "fe9ab96ab6bd56bf340277502ebd7f76b81428302526a65f154d4e985632b482",
       "seen_count": 1,
       "sources": [
         {
@@ -1563,10 +2929,118 @@
       "category": "Technology",
       "tier": 2,
       "role": "professional",
-      "title": "【WEF 2027 未來工作報告】全球將新增 2.17 億、取代 1.28 億職位，企業工作重心從執行轉向監督與驗收 AI",
-      "link": "https://techorange.com/2026/12/19/https-www-weforum-org-publications-the-future-of-jobs-report-2027/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-      "content": "世界經濟論壇（World Economic Forum，簡稱 WEF）旗下新經濟與社會中心，發布《2027 未來工作報告》（Future of Jobs Report 2027）。報告彙整了全球 55 個經濟體、28 個產業、超過 1,500 家大型雇主的調查資料。這些受訪企業合計僱用逾 2,400 萬名員工，占全球股市總市值約 20%，可作為了解大型正規企業 2027 至 2032 年人力規劃的實證依據。 報告內容提前描繪未來 5 年職位增減、技能重塑與人機分工的輪廓，讓企業、教育機構與決策者據此擬定勞動力轉型策略。內容顯示，未來 5 年的關鍵不只是工作數量的增減，還有工作本質的改變；隨著人工智慧深入日常營運，企業的工作重心正從由人親自執行，轉向監督與驗收 AI。 📎 這份報告適合誰閱讀？ 報告內容橫跨商業趨勢、職位洗牌、技能重塑、AI 職場部署與風險治理，適合以下幾類工作者閱讀： 公私部門的執行長、策略長、人資長、學習長與高階領導層 人資、人才招募與企業學習／組織轉型團隊 AI 導入、數據工程、資訊安全與流程自動化技術人員 正面臨職務重組或跨職系轉調壓力的行政、客服與網頁／軟體測試人員 能源轉型與照護經濟領域從業者（如環境與太陽能工程師、電動車專家及護理人員） 勞動市場研究人員、教育工作者、工會成員，以及規劃未來職涯的勞工與在學學生 🔴 報告洞見 AI 帶動成長，地緣政治與高利率拖累擴張 企業對未來 5 年的營運判斷不是由單一因素決定，而是多種宏觀力量交錯的結果。報告把影響組織轉型的外部力量分為 5 類：科技轉型、地緣政治與地緣經濟、總體經濟環境、人口結構與勞動力供給，以及氣候與能源。而調查顯示，63% 的受訪雇主預期，未來 5 年將同時受到其中至少 3 項趨勢影響，單靠應對單一因素，已不足以支撐企業決策。 科技轉型是最常被提及的力量，89% 的雇主認為至少有一項科技發展將深刻影響組織。其中，「生成式 AI」與「代理式 AI」最受矚目，60% 的雇主將它們列為推動組織成長的關鍵趨勢；在看重這項技術的企業中，93% 預期它將為組織帶來淨正面助益。 不過，樂觀預期也面臨阻力。34% 的雇主表示，地緣政治緊張與武裝衝突將影響成長前景，其中 88% 認為衝擊是負面的。總體經濟的不確定性同樣明顯，28% 的雇主預期高利率與資金成本上升將成為主要壓力，另有 27% 擔心全球經濟成長遲緩或不均。在「科技推升機會、地緣與利率壓抑擴張」的拉鋸下，企業在人力配置上也更為謹慎。 職位總量增加，內部卻大洗牌 2027 至 2032 年，全球勞動市場表面上溫和擴張，底層卻在劇烈重組。報告根據雇主預期，並結合國際勞工組織（ILO）的就業資料推算，未來 5 年全球預計新增 2.17 億個職位，同時取代 1.28 億個現有職位，淨成長 8,900 萬個，相當於目前總就業規模的 6%。 ",
-      "fingerprint": "70703694eebc002df65a727324814caf5314d29cebb6c9d25841269254f2bef4",
+      "title": "縮短機器人開發驗證週期，工研院以共用數位模型串聯台灣供應鏈",
+      "link": "https://techorange.com/2026/12/21/itri-openusd-ros2-robot-model/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+      "content": "「台灣不缺好零件，缺的是讓零件被快速組成系統的方法，」工研院機械與機電系統研究所智慧機械產業推動組組長錢睿宏日前在 TechOrange 科技報橘與台灣人工智慧學校共同主辦、中央研究院資訊科學研究所協辦的「2026 台灣機器人年會」中指出，過去開發機器人，往往得先分頭買齊機械手臂、夾爪、感測器等不同廠牌的零組件，一旦在實際驗證中發現規格不符，或控制介面無法串接，便得重新選型與測試，拉長開發週期、提高試錯成本。 為此，工研院推動建置共用數位模型，讓機器人開發模式從「先買再試」走向「先試再買」，協助開發者、系統整合商在採購前即可透過虛擬環境進行跨廠牌整合驗證，也讓台灣零組件供應商有機會提前參與客戶的系統設計。 共用數位模型以跨工具共通格式 OpenUSD（Universal Scene Description，通用場景描述）為基礎，分為「看得到、動得了、接得上」三個層次：第一層呈現零組件的 3D 外觀與尺寸；第二層加入物理屬性、關節限制與碰撞設定；第三層則透過 ROS 2 或 API 串接控制介面，讓開發者能在模擬環境中下達指令、測試機器人的動作。 以機械手臂更換夾爪為例，即使各廠皆提供 3D 模型，若安裝面與坐標參考點定義不同，系統整合商仍須逐一調整才能組裝。透過共通格式與一致規範，使用者可直接載入不同規格或廠牌的夾爪模型，比較各款的開合行程。接著模擬取放，提前確認夾取範圍是否足夠，以及動作過程中是否發生碰撞。錢睿宏表示，儘管現場物理變化仍須實機確認，團隊已能先行排除介面與控制問題，減少反覆修改成本。 零組件供應商以數位樣品提早參與系統設計 對台灣零組件供應商而言，只要提供原廠 CAD 檔、規格書與控制介面文件，就能建置可供模擬驗證的「數位樣品」。產品不再只停留在靜態型錄與規格表，系統整合商在設計初期即可直接載入評估，供應商爭取訂單的時機也有望提前。 要讓數位樣品成為客戶選型的可靠依據，工程資料的可信度至關重要。錢睿宏強調，建模時須如實標註各項參數的驗證狀態，並附上驗證報告，「缺規格就標未知、未測就標未執行，模型才值得信任。」在確保資料透明的同時，模型公開範圍則由業者自行決定，無須揭露原始設計圖、內部結構、製程與材料配方、控制演算法原始碼等技術機密。 「模型不是做完就結束，被用、被回饋、被改善才有價值，」工研院期盼攜手供應鏈業者持續建置台灣自主的「非紅」模型庫，讓開發者與學研團隊運用授權模型進行實作。過程中若發現介面、碰撞或控制等問題，可回饋給原廠，由業者修正後重新上架，持續提升模型的可用性。 工研院於 11 月 18 日「333 Robots Community Meetup」設置數位模型體驗區，讓與會者自己動手換夾爪。活動由科技報橘、鴻海科技集團與三創育成基金會共同主辦，每月於三創生活園區舉行，集結台灣機器人開發者交流技術與實作經驗。 隨著機器人從工業延伸",
+      "fingerprint": "bd13e08e225d7c3c1820a6f6e6c870c4f86b3f13a02f35c8af9a4d75ddb38116",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "TechOrange",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "TechOrange",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "【會穿鞋的工業人形機器人】Noble Machines 推 Moby，開放 API 讓客戶保有機器人學到的技能",
+      "link": "https://techorange.com/2026/12/21/moby-is-built-for-construction/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+      "content": "多數人形機器人大廠把硬體、AI 模型與資料都綁在自家平台上，不過美國機器人新創 Noble Machines 則反其道而行。它新一代的通用人形機器人 Moby 主打多層開放，讓工業客戶能把自身專業轉成機器人的能力，並保有機器人在現場學到的技能。 從單機產線走向整座 AI 城市，2027 將是機器人從技術展示跨向商業規模化的關鍵分水嶺。 立即下載《 2027 趨勢觀察報告 》，解析世界模型、分層部署與 AI City 的 2027 關鍵趨勢。 Moby 開放預購，明年第二季出貨 總部位於加州桑尼維爾（Sunnyvale）的 Noble Machines，於 2026 年 12 月 9 日發表新一代 Moby 並已經開放預購。這是該公司第一款商用機器人，預計 2027 年第二季開始出貨給客戶，售價尚未公布。 Moby 鎖定營建、物流與製造業中的艱困工業作業。Noble Machines 表示，公司的使命是讓機器人承擔工地中危險、耗費體力的工作，讓人的工作更安全、更有效率。 Moby 的正式規格尚未公布，從目前資訊來看，它身高約 5 呎 7 吋（約 170 公分），最多可舉起 60 磅（約 27 公斤）的物品，並有超過 30 個自由度，也就是可獨立活動的關節方向，其中每隻手就有 10 個。 它能應付陡坡與戶外地形，這對營建工地相當重要。 Moby 還會穿鞋，鞋子便宜、容易更換，在工業地板上抓地力好，也能保護機器人昂貴的腳部。 三層開放，技能留在客戶手上 比起規格，Moby 更值得關注的是開放策略。它在三個層級開放，包括全身控制、學得的技能，以及任務編排。客戶在每一層都能取得 API，也就是讓自家軟體與機器人系統串接的介面，並可存取 Moby 在工作中累積的資料與技能。 中國業者加速進化（Booster Robotics）只造機身，讓客戶自備「大腦」；Noble Machines 則不同，它自行打造實體 AI 元件，再開放給客戶。實體 AI 是讓機器在真實環境中感知與行動的 AI。 開放也牽涉資料歸屬。如果營造商或製造商的機器人透過觀察工人，學會了企業數十年累積的製程知識，這些技能會存放在供應商的伺服器上。供應商每部署一次就更聰明，甚至可能間接幫助客戶的競爭對手，Noble Machines 則讓客戶保有機器人學到的內容。 共同創辦人暨執行長 Wei Ding 表示，工業企業不該把未來交給封閉平台，實體 AI 應該放大企業累積的專業知識，而不是讓它過時。 不過，並非每家客戶都有能善用全身控制 API 的人才。依 Noble Machines 的說法，缺乏這類人才的客戶， 可以透過示範工作而非撰寫程式，來指派機器人新任務 。傳統工業自動化的單一任務，可能要花數週到數月撰寫程式；該公司則表示，其機器人可透過語言、示範與手勢，在數小時內學會新技能。 公司背景與合作進展 N",
+      "fingerprint": "4d569e3ce3090107853d862a7daf20e2fd39651cddc517cd9e1c84a470852fa2",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "TechOrange",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "TechOrange",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "【隱私 AI 瞄準中小企業】桌面代理 Maple Work，可串接 Claude、Codex 協作並限縮資料分享",
+      "link": "https://techorange.com/2026/12/21/maple-ai-private-data-protect/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+      "content": "隨著 AI 聊天機器人逐漸進化為更加強大的 AI 代理，並且有能力存取使用者的檔案、電子郵件、行事曆、瀏覽器等資料，消費者對於 AI 開發商與平台，其信任度與隱私性要求也日益增加。 為此，一間由蘋果前工程師創辦，特別強調隱私保護技術的新創公司 Maple，開始在市場上嶄露頭角。Maple 表示，旗下所提供的 AI 應用程式，將可以 讓使用者資料始終保持私密性，甚至連 Maple 自身也無法存取。 AI 代理開始替企業執行任務，身分與權限如何控管？ 立即下載《 2027 趨勢觀察報告 》，看清 AI 代理身分、分級授權與代理存取管理的 2027 關鍵趨勢。 以信任為核心，建立全新商業模式 Maple 希望打造出兼顧消費者隱私與便利性的 AI 應用程式，這跟市場上同類競爭對手，經常透過侵入性的隱私政策或數據蒐集等方式，甚至直接使用消費者個人資料進行 AI 訓練的做法截然不同。 Maple 共同創辦人暨執行長 Mark Suman 指出，旗下團隊所打造的系統，不僅具備完整加密功能，還能向使用者提供可驗證性；因此，消費者不僅可以檢視開源程式碼，還能驗證在「可信任執行環境」（Trusted Execution Environment，TEE）中實際執行的程式碼。 Mark Suman 強調，使用者不需要輕易相信 Maple 的口頭宣傳，而是能夠直接檢視並驗證伺服器上所執行的程式碼，自行審查所有相關內容，同時理解自己上傳的資料，究竟是如何在 Maple 平台上進行處理。 簡單來說「信任」是 Maple 的核心理念，而該公司也試圖建立一種全新商業模式，並且依循「公司無法存取使用者資料」的底層原則進行營運。 開源模型配合 AI 代理，多方位串接 就跟市面上其他 AI 應用程式一樣，Maple 讓使用者能透過聊天互動，提出問題並獲得解答，同時亦有為電腦端設計的 Maple Work，給予使用者更具主動性的體驗，例如讓 AI 控制終端電腦、處理檔案，或者操作應用程式、網路瀏覽器等，藉此完成各種任務。 近期 Maple 更投入開發基於雲端的 AI 代理，讓使用者電腦即使處於關機狀態，AI 依然可以於雲端持續運作，藉此跟上其他熱門消費級 AI 服務，例如 Meta Muse、Instinct 等平台的步伐。 對於習慣使用 AI 聊天機器人的消費者而言，Maple 所開發的 AI 應用程式，提供了一套常見操作介面，幕後則仰賴多款開放權重模型運作，包括 DeepSeek、Kimi、GLM、Inkling、Gemma，以及 OpenAI 的 GPT OSS 等，使用者可以自由選擇需要的模型，亦可於預設選項之間切換。 Maple 強調，平台上所有開源模型，皆運作於位於美國資料中心內，配備硬體加密功能的伺服器之上，這類環境即所謂的 TEE，至於歐洲市場則有相關合作夥伴提供支援。 此外，Map",
+      "fingerprint": "2e5dc82e0eff98a11327ee028c2657ffb8d47bccb3850c38d0482e53ad80f6ac",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "TechOrange",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "TechOrange",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "停用盜版書，模型就會退步？Meta 內部文件揭露買書掃描計畫，2025 年 10 月底已購 239 萬本",
+      "link": "https://techorange.com/2026/12/21/meta-project-vellum-book-scanning/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+      "content": "「從盜版網站取得書籍訓練：不可以；買書、切掉書背、掃描內頁：可以。」這是 Meta 一份內部簡報上的文字。《Politico》於 12/14 率先報導、《404 Media》隨後公開的法庭文件顯示，Meta 決定停用盜版書籍資料集後，內部評估模型會在 STEM 與推理測試上退步，於是援引美國法院在 Anthropic 案的判決，推動代號「Project Vellum」的買書掃描計畫。 這些文件出自作者與出版商對 Meta 提起的多起著作權訴訟，文件頁首的案號屬於 Kadrey v. Meta 案。《Politico》指出，Meta 和其他科技公司一樣試圖不讓購書計畫曝光；提告的作者與出版商則主張，這套掃描後銷毀的做法，只是讓 Meta 拿他們的作品訓練 AI，卻不必向作者與出版商取得授權，或以他法給付賠償。 文件中的進度簡報顯示，Meta 估算市面上可購買的書約有 3,924 萬本，截至 2025/10/28 已買進約 239 萬本；給主管的審查文件則估計整體目標可能落在掃描約 2,000 萬本，並註明這約是 Google 擁有量的一半。 AI Agent 導入了，獲利為何還沒跟上？ 立即下載《 2027 趨勢觀察報告 》，看懂推論算力、一次性軟體與 AI-first 流程的 2027 關鍵趨勢。 為什麼轉向買書？Meta 估計將失去約 650 萬本書與幾乎所有高品質 STEM 資料 Meta 援引北加州聯邦地方法院法官 William Alsup 在 Bartz v. Anthropic 案作出的合理使用（fair use）裁定。據《Politico》整理，法官認為 Anthropic 把實體書轉成可搜尋的數位檔屬合理使用，理由是它以數位版本取代紙本、再銷毀每一本紙本，數位檔也只留在公司內部；但下載大量盜版書餵給 AI 模型，則可能違法。這項見解出自一審法院，Anthropic 後來與作者以 15 億美元和解。 Meta 的簡報〈Why book scanning?〉寫道，公司已決定不再使用「Unsafe」書籍資料集，「連用舊資料跑實驗都不行了」，附註稱這是「上級的命令」。同一頁列出代價：這批資料有 640 萬份文件、8,800 億個原始 token（模型處理文字的基本單位），占內部資料組合「DT 4.0」加權後的 17%；拿掉之後，MMLU、GPQA（常用的知識與研究所程度推理測驗）都出現退步。 Meta 內部簡報列出改採買書掃描的理由，以及停用「Unsafe」書籍資料集的影響。圖片來源： Kadrey v. Meta 法庭文件 Doc 889-19 給主管的審查文件〈Project Vellum Accelerate Decision – Leadership Review〉估得更直接：既定計畫是立即停用所有「受影響的書籍資料集」，等於失去大部分書籍資",
+      "fingerprint": "41c2ede9a5e309261e916813bec79ccfeb9bf48b85d4eb54ad4c39d2be4f6adb",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "TechOrange",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "TechOrange",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "拆解摩根大通 AI 平台：想用逾 25 個 AI 代理人放大財富顧問的能力！而非取代他們",
+      "link": "https://techorange.com/2026/12/21/jpmorgan-ai-agents-empower-wealth-advisors/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+      "content": "財富管理業長期爭搶少數頂尖顧問。據《CNBC》於 2026 年 12 月 17 日的獨家報導，摩根大通（JPMorgan Chase）正嘗試用一套全新的 AI 平台，讓一般顧問也能用上頂尖顧問的做法，降低對明星業務的依賴。 摩根大通正替旗下私人銀行與分行財富管理部門的 10,893 名財富管理顧問，每人配備 25 個以上的專業 AI 代理人。私人銀行服務的是高資產與超高資產的個人和家族。根據公司第三季財報，截至 9 月，這兩個部門管理的客戶資產合計達 5.01 兆美元，較一年前增加 15%。這套系統的目標是接手耗時的事務，提升整體團隊的生產力。 AI Agent 導入了，獲利為何還沒跟上？ 立即下載《 2027 趨勢觀察報告 》，看懂推論算力、一次性軟體與 AI-first 流程的 2027 關鍵趨勢。 情況是什麼？從 2023 年的聊天機器人，演進到複製頂尖顧問的做法 這套平台並非從零開始，而是從摩根大通 2023 年起試用的簡單聊天機器人，一路演進而來的最新版本。公司表示，新版與過去版本的最大差異，在於它是模仿摩根大通最優秀的銀行家與投資專家拆解問題的方式來設計的。 摩根大通私人銀行（J.P. Morgan Private Bank）AI 與創新主管莫．哈利法（Mo Khalifa）指出：「我們要讓每位顧問都能像我們最好的顧問一樣工作。有了這套系統，你不用坐在紐約某位資深銀行家旁邊，也能取得他們的知識。過去一直都得那樣做。」 這次上線也反映了摩根大通執行長傑米．戴蒙（Jamie Dimon）希望每位員工都有個人化 AI 助理、協助處理日常工作的願景。《CNBC》並分析，這套做法可能讓銀行提升一般顧問的效能，不必只仰賴少數明星業務。 怎麼做？單一介面背後的逾 25 個 AI 代理人與 AI 協調器 哈利法告訴《CNBC》：「使用者看到的是一個工具，但背後其實有 25 個以上的 AI 代理人，各自有不同的功能。」這些專業 AI 代理人涵蓋了財富管理的大部分工作，包括放款與信用額度核貸、投資組合分析、信託管理與節稅策略等。 核心機制是依任務難度分派模型： 整套系統的中樞，是一個由 AI 驅動的協調器。哈利法說明，它的工作是根據當前任務的性質，決定要動用哪些 AI 代理人和哪一類 AI 模型：複雜的問題交給前沿模型，簡單的任務則交給較輕量的模型。《Emergent》分析指出，這套做法就像是在多個專業執行單元上方加一層路由（協調）機制，並依任務難度決定模型大小——這是控制運算成本與反應速度的常見架構，且不會讓使用者察覺底層的複雜度。 內部為主、保留外部串接彈性： 哈利法表示，大部分 AI 代理人由銀行內部部門營運；如果外部的 AI 代理人和工具能提供摩根大通沒有的功能或資料，銀行也可以把它們納入平台。 日常運作「主動提醒」盼加速資淺顧問成長： 除了協助處理各項業務",
+      "fingerprint": "ea5ec89a97ad595b697d0eb006cf71f56a1c5c46f9273bb805140c4e3ba0006d",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "TechOrange",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "TechOrange",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "SAP 高層：供應鏈韌性不再拼庫存，而是讓 AI 代理在授權範圍內即時行動",
+      "link": "https://techorange.com/2026/12/21/sap-supply-chain-ai/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+      "content": "文／SAP 亞太區供應鏈管理首席營收長 Abhishek Sahay 數十年來，供應鏈管理領域始終以提升效率為核心，包含精實庫存、及時補貨和成本導向的全球採購，這種模式創造的巨大價值，是基於「供應鏈異常終會回歸正常」的假設。不過到了 2026 年，這項假設已不再成立。地緣政治動盪、貿易重組、法規監管、極端氣候、勞力短缺和經濟的不確定性交織，使供應鏈韌性不只是因應危機，更必須融入日常營運。 因應此變革，業界領袖通常會在「及時生產（just-in-time）」與「以防萬一（just-in-case）」之間做抉擇。前者能減少庫存與浪費，但在供應鏈中斷時，會讓企業暴露於風險中；後者雖增加安全庫存和備援供應商，卻可能導致營運資金凍結、增加倉儲持有成本，並在需求移轉時難以應對。 AI Agent 導入了，獲利為何還沒跟上？ 立即下載《 2027 趨勢觀察報告 》，看懂推論算力、一次性軟體與 AI-first 流程的 2027 關鍵趨勢。 縮小規劃與執行間的差距 這種二分法已經陷入盲點。企業不應被迫在效率與韌性之間做出永久性的二選一，而需具備足夠的靈活性，隨著局勢變化調整營運架構——在環境穩定時偏向追求效率，而在可靠訊號顯示風險時強化防護機制。 新時代的韌性模型不再取決於庫存多寡，而在於企業能否迅速且可靠地洞察變化、權衡利弊並付諸行動。因此，規劃與執行必須緊密結合，不僅持續感受需求、供應和物流間的變化，評估其對業務的影響，並協調整合跨部門的行動。當系統面臨持續不斷的衝擊或中斷時，規劃與執行之間的延遲將會演變成一種結構性的脆弱點。 一窺預測型供應鏈的樣貌 以一家東南亞飲料公司為例，氣溫變化可能讓越南的需求上升，預測系統評估現有庫存、客戶承諾、產能與運輸限制後，再找出新加坡可調配的庫存，並在馬來西亞備好倉儲與物流量能，同步向區域網路內其他據點發出生產需求訊號。 在此過程中，業務部門主管已預先設定好營運目標、業務規則、風險容忍度與通報門檻。系統會在這些授權邊界內運作，記錄自身做出的各項決策，主動掃描潛在異常，並將模稜兩可或高風險的例外狀況上報給指定人員。 這象徵著供應鏈從「純粹具備可視性」邁向「跨節點協同行動」的轉變。它仰賴於規劃與執行的無縫整合、值得信賴的主資料、即時訊號，以及深刻理解商業情境的受治理 AI，終極目標是打造一條能在衝擊擴大前就化解問題的敏捷供應鏈。 脈絡與治理自動化的建立 企業自動化不能流於在零散業務流程上的鬆散疊加。AI 必須與管理企業的資料模型、權限、流程邏輯和監管要求深度結合。正是具備了這種業務脈絡（context），生科領域的 AI 代理才能在受監管的製造流程中運作，能源產業的 AI 代理也才能維護分散各地的資產。 企業可透過 AI 在不同應用系統之間建立流程協調層（orchestration layer），並藉由具備特定功能的智慧助理與代理，支援規劃",
+      "fingerprint": "bfd1ed4a7b7021375b1ffb19b45a0a84f045c64151f748ed07733152d657c855",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "TechOrange",
+          "tier": 2,
+          "role": "professional"
+        }
+      ]
+    },
+    {
+      "source": "TechOrange",
+      "category": "Technology",
+      "tier": 2,
+      "role": "professional",
+      "title": "【科技早餐】NVIDIA 傳 GPU 租金每小時先收 5 美元！美國出口管制新增台灣 10 家企業",
+      "link": "https://techorange.com/2026/12/21/nvidia-gpu-rental-us-export-controls/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+      "content": "【科技早餐】今天精選 8 則國內外重要科技新聞。 ＊NVIDIA 傳 GPU 租金每小時先收 5 美元！擴大算力服務商審查責任 NVIDIA 日前宣布，將針對海外區域型雲端業者推動 AI 運算設備租賃模式，由 NVIDIA 保留設備所有權。據《Bloomberg》12 月 17 日報導，NVIDIA 已提出新一代 Vera Rubin 200 晶片的多年期租賃分潤方案，以每顆 GPU 每小時租金 8 美元為例，前約 5 美元歸 NVIDIA，其餘約 3 美元歸雲端業者，超過 8 美元的部分再由雙方分帳。目前條件仍未定案。 《CNBC》12 月 18 日則報導，NVIDIA 要求出租 AI 算力的業者持續審查直接客戶及下游使用者，並通報已知或疑似違反出口管制的情況。業界人士預期，額外審查可能延長部分晶片交貨時程。從一次性設備銷售到持續分享算力租金，NVIDIA 可望掌握更多營運資訊，但也將承擔設備投資與利用率風險。對台灣 AI 伺服器代工廠而言，若未來改由 NVIDIA 直接下單，議價能力與獲利空間是否隨之改變，值得關注。 ＊美國新增 47 個出口管制對象，台灣 10 家企業、2 人入列 美國商務部工業安全局（BIS）公布新一輪出口管制名單，將分布於 12 個國家及地區的 47 個實體納入管制，其中包括台灣 10 家企業及 2 名個人。相關規定已於 12 月 18 日生效。美方指稱，其中德晉科技、優必達台灣等 8 家台灣企業及 2 名個人涉及將先進半導體及伺服器轉移至未獲授權的使用者；另外，瑞仕通科技及阿普洛科技被加註更嚴格的管制條件。 根據公告，向名單內的對象出口、再出口或在境內移轉受美國《出口管理條例》管轄的品項，須申請許可，且採推定拒絕的審查政策。上述兩家受額外管制的台灣企業，涉及特定外國製造產品時也可能受到許可要求約束。這次名單不只涉及科技產品供應商，也包含物流及貿易業者。對台灣企業而言，出口管制風險不只來自直接買家，還須檢視交易中介、實際收貨方及最終用途。被列入名單並不等同司法定罪，也不代表所有台灣 AI 伺服器出貨均受限制。 ＊微軟後量子加密目標提前兩年，摩根大通傳拚明年 7 月導入 微軟（Microsoft）12 月 18 日宣布，將關鍵產品及服務採用混合式加密技術的目標，從 2029 年提前至 2027 年底。後量子加密原本主要用來防範未來量子電腦破解現有加密技術，但微軟指出，AI 加速了探索加密技術潛在弱點的研究，促使公司提前部署結合現有加密與後量子加密技術的方案，並計畫於 2027 年初推出新功能，協助企業盤點加密技術及相關系統的潛在風險。 《Reuters》同日報導，摩根大通（JPMorgan Chase）目標在 2027 年 7 月 1 日前，讓部分系統導入後量子加密。根據美國銀行（Bank of America）分析師，銀行業原先大多",
+      "fingerprint": "41a121b28ad7bba4ec93520709966b5e86001dcf4f3a635224e9442d014493ef",
       "seen_count": 1,
       "sources": [
         {
@@ -1583,10 +3057,28 @@
       "category": "Social Sentiment",
       "tier": 4,
       "role": "aggregator",
-      "title": "In 2026, the global #economy faced everything from an #AI boom to trade shifts and #energy disruption. Here's what to know, plus the outlook for 2027: - Facebook",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOekJQMXhuZkp2RTJhWVQ2Skg0b2g1SzNwb3ZLTUo1cUZmMTJmWTBURnhvVDF2bFFJb2V6aEt5UVZ3SVYwTUFvT1FKTTFFVUZvOVJzRVhkdTdEdmlsZTFfMU5iWElCU3NneHZieWxuMEdVdmRiZk5GNkhsS25Xanc5Z3JWRF9vNmFrRklOMXE2LVRvWmNQWFVOMTA4elltVGRGR3VlUnNveF9jNzg4dnh4TkRja3daWXh1cUp4V0FVOHExeTBXenFRTkFRaGk4eVA3YnZpUUtNUGRVRXZDZXo2OVp3?oc=5",
-      "content": "In 2026, the global #economy faced everything from an #AI boom to trade shifts and #energy disruption. Here's what to know, plus the outlook for 2027: Facebook",
-      "fingerprint": "863eba0d520f20ef4325a41697598907161ad1a150b47c45a088d0f9368e5db2",
+      "title": "BlackRock sees the next big investment opportunity beyond the AI boom | BlackRock sees opportunities broadening beyond the AI buildout as adoption spreads and electrification gains momentum, noting that uncertainty over supply and demand calls for selectivity and a willingness to fade extreme market narratives. According to the BlackRock weekly commentary report, the investment story enters a new phase where focus shifts from scarce computing capacity toward actual economic value creation. Full Report Here 👇\n\nhttps://ow.ly/GlKS510i6sb\n\n#BlackRock #Investment #AI #Electrification #Economy - Facebook",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZ183aFRuUjJ1N1lfaFRScmV1eGRiY0pHQzFWRkNIdjdsc3RTZkhzM0NtQjRfOXZxTHJzZ09xQ1JPODdSTzJRYmpBbUt6d2YtQWFZZ241bHE4MjZONndFcmNDaWRTd0RyeFplNThGN3JwS2o0ajFmUjJSS1hNcWVWcEMxMUJqNlRRclhoalJOalBQdUk1Sm1BYXlyM0JKUVZWVWtVUFk4MlUyVkZwenNlWEZRbE12VFJkd3oyMmFkZ19MZUU4VmlVLXVjZEJIVUlYanc3WkZmMzMzQQ?oc=5",
+      "content": "BlackRock sees the next big investment opportunity beyond the AI boom | BlackRock sees opportunities broadening beyond the AI buildout as adoption spreads and electrification gains momentum, noting that uncertainty over supply and demand calls for selectivity and a willingness to fade extreme market narratives. According to the BlackRock weekly commentary report, the investment story enters a new phase where focus shifts from scarce computing capacity toward actual economic value creation. Full Report Here 👇\n\nhttps://ow.ly/GlKS510i6sb\n\n#BlackRock #Investment #AI #Electrification #Economy Facebook",
+      "fingerprint": "8ca429bba888dcdb98c9dbe5ece8530168fd19e175859e3cbd7d19ba21e728a0",
+      "seen_count": 1,
+      "sources": [
+        {
+          "name": "X/FB Social Trends (via Google)",
+          "tier": 4,
+          "role": "aggregator"
+        }
+      ]
+    },
+    {
+      "source": "X/FB Social Trends (via Google)",
+      "category": "Social Sentiment",
+      "tier": 4,
+      "role": "aggregator",
+      "title": "BlackRock sees the next big investment opportunity beyond the AI boom | BlackRock sees opportunities broadening beyond the AI buildout as adoption spreads and electrification gains momentum, noting that uncertainty over supply and demand calls for selectivity and a willingness to fade extreme market narratives. According to the BlackRock weekly commentary report, the investment story enters a new phase where focus shifts from scarce computing capacity toward actual economic value creation. Full Report Here 👇\n\nhttps://ow.ly/GlKS510i6sb\n\n#BlackRock #Investment #AI #Electrification #Economy - Facebook",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMTlneGczQUZUemc1cXZ1S1ZYaTg2RERrYjg4ZXhudUdEV2s4X1NYUS0zaVZqYmIzeTR5R2RXRVhuZzZONVdIc3k1SGhQUi10WUU0eWNBbUFteUcydE15ejlLb050dU1LMF9jTHRvaWJid2xtMXhjNklOT1hValFpTzk3RkNhMG03bzR4Y2pn?oc=5",
+      "content": "BlackRock sees the next big investment opportunity beyond the AI boom | BlackRock sees opportunities broadening beyond the AI buildout as adoption spreads and electrification gains momentum, noting that uncertainty over supply and demand calls for selectivity and a willingness to fade extreme market narratives. According to the BlackRock weekly commentary report, the investment story enters a new phase where focus shifts from scarce computing capacity toward actual economic value creation. Full Report Here 👇\n\nhttps://ow.ly/GlKS510i6sb\n\n#BlackRock #Investment #AI #Electrification #Economy Facebook",
+      "fingerprint": "3b96af834c64f947005d84ec48729dd1f96186e59d8754478f3f81f25e4a35c3",
       "seen_count": 1,
       "sources": [
         {
@@ -1603,10 +3095,10 @@
       "category": "TW News",
       "tier": 2,
       "role": "professional",
-      "title": "白營向台北大學索資查沈伯洋 林俊憲揭政治目的：黃國昌羨慕又嫉妒",
-      "link": "https://news.ltn.com.tw/news/politics/breakingnews/5677711",
-      "content": "民眾黨立院黨團向國立台北大學索資，要求提供民進黨立委沈伯洋過去兼任職的資料，引起討論。對此，民進黨立委林俊憲今（19）日認為，民眾黨主席黃國昌見到沈伯洋人氣旺，既羨慕又嫉妒，所...…",
-      "fingerprint": "5486bb69835cb1a1af414d077ec44051161345b66d4b1875f7a97a890fab81f4",
+      "title": "翁曉玲指「無力替總統回應」 潘孟安反嗆：不然我來幹麼？不是來領車馬費！",
+      "link": "https://news.ltn.com.tw/news/politics/breakingnews/5679236",
+      "content": "國民黨立委翁曉玲今在立法院司法及法制委員會質詢時，列「賴帳清單」批評賴總統應為不副署法案、不提名人事案等向全民道歉，並稱備詢的總統府秘書長潘孟安「可能也無能為力替總統回應」，讓潘...…",
+      "fingerprint": "59d7227b06a6d362dad24e302ed2bdfe5ea02812595bd630d2f33f089ffddb37",
       "seen_count": 1,
       "sources": [
         {
@@ -1621,10 +3113,10 @@
       "category": "TW News",
       "tier": 2,
       "role": "professional",
-      "title": "台東首座極限運動公園「試玩」 1.8公頃基地拚明年5月啟用",
-      "link": "https://news.ltn.com.tw/news/life/breakingnews/5677714",
-      "content": "台東縣首座極限運動公園即將啟用，縣長饒慶鈴今（19）日視察進度，邀請「台東縣極限運動發展協會」8位極限運動玩家進行滑板場試玩及技巧展演，以充滿活力的運動表演，感謝縣府聽到大家聲...…",
-      "fingerprint": "53b9844c7c34d66a67a4511fd7e4ec61c70a9b0f8afb970055dd21b91067dc48",
+      "title": "漢翔前進台東偏鄉部落 連3年致贈慰問金傳遞關懷",
+      "link": "https://news.ltn.com.tw/news/life/breakingnews/5679225",
+      "content": "由於漢翔執行勇鷹高教機後勤維保任務，早已在台東成立後勤團隊，長期支援空軍機隊妥善，秉持「業務到哪裡，關懷就到哪裡」的精神，漢翔也將關懷延伸至當地資源相對有限的偏鄉部落，漢翔公司...…",
+      "fingerprint": "d9f75ea9c8635fbad9d978096cafc63864a5b0ce0999992ed8d52e518916e9a4",
       "seen_count": 1,
       "sources": [
         {
@@ -1639,10 +3131,10 @@
       "category": "TW News",
       "tier": 2,
       "role": "professional",
-      "title": "NBA》溫班亞瑪28分無用！西部龍頭馬刺中斷6連勝 僅領先湖人1場勝差",
-      "link": "https://sports.ltn.com.tw/news/breakingnews/5677695",
-      "content": "馬刺「法國怪物」溫班亞瑪（Victor Wembanyama）今天攻下28分，但馬刺最終在主場以107比111不敵公牛，黑衫軍馬刺中斷近期的6連勝，仍以23勝6敗暫居西部龍...…",
-      "fingerprint": "ebe2fa797c660b71a5a55574a83e466b7c91163586c4c501ee614e550bebd3cb",
+      "title": "翁邀女兒運毒判重刑落跑 逃菲2年今押解返台",
+      "link": "https://news.ltn.com.tw/news/society/breakingnews/5679223",
+      "content": "現年73歲的男子林國華為賺取10萬元報酬，邀約女兒赴泰國運毒，父女返台時遭查獲近3.5公斤海洛因及其他毒品，一審分別判刑18年、16年，林國華卻於前年潛逃菲律賓。調查局透過台菲...…",
+      "fingerprint": "3975e37376b9e375923c767ac7cf00f0e2df0f5914c41b04c122390cb77e0dff",
       "seen_count": 1,
       "sources": [
         {
@@ -1657,10 +3149,10 @@
       "category": "TW News",
       "tier": 2,
       "role": "professional",
-      "title": "中國抽砂船「華益9號」728萬遭拍賣！ 海巡署：掃蕩、修法讓盜砂絕跡",
-      "link": "https://news.ltn.com.tw/news/society/breakingnews/5677707",
-      "content": "海巡署在2022年4月26日於台南安平港西方93浬處，強勢查扣一艘總長126公尺、總噸位6084噸的越界抽砂中國船「華益9號」，本月1日成功將該船以728萬元法拍，前日海巡署配...…",
-      "fingerprint": "bfe0e64c9c6d48002703d77db9288bd66216ea1829e95b50663d9b0112ce2da5",
+      "title": "義大世界跨年交通攻略  免費接駁直達高鐵左營站",
+      "link": "https://news.ltn.com.tw/news/life/breakingnews/5679212",
+      "content": "義大世界「2027紫耀義大 樂享飛揚 跨年活動」將於2027年1月1日凌晨0點施放999秒的跨年煙火，義大世界今（21）日公布當天交通攻略，義大世界周邊道路將實施三階段交通管制...…",
+      "fingerprint": "506112b60495b14e2b9745be432e182a61b8c66ea44febd8b0639afd4eba4145",
       "seen_count": 1,
       "sources": [
         {
@@ -1675,10 +3167,10 @@
       "category": "TW News",
       "tier": 2,
       "role": "professional",
-      "title": "黃樂傳砸30萬拜師「性商教母」外媒爆她遭限制出境「被中國拋棄了」",
-      "link": "https://news.ltn.com.tw/news/world/breakingnews/5677651",
-      "content": "輝達（Nvidia）執行長黃仁勳的中國緋聞對象、新加坡前Megaspeed執行長黃樂（Alice Huang）近日在上海現身，試圖重整商業關係，也成為中國社群媒體討論焦點。網路...…",
-      "fingerprint": "428b8c24cc57fe17555ba90baf2d98d3f74e15dc2367319a9e6e2113ee8c23e7",
+      "title": "小宇熬18年的演唱會獲獎了 舞台重摔畫面曝光好氣自己",
+      "link": "https://ent.ltn.com.tw/news/breakingnews/5679229",
+      "content": "創作歌手「小宇」宋念宇，今年11月舉辦出道18年以來，首次在北流登場的個人大型售票演唱會，這場名為「不，完美的人」演唱會，日前卻獲得完美的結果，因為演唱會內容榮獲LONDON ...…",
+      "fingerprint": "6d39f4854000a791a834508ff4869a628f6f5cf16284467acec3c5bf9b5aba05",
       "seen_count": 1,
       "sources": [
         {
@@ -1693,10 +3185,10 @@
       "category": "TW News",
       "tier": 2,
       "role": "professional",
-      "title": "新竹縣立總圖開館迎新春  親子劇場手作與視力保健一次玩透透",
-      "link": "https://news.ltn.com.tw/news/art/breakingnews/5677520",
-      "content": "新竹縣立總圖書館昨（18）日盛大開幕，即日起至農曆春節更有一系列精彩藝文活動接力登場！打頭陣的親子衛教盛會「V仔 x 波仔出任務，洗手護眼一起go！」明（20）日將在總圖...…",
-      "fingerprint": "134e56340ba36d76625af0c8ea2979925567dd5dba8c363d9344ac47c10ba179",
+      "title": "華爾街日報：美斡旋重俄輕烏 歐洲情報機構對美設防",
+      "link": "https://news.ltn.com.tw/news/world/breakingnews/5679218",
+      "content": "川普政府斡旋俄烏戰爭時展現出願意接納俄方立場的態度，在歐洲盟國間引發高度焦慮並加劇不信任感。一些歐洲情報機構甚至因擔憂美方會如何運用情資，開始對華府有所保留。\n\n華爾街日報指出，川普女婿...…",
+      "fingerprint": "9944069af7fe2e831686a74ce8e9c6414f263802d03c251e99379bae49ee20e8",
       "seen_count": 1,
       "sources": [
         {
@@ -1711,10 +3203,10 @@
       "category": "TW News",
       "tier": 2,
       "role": "professional",
-      "title": "矢板明夫觀點》從蔡康永與吳克群 看中共兩手策略",
-      "link": "https://talk.ltn.com.tw/article/breakingnews/5677684",
-      "content": "台灣歌手吳克群日前以正式代表的身分，出席了在北京召開的中國文聯、作協全國代表大會。當陸委會指出他的行為可能違反《兩岸人民關係條例》，最高可處以50萬元罰鍰時，吳克群表示，只要能讓兩岸...…",
-      "fingerprint": "1da381600517b96604dd0ea2dff6ac5705fc49e56cbc827a7701577a86da7c51",
+      "title": "台南市場推春節年菜 購物節加碼抽獎",
+      "link": "https://news.ltn.com.tw/news/life/breakingnews/5679221",
+      "content": "南市府集結文華、仁德及學甲三大公有零售市場特色攤商，推出多款年菜組合，提供民眾多元的年節採買選擇。市長黃偉哲今日出席年菜推廣記者會，並代表市府捐贈36組年菜予台南市實物愛心銀行...…",
+      "fingerprint": "f60e3a0454f4122944aabac6d33b010a2b71e99677646d781e8f93f8bd69db1b",
       "seen_count": 1,
       "sources": [
         {
@@ -1729,10 +3221,10 @@
       "category": "TW News",
       "tier": 2,
       "role": "professional",
-      "title": "香奈兒御用百年工坊面料摸得到！台灣設計師品牌快閃台中 7款頂級材質齊聚",
-      "link": "https://istyle.ltn.com.tw/article/41927",
-      "content": "創立近10年的台灣服飾品牌STUDIO・CREATE，堅持使用頂級面料製衣，創辦人Irene認為，一件好的外套，還沒穿上身，指尖就能感受到差別。秉持這種製衣精神，即日起至21日以「摸得到的訂製感」為主軸，首度在台中開設實體快閃店。…",
-      "fingerprint": "5d28ec82b8e8763010c9e8c6395be5a3f177d4d91e9bb3fbe2b0adf4a3e151bd",
+      "title": "高雄角頭遭狙殺身亡  陳其邁：已掌握對象",
+      "link": "https://news.ltn.com.tw/news/society/breakingnews/5679204",
+      "content": "綽號「細漢達達」的高雄林姓角頭當街遭狙殺身亡，檢警專案小組全力追緝!高雄市長陳其邁今表示，第一時間就掌握訊息，要求警方務必嚴查、速查。\n    綽號「細漢達達」的高雄林姓角頭...…",
+      "fingerprint": "010a2d2a4276e84a14ae2c54421c97d5e6aac4937cecdbd38490a3420316e864",
       "seen_count": 1,
       "sources": [
         {
@@ -1747,10 +3239,10 @@
       "category": "TW News",
       "tier": 2,
       "role": "professional",
-      "title": "屁孩「吃過茶碗蒸」放回轉盤上還拍片！台灣壽司郎火速回應了",
-      "link": "https://news.ltn.com.tw/news/life/breakingnews/5677709",
-      "content": "Threads近日流傳一部誇張影片，讓不少網友看了直呼噁心。一名年輕男客人在連鎖壽司店「壽司郎」用餐，疑將食用過的茶碗蒸、飯粒等食物放回輸送軌道，還拍片喊「軌道都我朋友食物」，影...…",
-      "fingerprint": "c12908a0fd98b4c5067c0b9e83a66426e0f4d8d7756c11bb7866853090e2ce66",
+      "title": "台網紅赴中穿藏服拍親暱照 學者：不了解中共政權本質",
+      "link": "https://news.ltn.com.tw/news/politics/breakingnews/5679220",
+      "content": "台灣網紅Ivan Chang日前與網紅「豬豬」李寶珠前往中國香格里拉旅遊，兩人穿上藏族服飾拍攝一系列親暱寫真，引爆文化挪用、西藏人權爭議，甚至被質疑配合中共大外宣。學者批評，中...…",
+      "fingerprint": "f54c44caee608f9559eb42e522623b02dc4c2988c49be17bdb5380ce454270a2",
       "seen_count": 1,
       "sources": [
         {
@@ -1765,10 +3257,10 @@
       "category": "TW News",
       "tier": 2,
       "role": "professional",
-      "title": "12月就下「雪」！八卦山福田桐花大爆發 雪白花毯如異國森林",
-      "link": "https://news.ltn.com.tw/news/life/breakingnews/5677704",
-      "content": "飄「雪」了！彰化市八卦山福田賞桐生態園區出現「冬日五月雪」奇景，受劇烈溫差影響，園區油桐花大爆發，今天（19日）吸引遊客前往賞花，當微風吹拂，大量雪白花瓣隨風紛飛、緩緩飄落，將...…",
-      "fingerprint": "b7ac791082916cc0ca6457f5d0796bdbc55a9347400aa2b128b81c647620e2b8",
+      "title": "金門縣長當選人陳玉珍宣布 陳春長出任金門副縣長",
+      "link": "https://news.ltn.com.tw/news/politics/breakingnews/5679214",
+      "content": "金門縣長當選人陳玉珍今天宣布，將延攬曾任福建高等法院金門分院代理院長的陳春長出任金門縣副縣長。…",
+      "fingerprint": "1b8df7e3993bc2af29be020571f275094a9212304d56d3d20a576f8db0af634c",
       "seen_count": 1,
       "sources": [
         {
@@ -1783,10 +3275,10 @@
       "category": "TW News",
       "tier": 2,
       "role": "professional",
-      "title": "跟上車！批賴清德指正國防大學學員 陳佩琪：換成我笑笑就過去",
-      "link": "https://news.ltn.com.tw/news/politics/breakingnews/5677626",
-      "content": "總統賴清德日前到國防大學勗勉國軍軍官，發言時點名2名在下方交談傳出笑聲的海軍學院校級學員，事件曝光引發討論。民眾黨創黨主席柯文哲f妻子陳佩琪今日表示，如果換成她在台上，笑笑就過去...…",
-      "fingerprint": "0db5fd95a43c302ad8f48c9200cc5db297f0c8d2570cbfd417b159cf575e3ff3",
+      "title": "新竹首場《病人自主權利法》 214人簽署讓醫療自主走入社區",
+      "link": "https://health.ltn.com.tw/article/breakingnews/5679213",
+      "content": "由新竹市竹科管理協會在新竹舉辦首場《病人自主權利法》公益活動，昨天已有214人簽署，讓醫療自主走入社區。協會秘書長李道霖說，《病人自主權利法》施行8年後，昨天舉辦第一場免...…",
+      "fingerprint": "15043dffeebafe5ddea96e93db3e56f16ac048d59a797491226c694a188eaec5",
       "seen_count": 1,
       "sources": [
         {
@@ -1801,10 +3293,10 @@
       "category": "TW News",
       "tier": 2,
       "role": "professional",
-      "title": "比「無人機優勢」計畫大10倍 美擬近4千億買無人系統4成為反無人機",
-      "link": "https://news.ltn.com.tw/news/def/breakingnews/5677683",
-      "content": "美國國防部長赫格塞斯15日於維吉尼亞州舉行的「阿金庫爾計畫」產業日活動中，宣布總額117.2億美元（約新台幣3878.5億）的「精銳8」（Elite 8）計畫，擴大五角大...…",
-      "fingerprint": "c2cd8ff8cb19c7afdfe1515986428e69e96a7973892d35bcc3c6a73b06b30e8f",
+      "title": "強化嚇阻中國！日本新設無人機部隊 核潛艦有望搭載垂發系統",
+      "link": "https://news.ltn.com.tw/news/def/breakingnews/5678966",
+      "content": "日本政府2027會計年度防衛省預算案全貌曝光。為強化自衛隊體制，海上自衛隊將新設專責操作無人機的部隊，並著手整備建造搭載垂直發射系統（VLS）潛艦所需的基礎設施，這類潛艦將...…",
+      "fingerprint": "dd38b6d23c647b7156fedc7c1c64f894ce0e0ee007af40c4f4b3e086b44e342a",
       "seen_count": 1,
       "sources": [
         {
@@ -1819,10 +3311,10 @@
       "category": "TW News",
       "tier": 2,
       "role": "professional",
-      "title": "藍通過普發1萬元先行動支 賴中強批玩手段：掩飾怠於審查總預算失職",
-      "link": "https://news.ltn.com.tw/news/politics/breakingnews/5677708",
-      "content": "明年度中央政府總預算案審議進度落後，立法院院會昨二讀通過國民黨團所提2357億元普發現金1萬元先予動支案。對此，經民連智庫召集人賴中強今（19）日受訪表示，行政院編列普發現金是...…",
-      "fingerprint": "1be347e161625eb12ae0e7e8cc4ba00f73a90099a5cc3588eadda94815744c36",
+      "title": "林信吾殺警案改判無期 藍號召民眾上街為正義守夜",
+      "link": "https://news.ltn.com.tw/news/politics/breakingnews/5679216",
+      "content": "明德外役監逃犯林信吾殺警案，一審判死刑，二審改判無期徒刑，引發社會討論。國民黨立法院黨團今天表示，將於23日到法務部跟司法院周邊舉辦「正義守夜，為正義默哀」活動，黨團書記長許宇甄說，大家一起...…",
+      "fingerprint": "b7f0a1ddd1b4b674fe18aca2384f033d54c19fbd701f07d2c047cb44935e498a",
       "seen_count": 1,
       "sources": [
         {
@@ -1837,10 +3329,10 @@
       "category": "TW News",
       "tier": 2,
       "role": "professional",
-      "title": "南韓首爾別墅惡火1死1昏迷 妙齡女室內抽菸引發火勢被捕",
-      "link": "https://news.ltn.com.tw/news/world/breakingnews/5677658",
-      "content": "南韓首爾西大門區南加佐洞某棟別墅，16日凌晨3時29分從2樓竄出火勢，造成1名女子死亡、1名女子昏迷，另有5人輕傷，當時在房間內抽菸的20來歲女性涉嫌引發火災被捕。\n\n據《韓...…",
-      "fingerprint": "85ebc77648e24535842a36b23177f37614251fef2314a4988e57cc8046ce6ffa",
+      "title": "法外長籲以新政府自黎撤軍 譴責屯墾區擴張與屯民暴力",
+      "link": "https://news.ltn.com.tw/news/world/breakingnews/5679215",
+      "content": "法國外交部長巴霍今天訪問耶路撒冷，呼籲以色列新政府自黎巴嫩南部撤軍。他嚴厲譴責約旦河西岸屯墾區持續擴張，並將屯民在西岸所發動的攻擊，形容為「恐怖行徑」。\n\n法新社報導，法國外長巴霍（Je...…",
+      "fingerprint": "998522134abed95a0e1644580f2cf015f137b52092f9fbd6108380073b4451fd",
       "seen_count": 1,
       "sources": [
         {
@@ -1855,10 +3347,10 @@
       "category": "TW News",
       "tier": 2,
       "role": "professional",
-      "title": "最高海拔拖吊車就位了！武嶺違停亂象迎震撼教育 首日上午「零開張」",
-      "link": "https://news.ltn.com.tw/news/society/breakingnews/5677697",
-      "content": "為解決合歡山武嶺路段違規停車亂象，南投縣警方與太魯閣國家公園管理處合作，自今（19日）起連續兩週的假日委託民間「全吊式」拖吊車業者進駐，針對嚴重阻塞道路的違停車輛執行最高海拔公...…",
-      "fingerprint": "e0122209cd316d056f238f99ee671340a903be60d4c64d4d26d9d18a90c57436",
+      "title": "以為獨子躺平就能繼承2100萬！50歲男年收92萬卻零存款 父母「1決定」慘了",
+      "link": "https://ec.ltn.com.tw/article/breakingnews/5679122",
+      "content": "〔財經頻道／綜合報導〕「笑到最後的肯定是我……」日本1名50歲單身男子健一（化名），年收入440萬日圓（約新台幣92.4萬元），幾乎沒有存款，卻始終不擔心退休問題。年終聚會上，面對同事對他晚年生...…",
+      "fingerprint": "3b7dab5d9ec67998ca80ab00cb276499f8ff18822e85ca80b24a2462a8f0f8a8",
       "seen_count": 1,
       "sources": [
         {
@@ -1873,10 +3365,10 @@
       "category": "TW News",
       "tier": 2,
       "role": "professional",
-      "title": "苑裡鎮中正路深夜2車碰撞！波及電箱、電桿",
-      "link": "https://news.ltn.com.tw/news/society/breakingnews/5677696",
-      "content": "苗栗縣苑裡鎮中正路與中正路一段142巷口，今（19）日凌晨0點多發生一起2輛車碰撞事故，27歲陳姓男子駕車沿142巷南往北直行，與沿中正路西往東直行的42歲吳姓男子所駕車輛發生...…",
-      "fingerprint": "59ea249e3d30f5d5f9bc8822e8625d15fa31047fc6deb2a508f8da23e614f94e",
+      "title": "雲林65歲以上免繳健保費 確定明年上路、14.4萬人受惠",
+      "link": "https://news.ltn.com.tw/news/life/breakingnews/5679219",
+      "content": "設籍雲林縣65歲以上長者明年起免繳健保費，雲林縣長張麗善任期剩4天，縣府今（21）日發布新聞稿指出，全縣65歲以上長者健保費補助每年9億元預算，縣議會已在10月5日審議通過，確...…",
+      "fingerprint": "07af89c2352d2c856b29a124047c648bcbcdfd2ed5d8df5973ed7d7485c24905",
       "seen_count": 1,
       "sources": [
         {
@@ -1891,10 +3383,10 @@
       "category": "TW News",
       "tier": 2,
       "role": "professional",
-      "title": "賴清德5大施政心法傳授新科縣市長 贈絕版書親筆題字曝光",
-      "link": "https://news.ltn.com.tw/news/politics/breakingnews/5677694",
-      "content": "兼任民進黨主席的總統賴清德今（19日）在黨中央舉辦縣市首長策勵營，分享過去擔任台南市長的經驗，提出「清廉、勤政、愛鄉土」、「視民如親」、「傳承與創新」、「除弊興利」、「用人唯才...…",
-      "fingerprint": "0f43dd344764ffb865952c2f6a3d3082358461bc2d20fbe0838c1e4973ade790",
+      "title": "排民狂歡！《劇場版排球少年！！VS小巨人》2027年6月4日上映",
+      "link": "https://news.ltn.com.tw/news/world/breakingnews/5679062",
+      "content": "日本21世紀運動漫畫霸主、多次在全世界掀起排球熱潮的《排球少年！！》，昨（20）日在集英社年末博覽會正式宣布，眾所期盼的《劇場版 排球少年！！ VS小巨人》確定在2027年6月4...…",
+      "fingerprint": "f9d01496adad9344c59318c69f0fae839d506dd6def377c3bf5cfe6b48000ca7",
       "seen_count": 1,
       "sources": [
         {
@@ -1909,10 +3401,10 @@
       "category": "TW News",
       "tier": 2,
       "role": "professional",
-      "title": "台援熊本3-3》花蓮受助青年助8旬災民清理家園 期待未來幫助更多人",
-      "link": "https://news.ltn.com.tw/news/life/breakingnews/5677699",
-      "content": "一群來自花蓮的受助青年，在花蓮0403地震或堰塞湖災害中受影響，當時接收到除了台灣NGO協助外，還有日本NGO團體跨海幫忙，為了報答恩情，12月初也隨著基督教芥菜種會遠赴熊本，...…",
-      "fingerprint": "8aafe08c705db47bb9f264040f9b219299e49f4c3314da69dda02acc861a0ec3",
+      "title": "北市救護車導入AI心電圖 15秒判讀搶救心肌梗塞",
+      "link": "https://health.ltn.com.tw/article/breakingnews/5679203",
+      "content": "台北市立聯合醫院與台北市消防局合作，將AI心電圖判讀系統與救護車雲端資訊平台串接，目前台北市救護車均配備攜帶型心電圖機，救護人員於現場為疑似心血管急症患者完成心電圖檢查後...…",
+      "fingerprint": "9a2d5de110b2e9904fa7662bce88bf4a4aeea5bbd594ebe1313f4f7b08b7b6db",
       "seen_count": 1,
       "sources": [
         {
@@ -1927,10 +3419,10 @@
       "category": "TW News",
       "tier": 2,
       "role": "professional",
-      "title": "徐乃麟遭女星尪下戰帖！扯出鹿希派 萬元餐費成賭注",
-      "link": "https://ent.ltn.com.tw/news/breakingnews/5677690",
-      "content": "徐乃麟在YouTube頻道《告訴乃論》走上街頭，接受各路吹牛高手挑戰，這回竟遇上誠意十足的「迷弟」！女歌手魏如昀的老公林志泓（Jimmy）是台北東區「吉利串燒」的老闆，私下更是...…",
-      "fingerprint": "f793f5d8a1589d1f45fcbee9787710c50869fcc28315d97f2792d0eccf5e8c19",
+      "title": "北市某高中男學生墜樓亡 教育局：落實關懷機制",
+      "link": "https://news.ltn.com.tw/news/society/breakingnews/5679207",
+      "content": "台北市某高中今天發生男學生墜樓事件，台北市消防局獲報立即派員到場協助男學生送醫搶救，仍傷重不治，台北市教育局表示，原因仍待釐清，將督導學校落實關懷機制。\n\n消防局上午8時47分獲報，指北...…",
+      "fingerprint": "a0d5189f6fe743c77c2d4e1f7167fde3f7f75c459cc917c2a6e00902053ff3ae",
       "seen_count": 1,
       "sources": [
         {
@@ -1945,10 +3437,10 @@
       "category": "TW News",
       "tier": 2,
       "role": "professional",
-      "title": "高雄警友公益路跑 張介宗殺人分屍案承辦警抽中最大獎",
-      "link": "https://news.ltn.com.tw/news/society/breakingnews/5677692",
-      "content": "高雄市警察之友會今（19）日上午在亞灣區高雄港16、17號碼頭舉辦首屆公益路跑，吸引近5000人參加，現場舉辦「參賽者通通有獎」摸彩活動，最大獎是價值4萬4900元的iPhon...…",
-      "fingerprint": "36686cb84899ab45b3b22d5e79986689e77b3774ec248e7057ccf007bd11708e",
+      "title": "中市教育局明年度要訪視國中小交安教育引質疑 教育局：3年才輪一次",
+      "link": "https://news.ltn.com.tw/news/life/breakingnews/5679211",
+      "content": "台中市有123所學校都收到教育局有關交通安全教育訪視的函文，已被列為明年度台中市國民中小學交通安全教育訪視及輔導學校，且教育局要求學校於明年1月13日前填寫學校執行交通安全教育...…",
+      "fingerprint": "87823f908c04c863e1a1fd556de987887186d669fba27b31f9c8b52ea42db041",
       "seen_count": 1,
       "sources": [
         {
@@ -1963,10 +3455,10 @@
       "category": "TW News",
       "tier": 2,
       "role": "professional",
-      "title": "花蓮議會龍頭複製張峻模式難？ 綠營初步不推人參選",
-      "link": "https://news.ltn.com.tw/news/politics/breakingnews/5677691",
-      "content": "花蓮縣縣議會本屆最後一次臨時會昨開完，下屆議會龍頭之爭也受關注，國民黨共3人有意願角逐議長，預計23日向中央提報正副議長搭檔人選；而民進黨議會黨團初步決議不推人，但仍保留與無黨...…",
-      "fingerprint": "e23ecb609bca518c2b2019abab2b36bd5fab6b4998b462dd73d7decca78fcd14",
+      "title": "陳昭姿稱達賴喇嘛願來台「賴不敢邀」？潘孟安傻眼：哪位信徒代表總統發言?",
+      "link": "https://news.ltn.com.tw/news/politics/breakingnews/5679210",
+      "content": "民眾黨立委陳昭姿今在立法院司法及法制委員會質詢時透露，她日前出席「紀念達賴喇嘛尊者榮獲諾貝爾和平獎37週年暨2026歲末感恩餐會」時，西藏友人告訴她達賴喇嘛願意來台，現場信徒卻說...…",
+      "fingerprint": "d360e7d45231ad19a739d3c09b7cce1324f727ba8b7dcaea115cd79eaa198964",
       "seen_count": 1,
       "sources": [
         {
@@ -1981,10 +3473,10 @@
       "category": "TW News",
       "tier": 2,
       "role": "professional",
-      "title": "大家都怕吃太鹹！研究揪另一飲食缺口 不到1％成人吃到這個量",
-      "link": "https://health.ltn.com.tw/article/breakingnews/5677698",
-      "content": "大家都知道吃太鹹不利健康，但全球一項涵蓋204個國家與地區的研究估算，另一項常被忽略的飲食問題，造成的健康生命年損失竟高於鈉攝取過量。更值得注意的是，全球每天攝取至少34...…",
-      "fingerprint": "d389b2e84addfa577d2e3106404c2a8537ab024b1c753f23de78ca51237cfe03",
+      "title": "中華電信5G A+上路！這群用戶免費用到明年6月底　得先換SIM卡",
+      "link": "https://3c.ltn.com.tw/news/68742",
+      "content": "中華電信5G用戶可以升級了！中華電信今（21日）宣布，採用5G SA（獨立組網）架構的「5G A+」服務正式上路，主打更低延遲、更穩定及安全的上網體驗。目前公告月租1,399元以上用戶可免費體驗至明年6月底，月租599元起的用戶也能加價購買，最低125元就能嚐鮮…",
+      "fingerprint": "22c547252cb08ab2eb2a41bc7a4c003f55ddafbbed16811237718b4d38913563",
       "seen_count": 1,
       "sources": [
         {
@@ -1999,10 +3491,10 @@
       "category": "TW News",
       "tier": 2,
       "role": "professional",
-      "title": "新竹縣表揚家庭教育績優團體 湖口、新豐國中及中正國小獲獎",
-      "link": "https://news.ltn.com.tw/news/life/breakingnews/5677689",
-      "content": "為鼓勵學校深耕家庭教育，新竹縣家庭教育中心今（19）日於新竹縣立總圖書館表揚115年度推展家庭教育績優團體，今年由湖口國中、新豐國中及竹北市中正國小3校脫穎而出，獲頒績優獎座與...…",
-      "fingerprint": "a4d0f16cde72f550d206eaf93224b5d7b73e2cb0a41fa54574c934e822ad9344",
+      "title": "成功嶺二兵拒睡被「抬回」寢室又賴床 不甩連長下場慘了",
+      "link": "https://news.ltn.com.tw/news/society/breakingnews/5679196",
+      "content": "台中成功嶺陸軍302旅一名李姓二兵（25歲）疑因不適應軍營作息，今年5月，到了就寢時間還不睡覺，最後連長請幹部將他「抬回」寢室，結果隔天清晨又不起床，賴床到9點半，接連無視連長...…",
+      "fingerprint": "f062efc1f280faeb9e5cd09eca076f215a85b726748329748db7e35219f69085",
       "seen_count": 1,
       "sources": [
         {
@@ -2017,10 +3509,10 @@
       "category": "TW News",
       "tier": 2,
       "role": "professional",
-      "title": "2026選舉掀洋流 學者示警這件事",
-      "link": "https://news.ltn.com.tw/news/politics/breakingnews/5677681",
-      "content": "2026年九合一地方選舉落幕，民進黨縣市長席次倍增，為迎戰2028年總統大選注入一劑強心針。陽明交大退休學者林健正認為，沈伯洋在台北市長選戰中掀起的「洋流」備受矚目，但從選舉結...…",
-      "fingerprint": "5541f766e96fd4b5b475460160722b865d688f5f564ebf1530d09f191bdcdebb",
+      "title": "為爭董座涉掏空逾1.7億 立德前總經理遭起訴",
+      "link": "https://news.ltn.com.tw/news/society/breakingnews/5679205",
+      "content": "立德電子前總經理包效禹為爭取董事長席位，涉嫌找人買股、違規處分持股，造成立德損失逾1.7億元，另涉侵占公司資產3000萬元還債。北檢今天偵結，依特別背信等罪起訴包男。\n\n根據台北地檢署起...…",
+      "fingerprint": "6916a61497a81ffcabbd9a94f6319787179ec1b68b1ffe811f96a88a66ff0609",
       "seen_count": 1,
       "sources": [
         {
@@ -2035,10 +3527,10 @@
       "category": "TW News",
       "tier": 2,
       "role": "professional",
-      "title": "豐原人等到了！亞大豐原醫院今啟用：531床、醫學中心級設備",
-      "link": "https://health.ltn.com.tw/article/breakingnews/5677693",
-      "content": "亞洲大學附設豐原醫院今（19）日正式啟用，亞大創辦人蔡長海指出，該院引進醫學中心等級的頂尖醫療設備，建構友善智慧醫院，設有531張病床，可全方位滿足廣大鄉親的就醫需求，守...…",
-      "fingerprint": "98161b75772482b313fa0a689f446bcd17ff7192a51d02e9bfc6f12440075086",
+      "title": "許美華頻道》台灣要做的就是守好自己的防線",
+      "link": "https://talk.ltn.com.tw/article/breakingnews/5679165",
+      "content": "看到很多人因為擔心疑美論，拚命幫川普解釋他講話是這個意思、不是那個意思；還有很多人說他就是口無遮攔，不要跟他認真。\n\n\n其實，川寶講話風格全世界都知道，沒人會把他講的話當成美國的...…",
+      "fingerprint": "945489b7247e7a0e4de8f9785bd8b0c0dca3d223915787c80c64ad7a29b99697",
       "seen_count": 1,
       "sources": [
         {
@@ -2053,10 +3545,10 @@
       "category": "TW News",
       "tier": 2,
       "role": "professional",
-      "title": "強烈冷氣團今晚南下！北市籲台北馬選手注意保暖",
-      "link": "https://news.ltn.com.tw/news/life/breakingnews/5677688",
-      "content": "台北市政府災害防救辦公室指出，今（19）日晚間起強烈大陸冷氣團南下，氣溫明顯下降，20日濕冷，21日起水氣逐漸減少。提醒心血管疾病患者與敏感族群特別注意，另明天迎來一年一度台北...…",
-      "fingerprint": "a5721daf400eaa8922e7db20043d3a6ae54adb9b4f490a2b4fbd4245e65c67b3",
+      "title": "嗆考證照沒用！他狠酸妻子「50歲轉換跑道」 20年後結局大逆轉後悔了",
+      "link": "https://ec.ltn.com.tw/article/breakingnews/5679168",
+      "content": "〔財經頻道／綜合報導〕退休後還能靠什麼維持收入？日本一名72歲婦人，50多歲時決定轉換跑道，為了從事照護工作，先後取得專業資格，沒想到當年卻遭丈夫冷嘲熱諷，直言「現在才考證照有什麼用？」當時丈夫...…",
+      "fingerprint": "b7f52d6ad137bd12333dd5e2ecb54d358028ce57b5b2b45e3983c073493fc678",
       "seen_count": 1,
       "sources": [
         {
@@ -2071,10 +3563,10 @@
       "category": "TW News",
       "tier": 2,
       "role": "professional",
-      "title": "NBA》大頭森關鍵罰球手軟、被敲再見火鍋 衛冕軍不敵AD沒打的巫師",
-      "link": "https://sports.ltn.com.tw/news/breakingnews/5677673",
-      "content": "挑戰衛冕的尼克本季戰績不如預期，今天客場挑戰明星禁區「AD」戴維斯（Anthony Davis）沒打的巫師，最終105比108輸球，無緣3連勝。\n\n\n巫師今天戴維斯因傷休戰...…",
-      "fingerprint": "3ada7b841a76371c267091ddd739ac9b05e6a0f19474ae7bf08861f58025e234",
+      "title": "八點檔男星驚傳掛急診！淚揭親媽冷血逼喊「阿姨」 重話斷聯：緣分到此為止",
+      "link": "https://ent.ltn.com.tw/news/breakingnews/5679202",
+      "content": "演員劉奕曾在民視八點檔《市井豪門》演出反派，拍完後暫別戲劇圈專心當瑜珈老師。他近日在社群連發多篇長文，自曝胃潰瘍復發掛急診，戴著急診手環無奈自嘲「2年的復發一次 就是學不乖 身...…",
+      "fingerprint": "1821f35135a5e8d7711ed807cfd66fb80f3b30646b12578fb935397a8582509e",
       "seen_count": 1,
       "sources": [
         {
@@ -2089,10 +3581,10 @@
       "category": "TW News",
       "tier": 2,
       "role": "professional",
-      "title": "本田 Civic 搖身一變成美式肌肉車限量登場！六速手排設定強調駕馭樂趣",
-      "link": "https://auto.ltn.com.tw/news/33754",
-      "content": "光岡自動車（Mitsuoka Motor）今年 4 月發表 M55 系列的第三款作品－M55 RS，近日接續宣布追加推出 M55 RS Type-B 特仕版，藉由一系列專屬配備強化美式肌肉車的獨特魅力，僅限量生產 10 台配額，當地售價為 830.5 萬日圓，約台幣 170 萬元。…",
-      "fingerprint": "6b8e92d456415af211d4b182b65a7351c5dc9b1fde28cc19236d096fc9c30c1c",
+      "title": "竹市城市願景展結束 民疑花3千萬公帑沒留下什麼",
+      "link": "https://news.ltn.com.tw/news/life/breakingnews/5679193",
+      "content": "為期16天、斥資超過3千萬元的新竹市城市願景展昨天閉幕，市府發布新聞稿稱吸引15萬人次參訪，而願景展結束後，展場空間新竹文創館何去何從？是否提供公益空間供市民長期使用？展場內的...…",
+      "fingerprint": "2ef9e5802e538fc733bc392ea5049abaf3f742ff9d6f197ae83fa57830d633e1",
       "seen_count": 1,
       "sources": [
         {
@@ -2107,10 +3599,10 @@
       "category": "TW News",
       "tier": 2,
       "role": "professional",
-      "title": "iPhone用戶崩潰！收藏謎片變超大縮圖　Safari這功能關不掉",
-      "link": "https://3c.ltn.com.tw/news/68721",
-      "content": "明明開啟私密瀏覽，怎麼還是藏不住？一名女網友在Dcard發文抱怨，自己平常使用iPhone內建的Safari瀏覽器看A片時，都會特地開啟「私密瀏覽」，遇到喜歡的影片就加入書籤儲存起來。沒想到更新iOS後，竟發現收藏的A片以超大縮圖出現在Safari書籤頁面最上方，想關還關不掉，讓她崩潰直呼：「那我開私密瀏覽還有什麼意義嗎？」…",
-      "fingerprint": "070094331916aeab76fe29da87a68dc547db9f7f1a6771f0a5121f2ab7254d48",
+      "title": "升息推高保險業不動產最低收益率門檻近3％ 恐牽動賣價修正",
+      "link": "https://ec.ltn.com.tw/article/breakingnews/5679201",
+      "content": "央行升息半碼不單牽動房貸族的購屋負擔加重，更一舉拉高保險業者投資不動產的最低收益率門檻，直衝貼近3%、約2.92%。商仲業者指出，在最低收益門檻拉高的情況下，若租金收益無...…",
+      "fingerprint": "0b49ab7cb98eba090cb26558d3fff4be21ae2005eb51f77f0b3949061258731a",
       "seen_count": 1,
       "sources": [
         {
@@ -2125,10 +3617,10 @@
       "category": "TW News",
       "tier": 2,
       "role": "professional",
-      "title": "日職》兩年共登板151場！前年度MVP淺尾拓也吐心聲：沒那麼辛苦",
-      "link": "https://sports.ltn.com.tw/news/breakingnews/5677652",
-      "content": "前中日龍王牌中繼投手淺尾拓也，近日與前中日龍監督森繁和（72歲）一同登上愛知電視台官方頻道「TVA Sports CH」節目。談到2010年單季登板72場，淺尾拓也回憶當時...…",
-      "fingerprint": "e030d8cccefc368953a916b985d6cb80c52cd7d351e2f66070c57043415c2b5e",
+      "title": "黃淑娥將出任台中市文化局  海灣繪本館送暖：有空要常回來看看大鯨魚",
+      "link": "https://news.ltn.com.tw/news/politics/breakingnews/5679188",
+      "content": "準台中市長何欣純今天公布第二波市府人事，曾任文化部國家漫畫博物館籌備處主任的黃淑娥將接任台中市文化局長，位於清水眷村文化園區的海灣繪本館也在官方粉絲專頁發文祝福這位老朋友，暖心...…",
+      "fingerprint": "b69f717c1168e1f9ccf21aeed9f619290d61bb1085b75fb3cc024eb88c6ff013",
       "seen_count": 1,
       "sources": [
         {
@@ -2143,10 +3635,10 @@
       "category": "TW News",
       "tier": 2,
       "role": "professional",
-      "title": "檢方偵辦嘉縣村長賄選、嘉市幽靈人口 1收押2聲押",
-      "link": "https://news.ltn.com.tw/news/politics/breakingnews/5677682",
-      "content": "今年地方選舉已完成，嘉義地檢署偵辦賄選不停止，昨偵辦嘉義縣新港鄉村長賄選案及嘉義市市議員選舉幽靈人口案，經訊問後認現金賄選案莊姓男子，及幽靈人口案蔡姓男子、蔡姓女子，犯罪嫌疑重...…",
-      "fingerprint": "cdce49b399bcef7a386f7ba3c1f61669e6c8e8eec8bb42786c61a67e330579ad",
+      "title": "環球晶徐秀蘭：2027年產能已賣光 各尺寸全面漲價",
+      "link": "https://ec.ltn.com.tw/article/breakingnews/5679190",
+      "content": "矽晶圓大廠環球晶（6488）董事長徐秀蘭今（21）日表示，目前產業市況超乎先前預期，2027年產能幾乎全數售罄，訂單已大致確定，不僅12吋矽晶圓供應吃緊，8吋及6吋以下產...…",
+      "fingerprint": "bc701be756de495a6dace2577d0affab636e3c5275f427fde37eda89b5155432",
       "seen_count": 1,
       "sources": [
         {
@@ -2161,10 +3653,10 @@
       "category": "TW News",
       "tier": 2,
       "role": "professional",
-      "title": "宜陽艦燒焊失火釀1死2傷！服役19年上士殉職 檢憲今相驗並入港勘驗",
-      "link": "https://news.ltn.com.tw/news/society/breakingnews/5677679",
-      "content": "海軍停泊於宜蘭蘇澳軍港乾塢維修的「宜陽軍艦」（舷號939），昨天下午執行燒焊作業時驚傳火警，釀成1死2傷。檢憲今天上午前往相驗遺體，並進入港區勘驗軍艦，釐清確切死因與起火原因。...…",
-      "fingerprint": "ec9eceb76d7a230652ad9e938de5bb9f24a93ac888869869b42b7f9b22dc017c",
+      "title": "年關將至 北市士林分局強化「警銀聯防」",
+      "link": "https://news.ltn.com.tw/news/society/breakingnews/5679189",
+      "content": "台北市警局士林分局有鑑於年關將至，恐怕有不少宵小、詐騙集團蠢蠢欲動，18日召集轄內銀行、郵局、農會、信用合作社及金銀珠寶業、當舖業、加油站等業者，舉行「116年加強重要節日安全...…",
+      "fingerprint": "f54fe8a8675c7f5ef9d30777c3e76a635f08f2e88b837c126dd21ca3e99c50d6",
       "seen_count": 1,
       "sources": [
         {
@@ -2179,10 +3671,10 @@
       "category": "TW News",
       "tier": 2,
       "role": "professional",
-      "title": "77歲翁白內障術後順利換照 醫籲注意3大高齡眼疾",
-      "link": "https://health.ltn.com.tw/article/breakingnews/5677676",
-      "content": "77歲謝姓男子發現自己右眼視力逐漸模糊，就醫、檢查出是白內障，經手術治療，並在診所通過體格檢查與認知功能測驗，順利完成高齡駕照換發；知名的霖陽眼科院長李尹暘醫師提醒，視力...…",
-      "fingerprint": "35a2e18829bad38f8b15ae4cf61ccef312cf5145ff658ad384dbe27d2dcf120e",
+      "title": "《沙丘3》服裝靈感來自達賴喇嘛踩紅線 學者：中國玻璃心",
+      "link": "https://news.ltn.com.tw/news/politics/breakingnews/5679192",
+      "content": "科幻史詩電影「沙丘：第三部」因服裝參考達賴喇嘛的長袍，在中國被取消下週的首映會活動。中共官媒《環球時報》報導還引述學者稱，任何涉及分裂勢力的內容都越過紅線，絕不容忍。對此，東吳...…",
+      "fingerprint": "9e9330b4d0abc35dd17e6fd2c56fc53ab9941d5f3a06cd73d17f0069f386bb37",
       "seen_count": 1,
       "sources": [
         {
@@ -2197,10 +3689,10 @@
       "category": "TW News",
       "tier": 2,
       "role": "professional",
-      "title": "亞大第三家附屬醫院啟用 融合醫療AI與機器人培育新世代人才",
-      "link": "https://health.ltn.com.tw/article/breakingnews/5677678",
-      "content": "亞洲大學斥資90億興建的亞大附設豐原醫院，今（19）日正式啟用。亞大創辦人蔡長海說，該院引進醫學中心等級的頂尖醫療設備，建構友善智慧醫院，設有531張病床，打造以病人為中...…",
-      "fingerprint": "5a9464b2d72bdf7e2ebfdc27ef87de22816628cf99a72b9dd0c5f62193e254bf",
+      "title": "股匯雙漲！台股狂奔千點 新台幣暫收33.057元",
+      "link": "https://ec.ltn.com.tw/article/breakingnews/5679198",
+      "content": "股匯雙漲！台股今早跳空大漲，目前盤中漲點超過千點，新台幣兌美元匯率同步走升，中午暫時收在33.057元、升值4.8分，台北外匯經紀公司成交量7.07億美元。\n\n\n全球「超...…",
+      "fingerprint": "51ff4b0f98dc06729776871cf712afa04c113ef94e6e177ce0701a46541acd2a",
       "seen_count": 1,
       "sources": [
         {
@@ -2215,10 +3707,10 @@
       "category": "TW News",
       "tier": 2,
       "role": "professional",
-      "title": "美國黑名單新增12家台灣企業及個人 胡采蘋揭背景直喊「太有趣」",
-      "link": "https://ec.ltn.com.tw/article/breakingnews/5677644",
-      "content": "〔財經頻道／綜合報導〕輝達（Nvidia）AI晶片走私風波持續延燒，美國政府週五宣布將47個實體列入出口管制黑名單，其中包含12家台灣企業及個人上榜，有2家台企更被加註「註腳 4」（Footno...…",
-      "fingerprint": "7c47412d2e0e0bcb1158b6e10ea36f4fbe7a2228087a820dd7afffad5e6e0bca",
+      "title": "南投燈會邀歌仔戲團演出 縣長許淑華將扮裝登台",
+      "link": "https://news.ltn.com.tw/news/life/breakingnews/5679182",
+      "content": "2027南投燈會將於明年1月30日至2月21日登場，南投縣長許淑華表示，為豐富活動內容，縣府邀集李靜芳歌仔戲團、南投舞蹈團、南投民族管絃樂團及薪傳舞蹈團共4個團隊共同策劃演出，...…",
+      "fingerprint": "77621dae677275b5b99cca9ce4a233258b232fe3de0521141a70b3e0b5c134f7",
       "seen_count": 1,
       "sources": [
         {
@@ -2233,10 +3725,10 @@
       "category": "TW News",
       "tier": 2,
       "role": "professional",
-      "title": "5機關人事遭藍白卡關停擺  立院明年1/8表決NCC人事案",
-      "link": "https://news.ltn.com.tw/news/politics/breakingnews/5677677",
-      "content": "立法院多次否決或擱置人事同意權案，包括監察委員、司法院大法官、國家通訊傳播委員會（NCC）、中選會、公平會委員。NCC自今年8月起陷入無委員在任的空窗期，迄今已逾4個月，立法院...…",
-      "fingerprint": "8e107f01380341c67344003cd8540c2a495b7488852aa1ac85c1039afe75c668",
+      "title": "珍稀彩鑽與帕拉伊巴碧璽空降台中同場爭豔！DAMIANI歲末珠寶展奢華登場",
+      "link": "https://istyle.ltn.com.tw/article/41893",
+      "content": "珍稀彩鑽、帕拉伊巴碧璽及祖母綠齊聚台中，義大利百年珠寶品牌DAMIANI繼11月展開全台珠寶腕錶巡迴鑑賞活動後，歲末於台中元亨利鐘錶擴大展出規模，加入多款高級珠寶作品，透過三大經典系列一覽義式珠寶設計的鮮明個性。…",
+      "fingerprint": "b106709d5d8c739a5f063afe20b43b143322a525b0c03f236d0aecc0b0774ac0",
       "seen_count": 1,
       "sources": [
         {
@@ -2251,10 +3743,10 @@
       "category": "TW News",
       "tier": 2,
       "role": "professional",
-      "title": "北海道7.2強震如22顆原子彈！台旅客困飯店19樓驚「逃生門打不開」",
-      "link": "https://news.ltn.com.tw/news/world/breakingnews/5677578",
-      "content": "日本北海道東部海域昨（18日）晚發生規模7.2強烈地震，專家形容這起地震釋放的能量相當於22.39顆廣島原子彈，並提醒近期有要前往附近地區旅遊的民眾留意。在網路上也有自稱剛好在當...…",
-      "fingerprint": "e18d2d831590bdcd7457232da8426483248645ebe345fa3bde84cf9addccd50f",
+      "title": "再提大法官、監委人事案？ 潘孟安鬆口：總統會適時提名",
+      "link": "https://news.ltn.com.tw/news/politics/breakingnews/5679174",
+      "content": "首次上稿12:20更新時間12:29（新增第二段）\n檢察總長、大法官、監察委員等憲政機關人事案相繼遭立法院否決，朝野立委今天在立法院司法及法制委員會關切再提名進度；總統府秘書長...…",
+      "fingerprint": "d6daf6c2326cc036bb61a5db8aca0f13133291be8df2821c6e5be502656ac5ff",
       "seen_count": 1,
       "sources": [
         {
@@ -2269,10 +3761,10 @@
       "category": "TW News",
       "tier": 2,
       "role": "professional",
-      "title": "宇宙少女雪娥來台會粉！祭擊掌開放錄影 售票資訊一次看",
-      "link": "https://ent.ltn.com.tw/news/breakingnews/5677657",
-      "content": "南韓女團宇宙少女（WJSN）的成員雪娥（SEOLA）宣布再度來台，去年12月首度以個人身分來台舉辦粉絲見面會，並與粉絲約定未來再相見。相隔15個月，雪娥將於2027年3月21日...…",
-      "fingerprint": "0330384b9607fac0f50713972a87d9fec83b8aafbf7ebae1eb9c05b6a82ff157",
+      "title": "北市17歲高中生校園墜樓送醫不治 教育局曝事前輔導關懷情形",
+      "link": "https://news.ltn.com.tw/news/society/breakingnews/5679195",
+      "content": "台北市某知名公立高中今（21）日發生學生墜樓事件，一名17歲男學生從校內建築4樓走廊墜落，送醫急救逾1小時仍不幸身亡。台北市教育局表示，事發前學校已由導師、任課教師及輔導室持續...…",
+      "fingerprint": "1915932f8bc68bf7845be4491ae69f0d1d1aadd5829df3d2b8ff000e41694b36",
       "seen_count": 1,
       "sources": [
         {
@@ -2287,10 +3779,10 @@
       "category": "TW News",
       "tier": 2,
       "role": "professional",
-      "title": "NBA》真狠！東契奇連兩場轟42分跟球迷說掰掰 湖人擒灰狼3連勝",
-      "link": "https://sports.ltn.com.tw/news/breakingnews/5677675",
-      "content": "暫居聯盟得分王的湖人當家球星東契奇（Luka Doncic）今再度上演飆分秀，面對灰狼2連戰都攻下42分，率隊以131：116再度踢館成功，近期收下3連勝。\n\n\n東契奇上...…",
-      "fingerprint": "77c3ed1568f0da5eb4c8a36616b939bf66c11413fd18cda2768f9744640b8846",
+      "title": "行憲及元旦跨年接連兩週連假 中市交通局提交通紓解計畫",
+      "link": "https://news.ltn.com.tw/news/life/breakingnews/5679154",
+      "content": "再過4天就是行憲紀念日及2027年元旦接連兩週連假，台中市交通局表示，連假期間國道1號大雅系統交流道至台中系統交流道路段易現車潮，建議用路人提前規劃行程，適時改走台74線銜接國...…",
+      "fingerprint": "12a70fc903c4d240aa86421dd03817133cfbb98f013468dc68463d45ecff1c6d",
       "seen_count": 1,
       "sources": [
         {
@@ -2305,10 +3797,10 @@
       "category": "TW News",
       "tier": 2,
       "role": "professional",
-      "title": "獨家》直指國民黨藍白協調小組虛設架空他 傅崐萁怒斥：害死藍白合",
-      "link": "https://news.ltn.com.tw/news/politics/breakingnews/5677659",
-      "content": "立法院國民黨團16日提出四點聲明，其中一點強調藍白必須合作，建立公平、公開、公正的合作機制。據了解，在立法院與民眾黨合作多年的國民黨團總召傅崐萁，16日在黨團大會上大罵國民黨藍...…",
-      "fingerprint": "0d6869c4f73e68477f27d8cc5a33d268d87c40640007d7a6927e16dbddd113c9",
+      "title": "張亞中明赴國民黨中央提制度改革方案  籲終結權力內鬥",
+      "link": "https://news.ltn.com.tw/news/politics/breakingnews/5679187",
+      "content": "九合一選舉落幕，國民黨內部紛爭卻愈演愈烈，國民黨中評委、孫文學校總校長張亞中今日宣布，明（22）日上午將前往國民黨中央黨部，向副主席暨秘書長李乾龍遞交「制度改革建議提案書」，呼...…",
+      "fingerprint": "4ead5db7bc597a9784a8e2c4310842c94dd446319339c2ad2983cfabc5c29238",
       "seen_count": 1,
       "sources": [
         {

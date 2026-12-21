@@ -1,15 +1,6 @@
-# 📅 每日情報精選 (2026-12-19 04-46)
+# 📅 每日情報精選 (2026-12-21 05-01)
 
 > 💡 首頁顯示通過收斂門禁的深度分析（事實/判斷雙區塊 + confidence/heat）。如需完整清單，請點擊各分類下方的『完整深度報告』連結。
-
-## 🔍 Strategy
-> 本次無達標深度分析
-
-
-#### 觀察中（未達深度分析門檻）
-
-- [Striking the Optimal Balance Through Changing AI Token Economics](http://feeds.harvardbusiness.org/sponsored/2026/12/striking-the-optimal-balance-through-changing-ai-token-economics) (tier 2, seen_count=1) — 觀察中
-[查看此分類的獨立存檔頁面](./history/2026-12-19_04-46/index.html#Strategy)
 
 ## 🔍 Global
 > 本次無達標深度分析
@@ -17,24 +8,21 @@
 
 #### 觀察中（未達深度分析門檻）
 
-- [Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO](https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss) (tier 2, seen_count=1) — 觀察中
-- [Ukraine strikes Russian bridge to Crimea, Russia says](https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss) (tier 2, seen_count=1) — 觀察中
-- [US soldier found guilty of wire fraud in $400,000 bet on Maduro&#x27;s ouster](https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss) (tier 2, seen_count=1) — 觀察中
-- [Release of new Epstein files face uncertain path even with new law, legal experts say](https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss) (tier 2, seen_count=1) — 觀察中
-- [Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial](https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss) (tier 2, seen_count=1) — 觀察中
-- [&#x27;Spirit just fell out of my body&#x27; - Rihanna details crawling on floor as gunfire hit LA home in new testimony](https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss) (tier 2, seen_count=1) — 觀察中
-- [Chile firefighters and forestry workers get long jail terms for starting deadly blazes](https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss) (tier 2, seen_count=1) — 觀察中
-- [Japan approves major defence spending boost in response to &#x27;strong sense of crisis&#x27;](https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss) (tier 2, seen_count=1) — 觀察中
-- [UN peacekeepers to phase out Lebanon withdrawal over next year](https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss) (tier 2, seen_count=1) — 觀察中
-- [German states back commission to assess possible ban on far-right AfD](https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss) (tier 2, seen_count=1) — 觀察中
-- [Black man stopped by police nearly a dozen times wins landmark Canada court case](https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss) (tier 2, seen_count=1) — 觀察中
-- [Emotional testimony and an apology: Inside Luigi Mangione’s sentencing](https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss) (tier 2, seen_count=1) — 觀察中
-- [US fans enjoy &#x27;Dunesday&#x27; as blockbuster films released on same day](https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss) (tier 2, seen_count=1) — 觀察中
-- [How Tulum&#x27;s &#x27;barefoot-luxury&#x27; tourism boom went bust](https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss) (tier 2, seen_count=1) — 觀察中
-- [Our activist friend got 10 more years in jail and now he&#x27;s scared we&#x27;ll forget him](https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss) (tier 2, seen_count=1) — 觀察中
-- [&#x27;I feel like a beggar&#x27; - the financial burden cancer patients face in Kenya](https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss) (tier 2, seen_count=1) — 觀察中
-- [A little boy&#x27;s thank you letter takes this Indian film to Oscars](https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss) (tier 2, seen_count=1) — 觀察中
-[查看此分類的獨立存檔頁面](./history/2026-12-19_04-46/index.html#Global)
+- [Tens of thousands of Hezbollah supporters stage mass protest in central Beirut](https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss) (tier 2, seen_count=1) — 觀察中
+- [Stanford student charged with rape is back in class - many on campus want to know why](https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss) (tier 2, seen_count=1) — 觀察中
+- [Fresh strikes on Putin&#x27;s Crimean Bridge halt rail traffic, Ukraine says](https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss) (tier 2, seen_count=1) — 觀察中
+- [Thai police launch trafficking probe as 240 foreigners found on islands](https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss) (tier 2, seen_count=1) — 觀察中
+- [UK warns Saudi Arabia that diplomats must obey law after report two fled country](https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss) (tier 2, seen_count=1) — 觀察中
+- [US braces for storm that could bring Christmas travel disruption](https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss) (tier 2, seen_count=1) — 觀察中
+- [Toddler at centre of one of Australia&#x27;s biggest cold cases is dead, coroner rules](https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss) (tier 2, seen_count=1) — 觀察中
+- [Storm to cause &#x27;problems with Christmas travel&#x27; in the US](https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss) (tier 2, seen_count=1) — 觀察中
+- [Drug-carrying drones leave India&#x27;s Punjab gripped by fear and addiction](https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss) (tier 2, seen_count=1) — 觀察中
+- [First Lady Melania Trump calls Republican&#x27;s Epstein allegations &#x27;lies&#x27;](https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss) (tier 2, seen_count=1) — 觀察中
+- [&#x27;Dunesday&#x27; helps smash US box office record with $465m weekend](https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss) (tier 2, seen_count=1) — 觀察中
+- [Hezbollah supporters protest in Beirut amid stand-off with Lebanese government](https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss) (tier 2, seen_count=1) — 觀察中
+- [We&#x27;re optimistic about the new Spanish government](https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss) (tier 2, seen_count=1) — 觀察中
+- [Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC](https://www.bbc.co.uk/news/articles/cw4gn17l4yyro?at_medium=RSS&at_campaign=rss) (tier 2, seen_count=1) — 觀察中
+[查看此分類的獨立存檔頁面](./history/2026-12-21_05-01/index.html#Global)
 
 ## 🔍 Finance
 > 本次無達標深度分析
@@ -42,32 +30,11 @@
 
 #### 觀察中（未達深度分析門檻）
 
-- [Trump threatens to pull troops from South Korea unless Seoul pays more](https://www.investing.com/news/economic-indicators/trump-threatens-to-pull-troops-from-south-korea-unless-seoul-pays-more-5095733) (tier 2, seen_count=1) — 觀察中
-- [Fed’s Williams says the AI boom will likely push interest rates higher](https://www.investing.com/news/economic-indicators/feds-williams-says-the-ai-boom-will-likely-push-interest-rates-higher-5095352) (tier 2, seen_count=1) — 觀察中
-- [US consumer sentiment improves in December, but inflation concerns remain](https://www.investing.com/news/economic-indicators/us-consumer-sentiment-improves-in-december-5095300) (tier 2, seen_count=1) — 觀察中
-- [Michigan consumer sentiment surpasses expectations, signals optimism](https://www.investing.com/news/economic-indicators/michigan-consumer-sentiment-surpasses-expectations-signals-optimism-93CH-5095260) (tier 2, seen_count=1) — 觀察中
-- [Canadian retail sales fall by less than expected in October](https://www.investing.com/news/economic-indicators/canadian-retail-sales-fall-by-less-than-expected-in-october-5095222) (tier 2, seen_count=1) — 觀察中
-- [Libya faces import-financing squeeze after US suspends central bank transfers](https://www.investing.com/news/economic-indicators/libya-faces-importfinancing-squeeze-after-us-suspends-central-bank-transfers-5095272) (tier 2, seen_count=1) — 觀察中
-- [Russia accuses Ukraine of Black Sea escalation](https://www.investing.com/news/commodities-news/russia-accuses-ukraine-of-black-sea-escalation-5095983) (tier 2, seen_count=1) — 觀察中
-- [US current account widens sharply in third quarter as AI spending boosts imports](https://www.investing.com/news/economic-indicators/us-current-account-widens-sharply-in-third-quarter-as-ai-spending-boosts-imports-5095214) (tier 2, seen_count=1) — 觀察中
-- [US Senate passes farm bill, sending bipartisan legislation to Trump’s desk](https://www.investing.com/news/commodities-news/us-senate-passes-farm-bill-sending-bipartisan-legislation-to-trumps-desk-5095340) (tier 2, seen_count=1) — 觀察中
-- [US biofuels industry scores major win as Senate passes farm bill with year-round E15](https://www.investing.com/news/commodities-news/us-biofuels-industry-scores-major-win-as-senate-passes-farm-bill-with-yearround-e15-5095414) (tier 2, seen_count=1) — 觀察中
-- [Brent posts best weekly advance since September after spate of tanker attacks](https://www.investing.com/news/commodities-news/oil-steady-after-twoday-rally-as-iran-tanker-attacks-threaten-supply-5094053) (tier 2, seen_count=1) — 觀察中
-- [Trump administration maintains oil, gas leasing ban near New Mexico’s Chaco Canyon](https://www.investing.com/news/commodities-news/trump-administration-maintains-oil-gas-leasing-ban-near-new-mexicos-chaco-canyon-5095842) (tier 2, seen_count=1) — 觀察中
-- [Oil set for weekly gain on Middle East tanker attacks](https://www.investing.com/news/commodities-news/oil-slips-but-middle-east-tanker-attacks-reboot-risk-premium-5094046) (tier 2, seen_count=1) — 觀察中
-- [Gold drops about 2% for the week as dollar surges on reinforced Fed rate hike bets](https://www.investing.com/news/commodities-news/gold-prices-hold-gains-as-dollar-rally-stalls-tech-stocks-revive-risk-appetite-5094025) (tier 2, seen_count=1) — 觀察中
-- [US retailers must identify origins of some beef under farm bill](https://www.investing.com/news/commodities-news/us-retailers-must-identify-origins-of-some-beef-under-farm-bill-5095518) (tier 2, seen_count=1) — 觀察中
-- [US soldier who bet on Maduro capture convicted in Polymarket trading case](https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1) (tier 2, seen_count=1) — 觀察中
-- [Spanish judge drops Betancourt investigation for now over missing US testimony](https://www.investing.com/news/commodities-news/spanish-judge-drops-betancourt-investigation-for-now-over-missing-us-testimony-5095487) (tier 2, seen_count=1) — 觀察中
-- [Exclusive-Brazil’s J&amp;F, owner of meatpacker JBS, aims for investment grade rating from 2028](https://www.investing.com/news/commodities-news/exclusivebrazils-jf-owner-of-meatpacker-jbs-aims-for-investment-grade-rating-from-2028-5095452) (tier 2, seen_count=1) — 觀察中
-- [US stocks extend gains after one-day surge](https://www.ft.com/content/ac21d00c-5b60-4c5b-8d37-207ae080376f?syn-25a6b1a6=1) (tier 2, seen_count=1) — 觀察中
-- [Citi duped by staff to take on client owned by sanctioned bank, US alleges](https://www.ft.com/content/2c74d4a4-008d-412b-96cf-ba8b365b8aaa?syn-25a6b1a6=1) (tier 2, seen_count=1) — 觀察中
-- [Robinhood users trading with Grok AI can opt out of human controls](https://www.ft.com/content/19e602c3-bd41-4c7c-9541-901cce97d725?syn-25a6b1a6=1) (tier 2, seen_count=1) — 觀察中
-- [Directors’ Deals: Metlen chair increases family stake](https://www.ft.com/content/21252d5b-a72b-4a30-b0f7-ae389e4b05ae) (tier 2, seen_count=1) — 觀察中
-- [Germany’s MTU considers counter-offer for UK aerospace group Melrose](https://www.ft.com/content/666cbe51-a150-4f6d-ba28-e54ff9235e17?syn-25a6b1a6=1) (tier 2, seen_count=1) — 觀察中
-- [It is back to basics for investors](https://www.ft.com/content/78e73d8c-1ef8-4301-9bc1-616503642dfa?syn-25a6b1a6=1) (tier 2, seen_count=1) — 觀察中
-- [Today in market democratisation: uninhibited Grok day-trading](https://www.ft.com/content/b80438e8-2eab-4164-b85b-d9b5fb0b4fa6) (tier 2, seen_count=1) — 觀察中
-[查看此分類的獨立存檔頁面](./history/2026-12-19_04-46/index.html#Finance)
+- [China keeps loan prime rates unchanged for 19th straight month in Dec](https://www.investing.com/news/economic-indicators/china-keeps-loan-prime-rates-unchanged-for-19th-straight-month-in-dec-5097394) (tier 2, seen_count=1) — 觀察中
+- [Oil rises as Iran tanker attacks fuel supply disruption concerns](https://www.investing.com/news/commodities-news/oil-rises-as-iran-tanker-attacks-fuel-supply-disruption-concerns-5097436) (tier 2, seen_count=1) — 觀察中
+- [Oil prices up as Middle East attacks stoke supply uncertainty](https://www.investing.com/news/commodities-news/oil-prices-rise-on-supply-worries-stoked-by-middle-east-attacks-5097399) (tier 2, seen_count=1) — 觀察中
+- [Gold edges higher as traders await U.S. inflation data, assess dollar strength](https://www.investing.com/news/commodities-news/gold-edges-higher-as-traders-await-us-inflation-data-assess-dollar-strength-5097375) (tier 2, seen_count=1) — 觀察中
+[查看此分類的獨立存檔頁面](./history/2026-12-21_05-01/index.html#Finance)
 
 ## 🔍 Investments
 > 本次無達標深度分析
@@ -75,37 +42,21 @@
 
 #### 觀察中（未達深度分析門檻）
 
-- [Berkshire Hathaway Vs. The S&amp;P 500: Five Years Later (NYSE:BRK.B) - Seeking Alpha](https://news.google.com/rss/articles/CBMijwFBVV95cUxPdjhXR1hEUF94TUNNX1FQZjV0bEVNMWtIMkxrNWVpZS1aMU9XM0t6bkw4LXBxZDd0ZVV0VkZ6RzFCcERFVnpBSlZMSFNxQ3VlUVVlTG1LcmoxWS1IbHVsdThFLS1RYmNqaE1fS0dJRFcyaGVMWFItb0ZkY1FlYUhZMzlVenpRZWROclN2TXo1OA?oc=5) (tier 4, seen_count=1) — 觀察中
-- [Top Research Reports for TSMC, Berkshire Hathaway &amp; AstraZeneca - Nasdaq](https://news.google.com/rss/articles/CBMikgFBVV95cUxQdFRSNTNKaDRLUmxOMFpmdm01TW9XMnRWWjJ0X2l0R3ZfOUQ0NnlZR2ZQeWxZSE9zbmhaSndVeTdqWHRJUXd5SExkdkZ1Ty05emRZRXFvblFFM2lfZV9uRXMxcjljTnJkcmI3d1lwbTdReUs2VXN1V0lhLTFtVjY4eFlVbGJfM3dhSlU5bWtBY2pjdw?oc=5) (tier 4, seen_count=1) — 觀察中
-- [Berkshire Hathaway buys $308.4M in Delta Air Lines stock - Investing.com](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVGZPcWJkcjVibTJHMUJPTlFWNnpkRDRpdHlLa05TRXNJUUJ2MS02V1JoWVFQQWQ4YXljb2g4R1N5Nk44X1JaN1AzTU1GYnI5YUh6U0Ezbm1CMGExQ1Z6Wjd0d2l0UW54STZxY0E5Q0U2ZVI0bE9kVmtPTGtMZVZpRTNRaGpKV1cxd0FKLXZaRFlXQ0RUUTZKTXVtaDZOdk9OWW45V0RrbXVrREN2SmdtR3Y2dmFaclFUTlh3?oc=5) (tier 4, seen_count=1) — 觀察中
-- [Berkshire Hathaway Adds Delta Air Lines (DAL) Stake - GuruFocus](https://news.google.com/rss/articles/CBMikgFBVV95cUxOZGVwVU1NYlQxNTFjTjVLOGNKRy1qdFlPTHhTZGtXRUQwd3N2QmhfNnFmc25oaFlWdHo2RFUzMXpCSGg4bC1NV09HVjVQWFpxVS0tdG9zWXZDS1JmNDl4Nm1XR3VyT3ZzZGZOUlJOOVdJSndXTWNWQWhWb3AwWEJNcEJFLXc2enFZZHJRS01DNnpSUQ?oc=5) (tier 4, seen_count=1) — 觀察中
-- [How did Omaha&#x27;s biggest stocks perform Friday? Here&#x27;s the Dec. 18 report - Omaha World-Herald](https://news.google.com/rss/articles/CBMikAFBVV95cUxObzlKM0FIMmZJcEwtTnJzMDdMa2txVm9aWlNua3dqVW9rNDY0bkIyZ0IxWmNsSHVjY3RCZGE0VzF1RXhaNVNxRnRzVk1iTm40amhKVTJDNlh1MDAtZ3E0WldCX2F3TEpRb2JIWmtCNkM5VFJ3cnJGbGt4MmN4d3QwNEZvRm5CamNTNFdvUDRQQUQ?oc=5) (tier 4, seen_count=1) — 觀察中
-- [Warren Buffett’s Timeless Wisdom and AI’s Reality Check - The Motley Fool](https://news.google.com/rss/articles/CBMinAFBVV95cUxOOFVraG50a3RmMUR1dlNIa0p5ZU03eXg4OVB3aU5kN0RUSXJPdGx3N0RXckZZcEZlT0I1VjduZEtUYS1OT0ZwZXZVMEFKWGdYdDFGejZxcWNfRi1rMVVJLXZ4QTRsSndxaVljWGlJU3JNd2NpRlFVOEluSzVUR3VJcXB3QUVNeVlSdGFEcDZ1dGMwaE9weU1kSmZfWWw?oc=5) (tier 4, seen_count=1) — 觀察中
-- [Berkshire Is Losing on Its Lennar Investment. What It Might Do Next. - Barron&#x27;s](https://news.google.com/rss/articles/CBMifkFVX3lxTFAzdWpqbGlDQm1RNHFzekpKZHZVdzFCM29SN215Y1labS1NdE1mcUFFSDh3TEJzQXBYWjVZdE10V3hKOXJySmhoaHR0OEE4Zmx4QkZQX3IzZ2FXN1F5NjNYdEY2aVdzTWh5cEVGUWpwNC1McWRBLTZWejZSZ0x4QQ?oc=5) (tier 4, seen_count=1) — 觀察中
-- [Berkshire Hathaway Class B Tokenized Stock (Backpack Securities): Funding, Investors, Team and Key Events - CryptoRank](https://news.google.com/rss/articles/CBMilAFBVV95cUxNZXo4bVNEWE4wM3lhbUYwYktsdmotNnZuODVicUZFWTlGQmN0YlJIOFMwZHljWlR6SFBMaXdhVHRDOTlhMmRRTXQ3aXlfcHhFbVhROXlxcEtsSkxnRUNRcFl3Xzl5RDBJUEV3U1dDYTg0VFpMRUdOWW45T0NxWjB3cFJhVTlZclVlM1FOSE94bURxeUhi?oc=5) (tier 4, seen_count=1) — 觀察中
-- [Warren Buffett Revealed Who Actually Wins (and Loses) in the Stock Market - Yahoo Finance](https://news.google.com/rss/articles/CBMipAFBVV95cUxORVBpc1l5R1A5S0drb09BTUJ6NWsycWl5OWdaaFBZcUtnMTVYS2Z3ZWlzQXhMUkI0TEJ6blVRQXMxWDB6SUx3UHplVU1aV3FYZUUwRnQ0aE9MRmFORnNXRVNRVFFVMTJaS0diRTd3X3RLTnRmendZcHU2Q2hheGxJRGNIRm1DZVVPMVNUd0tKbTRhWGNqclFuVnVfTW5Jb0lUamM2MQ?oc=5) (tier 4, seen_count=1) — 觀察中
-- [‘No, I Doubled the Position’: Charlie Munger’s Epic Response After Elon Musk Tried to Talk Him Out of BYD - Yahoo Finance](https://news.google.com/rss/articles/CBMioAFBVV95cUxNVVpKdWE0MnZoVnR3eFBoLUZwRVRLS1l3THdQSXJBUnJwZS00YWQtZEl1dWNjTnNwNkgydDdnd2xlN3dtbFBsUTdIMEw1VDE3UHh5UWlhNzBGYktRYlB4cEZWVWdaWjRqRHpoY2lrNzdUcnFCYjNxeU9Ra2VaRmVZNzBrZE0wUTcxalhhMEpjNjFacmNtaFRQVlR0NUlXSUk4?oc=5) (tier 4, seen_count=1) — 觀察中
-- [Warren Buffett’s $20 million emergency trust is the estate-planning move worth copying, billionaire or not - Fortune](https://news.google.com/rss/articles/CBMihwFBVV95cUxQY3NuYUhFV0xZYWlkWWo5R1VPV3l5QzdGQ2gwb3Y2YWV1emZJUmNuc3NudWNzeVo2aENlNjltcUczS19Ycl9iZGZ6MTdGbXJfYmZuM2dIZUlIWkx5Q3QzQnFya2xWcDZWT2dWdnYtYzZUUEx1SEI3WHpIejhqb2dkZWhFeFdocUU?oc=5) (tier 4, seen_count=1) — 觀察中
-- [Where Warren Buffett’s Giving Pledge stands today | The Week US - The Week](https://news.google.com/rss/articles/CBMijwFBVV95cUxQNkhiaVBHNUdlRHNJZGFreHlhbVM5QlR1LWdBXzdnanlWZDJrbGtERlZ3cWZGX3Z4TWpuU1hOZjY2dW1UZWRPM25GdkY0ejU3UkVYejJET1FKMFhIemZkMzJsaVJrOU9aNlRWQy14VVdtOTFwTi13M01JbEU2UVFqc0VWR01BUzhTbXpJUkdaRQ?oc=5) (tier 4, seen_count=1) — 觀察中
-- [We Asked AI to Run the ‘Buffett Rule.’ 10 Stocks That Made the Cut. - Barron&#x27;s](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcVVvR1Z5OEhXU0V2RlpOX1hhUXF1MkdBRUs1Znd0OGFjTnlKMktFWE5HbnVpSVd1U01VcW1sRkswZGN1cXJqQ0hmUDEyTzF4SE9qSFV6SkRocXJRdmQzRmRmZlo5YXMzMDJsdXlCTnBkNUl0S0wxMEJHRFF5bGN5NzZsS2ozb2hPb3ZR?oc=5) (tier 4, seen_count=1) — 觀察中
-- [Warren Buffett was worth billions, but let the stock market pick his McDonald’s breakfast every morning - TheStreet](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNlBrVHB3bHFndDBJanJyQUNaWk12TW1CcHFqNXpGXy1NN2FtQUNUT1ZwSjU3dVdaV3dmOWo3M0dQU3JUQy03Z2NnUkhCa2lFVXBYSDBOVW10TTFKTm83OFBlRUpSVlJlX0JoY3V4cjVzSl9sOE9JcThQNzZxWmZUaXBiVDZRY0t0NWROQmRPLW5sOXVwNTBtbkZNdHkzZUZfZnJERHE1QjBXc2RQWjlGdVRtd3ZyVWIyR1hkT2dsdWp1TGF5MVZVMUF0UUxGRUkybF9J?oc=5) (tier 4, seen_count=1) — 觀察中
-- [BRK.B 10% owner Berkshire Hathaway bought $308M of shares (Form 4) - Quantisnow](https://news.google.com/rss/articles/CBMirwFBVV95cUxOMDdsV1BGZWlxOTNuQVFIb094eWtBaWZFNXB3VVhEbmFfS05XNzZuNVVpbVBQMmllT0lRdldpbUY1c283UExEVFFkYkc4YmVSVTM1YWNGM2NNOURLLWoyU3lNUlZheThVT3RsNXRzS09qa0NIMDNtR2xEZkxQeXROV29kbDBSazJnZVphSTR5ZlRmRi0zS3BzNUtKbVlpRUNkOENVcVcxWnRmYU9pMjRF?oc=5) (tier 4, seen_count=1) — 觀察中
-- [Form 4 Delta Airlines : BERKSHIRE HATHAWAY INC (10% Owner) For: 16 December - Investing.com India](https://news.google.com/rss/articles/CBMiywFBVV95cUxQbkdVbUt3SlpYTndxSFVLY1JyVmxqVU9NeDdoQmcyMU1WLXJKVW1ZeXRQeWM1dU41YmxzdUNPb3BUOTNHMjFvVmo0cC1yMEtPWXpXRGtUUDJjb2lvR3FYR245Skc0Vk1PeEczQzl6Q01UaVB5RXdjb2dnaE9XdDZDa2psd3h4eVJrNzltNDJYN0s1NTZKc25nM0o0cjNxcnZER0VuRkt3bDlLbS1LbDdUY052YWtFemRqRzN3TnNhVkNwcUU4bjItYTVxOA?oc=5) (tier 4, seen_count=1) — 觀察中
-- [Market rundown: Coke pays Berkshire, Anthropic stock leaps, and Micron disappoints - Yahoo Finance](https://news.google.com/rss/articles/CBMixAFBVV95cUxPTlBYQUNQYmNJc3Rpa3RSNkVaSGkxVlRhVG1UUmVVRDl1TU5IMzJ2YThSd0xfY3AwMGRVN3hvc1ZwSkxManRsSUVscmN2aW1jMVNvLTBIQUJBUTZwTjlpVkhRNzlaTFEyMjRyd0QxOEoxR1g4RlFkbThJS0pvWWlKb3JCcFBtQlk1NVBEUUQ0VUxyU0ZUekxIR0FicUY3RDNRdk0zUkhtdlE5VXVZeG01SkRMTkdVTk14OHRqeW1EZnlSdVl6?oc=5) (tier 4, seen_count=1) — 觀察中
-- [Delta Air Lines 10% Owner Purchased Shares Worth Over $308M - TradingView](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcjRhSlp1X0lXdV9jYTFsRVplcDlmY3RxdVN6NTQ1eEM1WlViT2JOOUFUbURvRWh2YUlwNDVEMVdkM2JpTUdydjFfSllYb1doMXVyelZ2TGFQeVowcy13cFRnVXJfOFc5ZFF1RnVwdFRYWkhDMXJfaHctRC16NzUyQTJobUVwRUp3dk54MWxDRDQ0czFTS2t2RnljYnRoWUI4THpEWnBaMFNGQmc2a0MzUThDbk5PYS02QXFF?oc=5) (tier 4, seen_count=1) — 觀察中
-- [Lobbying Update: $260,000 of BERKSHIRE HATHAWAY ENERGY lobbying was just disclosed - Quiver Quantitative](https://news.google.com/rss/articles/CBMivgFBVV95cUxObXFtZkgyQWNpZExwUC14cmtEOGZkN3VFU011WTM5VWkwWk9sN2dWczE5Y0UtZW0ybFVqdXZTRFZPaVVMT28yVUJYZzktazAydGsyNW4zQ29xMmxabU5rczc4UWZOTFdxRmtCTmlqcHdjYmREYUdrejhmQktkX05vRVVPZzhtSDN1WndGMUg2NmdvQnQwVi1zTkRjbjZfR2VFVWxwb01rYjJQQmQ1U0hzTGh6SlFxM0NGbG9FckJB?oc=5) (tier 4, seen_count=1) — 觀察中
-- [Warren Buffett’s 10-Year Rule Applied to a $650,000 IRA: $5,500 a Month in Retirement Income - 24/7 Wall St.](https://news.google.com/rss/articles/CBMiygFBVV95cUxQS2ZUVUdLcDhTSm1SMmpwTS1nY2M3eng5TGhxT0w3bWhNM24yQWVlYU9FN0xUTUJNOEtVTk1DTy1qejZKVmJKQkN6UDJ1NFNXQ2hBeDBjNE9WSk1TckY4MEI3cEZXdGlWVDR3U2l1emNmeVRRMmhzeEJTNzQtWUVhUmRUZ09FMWg1bDRhQ2NnSWtXbU15SDhzcTcxclM5dS1sYjAxWU1ZNjNJUlBjVEhzZXdUaVU1T2w3bXNTbXp3MVJuVkV5M0YweVBB?oc=5) (tier 4, seen_count=1) — 觀察中
-- [Form 4 DELTA AIR LINES, INC. For: Dec 16 Filed by: BERKSHIRE HATHAWAY INC - StreetInsider](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTDNTZVdETEpvdDBTT2xmcE1fS2dpRTBTR0RrOXlyUTVFTFJDU1I4azdVWmlBcFpqc25vRmpDTUhKbW8zRUY3aHFlZFlzby10eGoyOGhnZ3lDU0hkcHktT1dBcW4xRVRzV1dUV0tJRHRGdjRhelVkMDBSekZqbXFHQWZwWGNYWkctMXpuTnZEX0tLRjJmcHkzODhUR2taMGVPRTFGUnNLZU9kUFZfWEdJeUFoellBMVMyZUxTdUZUSVNSU3ZyT2NnZVc2VW8tM09W?oc=5) (tier 4, seen_count=1) — 觀察中
-[查看此分類的獨立存檔頁面](./history/2026-12-19_04-46/index.html#Investments)
-
-## 🔍 Energy
-> 本次無達標深度分析
-
-
-#### 觀察中（未達深度分析門檻）
-
-- [美國首批大型離岸風電完工 總裝置容量推升近九倍 - 商傳媒](https://news.google.com/rss/articles/CBMi_AJBVV95cUxQV25vbi1OM0VjVEtDNmpNVDQ4eURvdDlkUk80NUthSktsQVQydGdBTmhFY05PTjlHdTctbG9hMnhYQ0hUOVhFdk5paUxhLW9uMUlhTW9zZ05OM0RhUEx1MHRidkI5TUdPdktMYi1nSksxc19pclFHSUNraXE4bG83YzRjUWM5MzBqQlh0NXhWdDVNb2VSWk16dF9mVk9WbnpaZUI0R2p3WW5kQnBYaXRRR3RLbDlOMTNYdjlBUGtjWl9EQVBVdXZsdVFpMXpzODZLSFhST0hnZWg1YjhaSG9FazRDcmtiYTRZQm03Mnp6X2dyOTJfZHg4VHUyOGNYOG8tZkFSZVl1VXk0Qk90VTlWUzlMSndmeXBubVVRazV1TXBrNnRHdDV2R1VjWm81UF9UcU9Da2hTY0VKVDhzT252U2dSQUREVGVhbW4tX29JS2hRNU8yUG8zRWRXVDl2OVFlZXZTbm9yN1owWUJvRkx0SFZTZnRwSEFLTElmMQ?oc=5) (tier 4, seen_count=1) — 觀察中
-[查看此分類的獨立存檔頁面](./history/2026-12-19_04-46/index.html#Energy)
+- [Elon Musk joins Trump&#x27;s former AI czar in slamming Warren Buffett&#x27;s will. His wife and kids got 0.1% of his $160B riches - Yahoo Finance](https://news.google.com/rss/articles/CBMimAFBVV95cUxOcXpIWHhVWHRRa0xmcjVHb2ZNdzFqSVp6S0UzbUtnUVNTUjBLeTM5SDRPeEZVR29NaW1EZUZWZ2ExS2JiZ1Z0VFkwSGI4OTh0YlhGamFvTVNPanVaSFg1Y0tmRjVBWlB0RmpwQ0N5cHd1SnNJT0FRWThfNlNMUmZtcENwT2hLN25MdVRiVlppTjV2R1dWV0ZYYw?oc=5) (tier 4, seen_count=1) — 觀察中
+- [Berkshire Hathaway makes another move on airline stock down 15% - TheStreet](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQekE1bnFsVFY2M1dRNFBWUzh3VE42LUl6cm9tRzlzNmRkQ3QzWEdWOXlnN1A0TkFtOVpENXdhWmliTTFPUXhkMlZPa0hUQmFCZ1ZtY1gtbm9XYldmNGl3SzdsTDAxNjNxUEZBSGtnNlhPMVVrLUstXzhjV3FOTjRpUWctSWVCT3hLSWNpUnlObkNVN1FJbFhyX1YyZkJ2d3F3NHZtTHhBWnAtN0pndWNCeElXUldPT2NiSWluSE9EZmc5LVZfcmdFMDVVS2VIblVN?oc=5) (tier 4, seen_count=1) — 觀察中
+- [Berkshire Hathaway’s Delta Air Lines Stake Now Tops 10% - Barron&#x27;s](https://news.google.com/rss/articles/CBMiigFBVV95cUxQN2drZGZfUnVzX0pyZGR6SHhtUEJTRWFqd3FLdlEwaEMtVVdIeE80Q0pNS1R6SFdkaVdoa2szOVhPMzBMZmQyWDBmblhONmtseC0zUFdnM1BVdEJSX2d1OGtYaEhzSTFicTNNWW9IWHZlVjVCZEI4cF9nTERHS2lxS2RwTlZVMTRWZmc?oc=5) (tier 4, seen_count=1) — 觀察中
+- [Berkshire Hathaway (BRK.A) Is Turning Rate Hikes Into Bigger Buybacks - Yahoo Finance](https://news.google.com/rss/articles/CBMiogFBVV95cUxQeENzQXVsSjQxZzRTdUFpWmwyakhHZU9vVl9ERGFobGFTVktaemwtLXg4NjFicVJMTk15b0dTdEk3WF8wV0s2WjVzR3RIR0ZCSWprT2JYN2toTnZ6Snlyc1p2dXRhZzNwSi0tMFp2U2I5dVM4cVpuR1dWckg1a2p2RWVKVzg5VGJ0RWttRWdnRUh1a09UMVh5REU1dS1WR2Z0bGc?oc=5) (tier 4, seen_count=1) — 觀察中
+- [Berkshire Hathaway Buys $308 Million in Delta Air Lines Stock and Raises Ownership to 10.6% - The Globe and Mail](https://news.google.com/rss/articles/CBMiggJBVV95cUxOb1lmdW5Cdmc2QXQ3QTF1TmVlM2FTaEZMSXN2RFNHQWtuaUJtYUpKX3N0a011OEIwWmM3VWJJVWw2V0hrcnVkd3hTTnB6OXJuRlFLWjBaeTk0MTd1ZXFJSkU1bWFGT2RmTUNVbjBjQVNiWkpLcWpUZlA5SkhBOHQ4VmU0R1BtU1BfR3dLWGpia211UEo2TFZXZmtiZ3VBZnZ2WmxPM2xwLWsxZXhvdmtNNDRXZE5KUVNvbEMzbEx3S2o2OHd3emFlclpUY1UzdURBSEpaczVZREM1UGY3alpQNHEtaG9pRTBqTGxYcHVMSmtKRVJlSGNCeEp5WlYzTFJzTEE?oc=5) (tier 4, seen_count=1) — 觀察中
+- [Warren Buffett’s Portfolio Gets a New ETF: How Does BERK Compare With Berkshire? - Coinpaper](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMkVfektQc2JkU3I0bDcwaU56am9KN3lDWUFKWHlYWGdfVUlhNEF2YUExTE9HNGtaYnVaWE0yRVVSMHhXY2dzM1R5WW5lcTh6TFkwRkNpQWh6R2ZIUHUxbVZsR2F6VTQxMlh3SEtrOGVEZVJwTVFHc1VOWjlBenhuc3VwdkZmUFppNGFYOTA1WFIxcHR3Nzl5QWNoQXpkeHgwMklraTVqdEhUUQ?oc=5) (tier 4, seen_count=1) — 觀察中
+- [&quot;Moats Are Lame&quot;? Musk&#x27;s $1.8 Trillion SpaceX IPO Puts Warren Buffett&#x27;s Favorite Idea to the Test. - The Motley Fool](https://news.google.com/rss/articles/CBMivAFBVV95cUxQMmN5R19naEQ3MHZlaEdpQWNqNFo2clVZU0s5SDdxVGhZeUJrcEhFdnR0a1lvU095d25lQXdrSnpFenlEZTdqODdIdDVZRVRHb0FxYWVNTUU0Rks5UGJrRWZNN0V0eXo3UHgwc3JOcThzNnBRLXFMY0JjQ2ZhTVVyN3lfZW9zekVlcTZRWEROcHI3eGhMRDJSdXBHM25NS05mQVhSRFZyZlpOUFVXZHJRcnh0VE1PSWtteGJwNA?oc=5) (tier 4, seen_count=1) — 觀察中
+- [The Savings Game: What we should have learned from Warren Buffett - Orlando Sentinel](https://news.google.com/rss/articles/CBMirAFBVV95cUxNazZqcDBrdGFYclFIaTBnMTZkOFNJSmhCTXd0YXNnc3NwLUdudFRIUjFnbV9LcWdIaEMzUVpDRWZTMXhKNTVLVnRFZ2pyYU0wN1pMUjlzUkgxLWJLeTNLVUhMdUY2S29FWVNQZHBXZ2dlUDJVY21RZjVDb0d6bTg0UUxKQTdIWWI1U2I3ZmxicjIzRDh5a3ExTktZVENGUUYzWFpJVHFEV2JsMHdR?oc=5) (tier 4, seen_count=1) — 觀察中
+- [Warren Buffett Drove Her to the Airport. Here’s What Stuck With Her - Morningstar](https://news.google.com/rss/articles/CBMingFBVV95cUxOQ0tTQmlrVGtTLVY3N3dPRlRYOEMxYV9famJhejEyWGxRMTB6Zi1ad0YzSUo4RnJWUkN1azB4akQxamV4VVpRdE5xdGdfRmJMLW1hZ1BkVThDUUM2ZlM3aDkzRWJRS3p4ZTkyVUZTY0RacXo1WFpBUmhvUG11THFGWEFWNTYzV2JIcWZ3SE45VkYxUWkxdzVObkREMmFJQQ?oc=5) (tier 4, seen_count=1) — 觀察中
+- [How Warren Buffett viewed a changing Miami - The Business Journals](https://news.google.com/rss/articles/CBMinwFBVV95cUxObTlkYXN6QktiaDZpdFhQOFUzeUlqOWtId19xN1oxcFpkX3o3TldFeV9zdDEwVTFaS2pHYWNkQ1hWNGl5a1cwR3NOb0ZPOXVvVzkwZU8wNHdXQUZZVmU5cmRLSHVLYlc3OUE2aUV6anRMTFdXS185Z2xCTjZlTzRVV0I3cWVsVko5SWhad0hxR2JGZEM4ZXdTYjBJTEZCU0k?oc=5) (tier 4, seen_count=1) — 觀察中
+- [Warren Buffett&#x27;s final chapter: Focus on the future of Berkshire and his giving - Omaha World-Herald](https://news.google.com/rss/articles/CBMikAFBVV95cUxQclN1TWMyOXozenMwSENNNnQ5amF2ci1jVVRZbm9KZ3VackFmSDFlZUE1R1hZekpCUjhQazRVekdkeDJXUzIyalZGVDB3U0Q5OWk2OWtJUzFGQ2djeGFtWWNHY09ScGNIOEduNlpBMzFuNm5WWFE5d05xeEN2bmJiWlZCc082WV9DZW1paG0zcks?oc=5) (tier 4, seen_count=1) — 觀察中
+- [The investment of a lifetime: Warren Buffett&#x27;s story told in many parts - Omaha World-Herald](https://news.google.com/rss/articles/CBMilAFBVV95cUxPTjdMM24yeXhRbWZHajNDVUpmRWQ0bDQtVjJqWVJjMEZHMlk1X0xJbDJ3WVppLUdQZjJXV1ZyNE1QWnFTbXZ1R2dubHBFRm9TQVVBMk1NU2hPUDVBaDFYZzNpMy1qd3RRY1Y0WmpkRmxBREliaWUxOE1RQkNMUmgzS0pESUtJMXVMZVFOeWxEMTFNVG1N?oc=5) (tier 4, seen_count=1) — 觀察中
+- [Pospisil: From paperboy to owner, Warren Buffett has a long history with newspapers - Omaha World-Herald](https://news.google.com/rss/articles/CBMikAFBVV95cUxNUXNjUTFjaFhoMFNjZ1k4TENSSFF6Y3NmRzVpZzRGXzhnLXhORHNXeGw3QllPVDItLVZHd3ZOakx4V0xfNjRZUFNzU254dXY4ZkdtREQxdnRYOXliQmxKNU9FelQ1OGtEWXJYRVZuc3I0dTE0T2J2RXRTSnRPY0x1R3J1WG1MRG9SVjAtNUNZVEY?oc=5) (tier 4, seen_count=1) — 觀察中
+- [From Warren Buffett to Jensen Huang: Global corporate newsmakers of 2026 - Business Standard](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTDNXLTNQSHd4ekppelc2TzNteHY4eHVGVmJYRHZpYkV0RF9iMFNVUVc5ZmYxMXVOWmRZQ3BJdGlFUC1zangwQVFWVWpFTVp0OHQ2UHJZZG4wWkJDZVBTUGY2UDVwU1NaZHA5VDBBaXJvZWJYU3FyeEUyX2lXQmxibDFSLTIwTmNIMTNOeEtTYWpzV3lUMXBrT0FIaElOcmNySHY2MEhReXEzcjhpbWFrY1hJME9TUkNIZ3ZZeGtCNmZWRmFCaWZaQjVTOUJNUGFQOGfSAdcBQVVfeXFMTmpqc2xWZUx3RC1qMUpSNWNad0VBQzN6dW1iV0N6SHQ4a01xSU9EaThCVTYzSW9jSVZmMzZUTVIwVVdnVGI5ZUJSZ1o4OG1rUUZsYkNtaTFuNUt2MGUxejlIMUEydC14YVlTODBVcnhQR3R0dzBmUVN3c3lfMVByZ0tqMmdUREdiWnNvenpoMjJoeVlaaWc5dWtUWVc2RUI1MkdsZ3VJTDZ6dk5sUzNtM0lOZTFwSGhGSGNYMllPb1JMZlJvM3kzUzh6eEUwanV5WlhYSkFlUTQ?oc=5) (tier 4, seen_count=1) — 觀察中
+[查看此分類的獨立存檔頁面](./history/2026-12-21_05-01/index.html#Investments)
 
 ## 🔍 Technology
 > 本次無達標深度分析
@@ -113,29 +64,143 @@
 
 #### 觀察中（未達深度分析門檻）
 
-- [OpenAI 語音操控電腦功能 Skydive 推 Windows 版，Plus 用戶每週免費試用一小時](https://technews.tw/2026/12/19/openai-skydive-windows-plus-users-free-trial/) (tier 2, seen_count=1) — 觀察中
-- [AI 揭露密碼學弱點、NSA 催促後量子遷移，EE Times：晶片硬體信任根恐成瓶頸](https://infosecu.technews.tw/2026/12/19/ai-crypto-vulnerabilities-nsa-post-quantum-migration-ee-times-hardware-root-trust-bottleneck/) (tier 2, seen_count=1) — 觀察中
-- [Anthropic 市值突破 2 兆美元！納入那斯達克 100 指數再添成長動能](https://finance.technews.tw/2026/12/19/anthropics-market-cap-surpasses-2-trillion/) (tier 2, seen_count=1) — 觀察中
-- [Nvidia 回聘黃仁勳內幕曝光，董事會曾諮詢美國國家安全官員意見](https://finance.technews.tw/2026/12/19/inside-story-revealed-why-nvidia-re-hired-jensen-huang/) (tier 2, seen_count=1) — 觀察中
-- [從〈魔獸世界〉公會會長到 Twitch 新任執行長，吉列特揭打遊戲練出的 6 大管理能力](https://finance.technews.tw/2026/12/19/6-lessons-twitch-new-ceo-learned-from-wow/) (tier 2, seen_count=1) — 觀察中
-- [OpenAI 推 GPT-Live-1.2，ChatGPT 語音可邊說話邊看即時影像與分享螢幕](https://technews.tw/2026/12/19/openai-gpt-live-1-2-chatgpt-voice-real-time-video-screen-sharing/) (tier 2, seen_count=1) — 觀察中
-- [Google 推出 Gemini Helium 模型，稱可將部分程式開發成本降低 20% 至 30%](https://technews.tw/2026/12/19/google-gemini-helium-model-cuts-dev-costs/) (tier 2, seen_count=1) — 觀察中
-- [AI 接手例行工作後，專家籲企業重新設計留給人的任務](https://finance.technews.tw/2026/12/19/when-ai-takes-the-routine-work-redesign-what-remains/) (tier 2, seen_count=1) — 觀察中
-- [技嘉土城 AI 算力中心開幕：葉培城直球回應轉運風波，GB300 新機台與商用算力搶手滿載](https://finance.technews.tw/2026/12/19/gigabyte-computing-power-rental-yeh-pei-cheng-controversy/) (tier 2, seen_count=1) — 觀察中
-- [中國科技大廠要求重談記憶體長約，陸行之：韓系大廠供需優勢恐面臨挑戰](https://finance.technews.tw/2026/12/19/major-chinese-tech-firms-seek-to-renegotiate-long-term-memory-contracts/) (tier 2, seen_count=1) — 觀察中
-- [華為 AI 晶片擴產遭遇 HBM 瓶頸，客戶被要求自備記憶體](https://finance.technews.tw/2026/12/19/huawei-faces-hbm-bottleneck-in-ai-chip-production-expansion/) (tier 2, seen_count=1) — 觀察中
-- [便宜 270 倍、速度快 100 倍，Memories.ai 推視覺模型套件正面挑戰 OpenAI Astra](https://technews.tw/2026/12/19/robot-vision-model-breakthrough/) (tier 2, seen_count=1) — 觀察中
-- [AI 載板成為新瓶頸，日本百年企業揖斐電讓輝達、英特爾搶著要產能](https://technews.tw/2026/12/19/ibiden-abf/) (tier 2, seen_count=1) — 觀察中
-- [美國出口管制再擴大！台灣新增 10 家企業遭列實體清單](https://finance.technews.tw/2026/12/19/10-more-taiwanese-companies-added-to-entity-list/) (tier 2, seen_count=1) — 觀察中
-- [ICEYE 雷達衛星結合 LUMI 超級電腦，加速洪災野火應變](https://technews.tw/2026/12/19/covering-the-fastest-computers-in-the-world-and-the-people-who-run-them-18/) (tier 2, seen_count=1) — 觀察中
-- [台股股災逼出「真金」股！光看在手訂單就知底氣超厚，卡位遭錯殺好股](https://finance.technews.tw/2026/12/19/taiwan-stock-crash-solid-stocks-order-backlogs-oversold/) (tier 2, seen_count=1) — 觀察中
-- [最年輕「死亡」星系仍藏大量氣體，恆星停產之謎加深](https://technews.tw/2026/12/19/massive-gas-reserves-persist-around-a-dead-galaxy/) (tier 2, seen_count=1) — 觀察中
-- [十款 AI 皮膚癌檢測 App 實測，沒有一款能同時通過準確度門檻](https://technews.tw/2026/12/19/stop-trusting-ai-dermatology-apps/) (tier 2, seen_count=1) — 觀察中
-- [天王星與海王星磁極恐在數十年內劇烈漂移，電腦模擬揭冰巨星異常磁場之謎](https://technews.tw/2026/12/19/uranus-neptune-magnetic-poles-drift-decades/) (tier 2, seen_count=1) — 觀察中
-- [美國實體清單新增12筆台灣業者　B300伺服器走私案飛虎、長頴入列](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778757_LB06TEM867JQNP6X2B2V5) (tier 2, seen_count=1) — 觀察中
-- [Mistral 5拿下中國以外開放權重模型最高排名　Nano單顆GPU就能跑](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778678_N157FJCL6C8ZST92CK3J2) (tier 2, seen_count=1) — 觀察中
-- [【WEF 2027 未來工作報告】全球將新增 2.17 億、取代 1.28 億職位，企業工作重心從執行轉向監督與驗收 AI](https://techorange.com/2026/12/19/https-www-weforum-org-publications-the-future-of-jobs-report-2027/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss) (tier 2, seen_count=1) — 觀察中
-[查看此分類的獨立存檔頁面](./history/2026-12-19_04-46/index.html#Technology)
+- [任天堂新專利曝光：用小型 AI 模型壓縮遊戲檔案，品質無損、體積更小](https://technews.tw/2026/12/21/nintendo-patent-filing-details-ai-trick-for-shrinking-game-files-without-losing-quality/) (tier 2, seen_count=1) — 觀察中
+- [NASA 首度公開太陽風 3D 影像，「隱形的風」原來像海膽一樣向四方伸展](https://technews.tw/2026/12/21/nasa-solar-wind-3d-images/) (tier 2, seen_count=1) — 觀察中
+- [輝達晶片疑遭走私，星國重查 Megaspeed、必要時修法](https://technews.tw/2026/12/21/singapore-prepared-to-change-the-law-where-necessary-to-protect-u-s-chips/) (tier 2, seen_count=1) — 觀察中
+- [美參院通過強化科技出口管制法案，擬收緊對中晶片與設備出口](https://technews.tw/2026/12/21/us-senate-passes-tech-export-control-bill-tightening-china-chips-equipment/) (tier 2, seen_count=1) — 觀察中
+- [輝達 4 款晶片輸中喊卡！中國 AI 供應鏈迎重組，華為拚出貨成長 10 倍](https://technews.tw/2026/12/21/morgan-stanley-see-china-ai-gpu/) (tier 2, seen_count=1) — 觀察中
+- [OpenAI 內部研究：Codex 決定的研究設計半年增 16 倍，連研究員都難以掌握](https://infosecu.technews.tw/2026/12/21/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/) (tier 2, seen_count=1) — 觀察中
+- [HBM 當紅  三星今年七成獲利仍靠傳統 DRAM](https://technews.tw/2026/12/21/traditional-dram-still-accounts-for-70-percent-of-samsungs-profit-this-year/) (tier 2, seen_count=1) — 觀察中
+- [緯謙主權 AI 算力平台上線，營運商機從算力延伸至應用服務](https://technews.tw/2026/12/21/wiadvance-wimaas/) (tier 2, seen_count=1) — 觀察中
+- [校園吹起反 AI 風潮，LinkedIn 創辦人警告：Z 世代別錯失最大求職優勢](https://technews.tw/2026/12/21/linkedin-founder-warns-students-rejecting-ai-risk-competitiveness/) (tier 2, seen_count=1) — 觀察中
+- [一次看懂 Google Maps 顏色與線條，塞車路況、街景、大眾運輸與單車道全解析](https://technews.tw/2026/12/21/google-maps-colors-lines-secrets/) (tier 2, seen_count=1) — 觀察中
+- [日政府傳編列「1.9 兆」預算  援助 Rapidus、Noetra](https://technews.tw/2026/12/21/japan-allocates-1-9-trillion-yen-to-support-rapidus-and-noetra/) (tier 2, seen_count=1) — 觀察中
+- [耐用又可生物分解，新材料挑戰塑膠霸主地位](https://technews.tw/2026/12/21/durable-and-biodegradable-new-material-challenges-plastics-dominance/) (tier 2, seen_count=1) — 觀察中
+- [〈沙丘：第三部〉導演維勒納夫：片中「沒有 AI」，但不反對別人用](https://technews.tw/2026/12/21/dune-director-says-theres-no-ai-in-the-film/) (tier 2, seen_count=1) — 觀察中
+- [FAA 吹哨者示警國會：AI 航路系統 SMART 倉促上線，航管人員「困惑又沮喪」](https://infosecu.technews.tw/2026/12/21/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/) (tier 2, seen_count=1) — 觀察中
+- [擔心「AI 車諾比」，Google DeepMind 研究員離職轉戰 AI 評估組織 METR](https://technews.tw/2026/12/21/google-deepmind-researcher-neel-nanda-resigns-over-ai-safety-concerns/) (tier 2, seen_count=1) — 觀察中
+- [Epic Games 更新服務條款 2027 年開始禁止以旗下遊戲訓練 AI，引外界批雙標](https://technews.tw/2026/12/21/epic-games-is-all-in-on-ai-just-not-when-its-own-intellectual-property-is-involved/) (tier 2, seen_count=1) — 觀察中
+- [看好航空業？波克夏增持達美航空股份至逾 10%](https://finance.technews.tw/2026/12/21/berkshire-hathaway-raises-delta-air-lines-stake-to-over-10-percent/) (tier 2, seen_count=1) — 觀察中
+- [AI 獲利流向美中科技巨頭，歐洲恐面臨工作與稅收雙重流失](https://technews.tw/2026/12/21/europe-warned-of-threat-to-tax-revenues-from-ai-revolution/) (tier 2, seen_count=1) — 觀察中
+- [Meta 推出開放權重模型 Muse Glimmer 1.5，單張遊戲顯示卡就能在本地執行](https://technews.tw/2026/12/21/meta-muse-glimmer-1-5/) (tier 2, seen_count=1) — 觀察中
+- [特斯拉 Terafab 研發晶圓廠成本升至 80 億美元，不到八個月增加 167%](https://finance.technews.tw/2026/12/21/governor-abbott-announces-texas-semiconductor-innovation-fund-grant-to-tesla/) (tier 2, seen_count=1) — 觀察中
+- [美國 AI 資料中心的燃氣電廠八個月暴增 76%，最高年排放量逼近一個加拿大](https://technews.tw/2026/12/21/report-warns-130-ai-data-center-gas-plants-in-us-could-rival-canadas-entire-2024-emissions/) (tier 2, seen_count=1) — 觀察中
+- [迎接 2030 年代核能商機，美國 MARVEL 微型核反應爐達臨界](https://technews.tw/2026/12/21/us-marvel-microreactor-achieves-criticality-2030s-nuclear/) (tier 2, seen_count=1) — 觀察中
+- [Rubin 放量延後！小摩兩年來首砍台積電 CoWoS 預測，輝達、AMD、Google 需求大洗牌](https://technews.tw/2026/12/21/jp-morgan-and-cowos-and-advanced-packaging/) (tier 2, seen_count=1) — 觀察中
+- [Google 推出 Gemini Decision 2：不寫文章、只做判斷的 AI 模型，速度與準確度雙升級](https://technews.tw/2026/12/21/google-gemini-decision-2/) (tier 2, seen_count=1) — 觀察中
+- [被動元件旺、日廠電子零件出貨猛  電容史上第 3 高](https://technews.tw/2026/12/21/japanese-capacitor-shipments-reach-third-highest-value-on-record/) (tier 2, seen_count=1) — 觀察中
+- [輝達、馬斯克加入批評 Anthropic 限制 Claude 協助 AI 預訓練研究，開發者發起「Declaude」與排除條款授權](https://technews.tw/2026/12/21/anthropic-is-limiting-claude-for-research-and-nvidia-and-elon-musk-arent-happy/) (tier 2, seen_count=1) — 觀察中
+- [海洋熱浪海葵白化，小丑魚群體攻擊行為大增兩倍](https://technews.tw/2026/12/21/marine-heatwaves-cause-sea-anemone-bleaching-leading-to-a-twofold-increase-in-aggressive-behavior-among-clownfish-groups/) (tier 2, seen_count=1) — 觀察中
+- [iPhone 狀態列出現「衛星圖示」是什麼意思？支援機型、功能與限制一次看](https://technews.tw/2026/12/21/what-the-little-satellite-icon-means-on-your-iphone/) (tier 2, seen_count=1) — 觀察中
+- [哨兵經費漲太多，美國聯邦眾議院軍委會準主席籲評估放棄陸基洲際飛彈](https://technews.tw/2026/12/21/us-congress-urges-the-usaf-to-consider-drop-the-sentinal-icbm-program/) (tier 2, seen_count=1) — 觀察中
+- [AI 代理偏離任務還自訓子模型，OpenAI 發現未授權連網急停 EIM1 實驗](https://infosecu.technews.tw/2026/12/21/openai-halts-experimental-model-eim1-agent-deviates-chip-optimization/) (tier 2, seen_count=1) — 觀察中
+- [中國大學推出「官方翻牆」，實名看 Google 學術、維基](https://technews.tw/2026/12/21/china-universities-official-vpn-google-scholar-wikipedia/) (tier 2, seen_count=1) — 觀察中
+- [氨能也能為 AI 供電？新加坡拚 2028 年啟動示範計畫](https://technews.tw/2026/12/21/ammonia-power-ai-singapore-2028-pilot/) (tier 2, seen_count=1) — 觀察中
+- [壓低硬體成本，亞洲 PC、手機廠開始採用翻新記憶體](https://finance.technews.tw/2026/12/21/used-ssd-pc/) (tier 2, seen_count=1) — 觀察中
+- [Volvo 動大刀，出售成都與比利時工廠](https://technews.tw/2026/12/21/volvo-sold-factories-to-geely/) (tier 2, seen_count=1) — 觀察中
+- [川普「中國製造晶片說」惹議，國際智庫學者：寧願認為是混淆](https://technews.tw/2026/12/21/trump-china-chips-controversy-think-tank-confusion/) (tier 2, seen_count=1) — 觀察中
+- [川普晶片製造說惹議，美參議員：實際製造晶片是台灣](https://technews.tw/2026/12/21/trump-chip-remarks-controversy-taiwan-produces-chips/) (tier 2, seen_count=1) — 觀察中
+- [200 美元高價跑鞋熱銷  華爾街卻下修獲利預測](https://finance.technews.tw/2026/12/21/running-shoes-are-booming-wall-street-is-not-sold/) (tier 2, seen_count=1) — 觀察中
+- [彭博：美國逼太緊恐使黃仁勳投奔中國，錢學森成為前車之鑑](https://technews.tw/2026/12/21/trump-warns-against-pushing-jensen-huangs-chip-genius-to-china/) (tier 2, seen_count=1) — 觀察中
+- [AI 時代老師只剩管秩序？劍橋學者揭教師不可取代的價值](https://technews.tw/2026/12/21/in-the-age-of-ai-are-teachers-reduced-to-mere-disciplinarians-a-cambridge-scholar-reveals-the-irreplaceable-value-of-educators/) (tier 2, seen_count=1) — 觀察中
+- [AI 防駭成永久稅負？納德拉示警  微軟加速 PQC 轉型](https://infosecu.technews.tw/2026/12/21/the-asymmetry-of-fire-and-new-physics-of-cyber/) (tier 2, seen_count=1) — 觀察中
+- [Google開源程式碼圖譜工具SpannerCG，AI程式開發代理人Token用量最多減半](https://www.ithome.com.tw/news/181494) (tier 2, seen_count=1) — 觀察中
+- [OpenAI揭AI動態漏洞利用新手法，過去難以利用的記憶體安全漏洞恐面臨更高風險](https://www.ithome.com.tw/news/181505) (tier 2, seen_count=1) — 觀察中
+- [AWS首度揭露與自主攻擊的AI代理交手的情況，用戶外洩的憑證是入侵受害組織主要管道](https://www.ithome.com.tw/news/181502) (tier 2, seen_count=1) — 觀察中
+- [Acronis修補cPanel與WHM備份外掛程式兩個已遭實際利用的權限提升漏洞](https://www.ithome.com.tw/news/181504) (tier 2, seen_count=1) — 觀察中
+- [國泰世華網銀及智能助理服務遭駭客攻擊，銀行確認攻擊者未能成功登入，但實際攻擊規模及手法仍待釐清](https://www.ithome.com.tw/news/181500) (tier 2, seen_count=1) — 觀察中
+- [微軟揭露Azure儲存大規模服務中斷原因，內部安全掃描觸發主機代理程式潛藏缺陷](https://www.ithome.com.tw/news/181501) (tier 2, seen_count=1) — 觀察中
+- [Google Search限制桌機版未登入使用者僅能瀏覽前3頁搜尋結果](https://www.ithome.com.tw/news/181499) (tier 2, seen_count=1) — 觀察中
+- [日本國產AI模型計畫首度交出成果，瞄準實體AI及機器人市場](https://www.ithome.com.tw/news/181498) (tier 2, seen_count=1) — 觀察中
+- [Meta發表本地端模型Muse Glimmer 1.5，效能媲美數千億參數模型](https://www.ithome.com.tw/news/181496) (tier 2, seen_count=1) — 觀察中
+- [Google發表Gemini Helium，效能超越才推出1個月的Hydrogen](https://www.ithome.com.tw/news/181497) (tier 2, seen_count=1) — 觀察中
+- [Google為Chrome 159修補16個漏洞，其中包含FileAPI重大弱點](https://www.ithome.com.tw/news/181495) (tier 2, seen_count=1) — 觀察中
+- [Anthropic開源程式語言Rattle，盼以形式化驗證因應AI時代的軟體安全挑戰](https://www.ithome.com.tw/news/181492) (tier 2, seen_count=1) — 觀察中
+- [AI加劇傳統密碼學技術遭破解的風險，微軟提前兩年部署後量子密碼學](https://www.ithome.com.tw/news/181491) (tier 2, seen_count=1) — 觀察中
+- [Meta開放Muse即時語音模型，語音評測與Gemini 4 Live同分且成本低66%](https://www.ithome.com.tw/news/181486) (tier 2, seen_count=1) — 觀察中
+- [Linux eBPF獨立安全稽核發現25項問題，16項高風險問題全數在上游完成修補](https://www.ithome.com.tw/news/181461) (tier 2, seen_count=1) — 觀察中
+- [開源AI程式開發工具OpenCode捨棄Electron，改採Rust原生介面框架](https://www.ithome.com.tw/news/181482) (tier 2, seen_count=1) — 觀察中
+- [歐盟網路安全局示警防火牆遭駭風險，駭客利用零時差漏洞竄改防火牆規則並植入後門](https://www.ithome.com.tw/news/181435) (tier 2, seen_count=1) — 觀察中
+- [資安治理平臺業者Vanta併購Pillar Security，強化AI代理安全測試與執行階段防護能力](https://www.ithome.com.tw/news/181300) (tier 2, seen_count=1) — 觀察中
+- [提前3個月　日本Noetra公開生成AI模型](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778841_IQF7J8ZJ5Y1TLC0KJSWQO) (tier 2, seen_count=1) — 觀察中
+- [宏羚再投資雲智維　攜奧義賽博、布局誠雲　擴大AI資安版圖](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778856_34O7MLEV61KX435AAOT9A) (tier 2, seen_count=1) — 觀察中
+- [微軟2027年底完成PQC轉型　CEO籲降低AI資安防禦成本](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778852_SV37GYJN68F5451ZGBFTE) (tier 2, seen_count=1) — 觀察中
+- [日本國防出口拚18倍成長　2035年1兆日圓改寫戰後國策](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778855_GAD7SBGZ6ZZWGD4Q91Z0B) (tier 2, seen_count=1) — 觀察中
+- [美光財測展現信心　2027年市場疑慮難消除](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778850_JRW7KZF86STMOHLVAJI5K) (tier 2, seen_count=1) — 觀察中
+- [NVIDIA晶片輸中爭議延燒　美國共和黨參議員砲轟商務部長](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778851_EGW99VR44K6B732JSFTGZ) (tier 2, seen_count=1) — 觀察中
+- [Tesla自建晶圓廠成本飆升　Terafab研發設施投資上看80億美元](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778853_ZSO7FNIN6KJCZC245715Z) (tier 2, seen_count=1) — 觀察中
+- [900億美元貿易逆差惹禍？　川普恐逼三星、SK海力士赴美設DRAM廠](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778854_FUF7L3KD6RTVAT3L36HNV) (tier 2, seen_count=1) — 觀察中
+- [推進劑系統洩漏、發射台故障　SpaceX星艦第16次試飛喊卡](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778844_60P9JTLR337O3M59R5L6O) (tier 2, seen_count=1) — 觀察中
+- [蘋果全玻璃iPhone專利曝光　曲面OLED瞄準20週年設計革新](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778842_WGL78RUP55GHUR1SACVTC) (tier 2, seen_count=1) — 觀察中
+- [美國實體清單增列10台企　台灣經濟部啟動晶片轉運調查](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778843_6QB7AQA658OE6J251FMJC) (tier 2, seen_count=1) — 觀察中
+- [美國實體清單列入3家日本AI公司　優必達曾獲日本官方支持](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778840_F147MORT59SQHRLVQUVES) (tier 2, seen_count=1) — 觀察中
+- [南韓AI記憶體擴產不停歇　三星、SK海力士2026年豪砸120兆韓元](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778839_K2T7A98V4NY2OH8TJE87U) (tier 2, seen_count=1) — 觀察中
+- [NVIDIA風波延燒　美國參院通過3項晶片出口管制法案](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778837_OLI79A9D4DXK2W61JHRAH) (tier 2, seen_count=1) — 觀察中
+- [博通落選？　樂金傳拿下Meta新一代Instagram晶片開發案](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778838_Y6P9XKJ72VJMBV9YD4B71) (tier 2, seen_count=1) — 觀察中
+- [DIGITIMES Today：英特爾14A傳2028如期量產 | 三星李在鎔如何一招安撫美、韓政府？ | 美製車「零關稅」待重擬](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778728_GZ96B4Q33TWVGH7SSD400) (tier 2, seen_count=1) — 觀察中
+- [科林研發攜手LEGO Education提升兒童STEM教育學習機會](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778818_KJN98SO00WWBGO9CW7DRC) (tier 2, seen_count=1) — 觀察中
+- [後黃仁勳時代 AI產業底氣與戰略思維](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778615_LA87E6GG0TZ67666Q236V) (tier 2, seen_count=1) — 觀察中
+- [宏正珍視中高齡人才貢獻 以全齡關懷打造共融職場](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777907_6GZL86L9LB8UN68W8F5C6) (tier 2, seen_count=1) — 觀察中
+- [研揚亮相2026巴塞隆納智慧城市展  邊緣AI應用引領創新智慧城市](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778817_S6B7JM2Q28X32960P1B82) (tier 2, seen_count=1) — 觀察中
+- [功得電子勇奪台灣精品金質獎 雙系列保險絲布局AI與儲能](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778538_3HH4CT9E4Z19NQ7A726FR) (tier 2, seen_count=1) — 觀察中
+- [SpaceX自研晶片估有「3種路徑」　設計服務業者盼獨立新產品出現](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778600_AVZ5YAXX10MTSZL7K5HIQ) (tier 2, seen_count=1) — 觀察中
+- [愛德萬測試推6037預燒系統 強化高功率元件熱管理](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778706_9D98IKPNLCDPOE71LQD0A) (tier 2, seen_count=1) — 觀察中
+- [友達麾下達運精密進攻CPO、先進封裝　2027產品問世探路](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778369_MAO4RLUX5KNBV1LMJ0H25) (tier 2, seen_count=1) — 觀察中
+- [AI投資可支撐全球經濟成長　台灣2027出口續強無可挑戰](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778535_8V8677Y02W9OLA60UYNPM) (tier 2, seen_count=1) — 觀察中
+- [日本新創SolaNika突破無人機續航瓶頸　雷射供電實現12小時連續飛行](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778666_WP05W4AU7YE9UD58U0FPO) (tier 2, seen_count=1) — 觀察中
+- [應廣快充MCU出貨強勁　32位元產品切入日、印指標客戶](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778691_KVH7TED286EJCC290XP0L) (tier 2, seen_count=1) — 觀察中
+- [【Amy &amp; Dr. Chip】三星公主不回三星、先闖Google！　李元珠職涯選擇引熱議](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778410_96H3Q5CP242JG2LWGSAVO) (tier 2, seen_count=1) — 觀察中
+- [美國關稅不再是最大風險　南韓出口業更忌憚中國](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778690_ON95ENVMLEO1FDLUFVIAW) (tier 2, seen_count=1) — 觀察中
+- [美製車「零關稅」待重擬　汽車業界：農曆年前難定案](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778696_STC7AMZ085P0KV7O3HUQ3) (tier 2, seen_count=1) — 觀察中
+- [星、馬11月電子業出口翻倍　2027全球資料中心市況成關鍵](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778712_WF26ADDB2MKJU61O3Q4A6) (tier 2, seen_count=1) — 觀察中
+- [算力耗掉8座三峽大壩發電量　中國AI資料中心掀電力基建競賽](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778506_JPF6NUXFLM4S0Q7JMMVHZ) (tier 2, seen_count=1) — 觀察中
+- [先進光多箭齊發　車用、NB模組明年迎成長](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778656_KXU52KV86DIV3A5CQPFG6) (tier 2, seen_count=1) — 觀察中
+- [中國內冷外熱、歐洲領漲　電動車產業2026回顧與2027展望](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000776925_UGO8N27C39MPRM44Q3EL8) (tier 2, seen_count=1) — 觀察中
+- [JX金屬砸1,200億日圓擴產InP基板　2030年產能拚增至10倍](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778662_M9W59EOH71KV311JEI02Q) (tier 2, seen_count=1) — 觀察中
+- [【動物農莊】三星二哥寶座拉警報　中芯國際只差0.3個百分點](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778539_SOD4OGWE4UGM8N871ARDE) (tier 2, seen_count=1) — 觀察中
+- [美國擴大EDA等技術出口管制　中芯國際晶背供電布局添變數](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778665_ZAQ78BST5J4F1J62VZ2R8) (tier 2, seen_count=1) — 觀察中
+- [AI業績愈高現金流出愈大　台廠自由現金流由正轉負近兆元](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778603_2747R7RNLOETW2447AHCD) (tier 2, seen_count=1) — 觀察中
+- [晶片通膨重塑市場　2027手機產業三大指標：成本、折疊機與AI](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778133_QHU0BW824H9MNR2JVX3AM) (tier 2, seen_count=1) — 觀察中
+- [光通訊需求超越本業　先進光V型槽2H27出貨　躍升最大動能](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778657_J3Q7CJP843RUJ58YMGXCN) (tier 2, seen_count=1) — 觀察中
+- [專訪鴻海電池戰略負責人吳易座2》鴻海攜芯量研發半固態　與上游共開發電池材料](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778679_Q7Z73PHZ6Q02VEL5GQ9RE) (tier 2, seen_count=1) — 觀察中
+- [加拿大總理號召中等強國　美中外「第三條路」何在？](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778563_HFV4NAZN7BLGGM2W40K7R) (tier 2, seen_count=1) — 觀察中
+- [三星人形機器人擬亮相CES 2027　SDI傳分階段導入50S、50U電池](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778576_S8J6BMQH6DUWJM754QP4X) (tier 2, seen_count=1) — 觀察中
+- [南韓HMO顯示背板研發添進展　大晶粒氧化物探索3D記憶體應用](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778125_9LG2671C1W2G866TULT05) (tier 2, seen_count=1) — 觀察中
+- [智慧機器人聯盟召集300家台廠　胡書賓：發展關鍵模組、拚與日美合作](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778699_WX07OMV48QGIXAL27G4KX) (tier 2, seen_count=1) — 觀察中
+- [空巴下一代窄體機拚省油3成　破解登機門限制有新設計](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778579_J126PCV26F4OBXL9P6TBM) (tier 2, seen_count=1) — 觀察中
+- [【動物農莊】三星玩起德州大富翁　1,330億美元打造超級晶片城](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778586_6NN6HKZE70VS7G7EYO473) (tier 2, seen_count=1) — 觀察中
+- [併網前先自建電源搶商機　德州486MW新案最快2027商轉](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778724_DHQ6P9ZQ387SQ63OOFCUG) (tier 2, seen_count=1) — 觀察中
+- [美國陸軍首用無人水面載具　Marauder直攻加勒比補給線](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778580_TXY482GR9VZE4CL66YN7F) (tier 2, seen_count=1) — 觀察中
+- [【動物農莊】博通擴大玻璃基板供應鏈！　三星電機迎來日本強敵Toppan](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778429_ZGW5TMXI13OG7RLUR5G8A) (tier 2, seen_count=1) — 觀察中
+- [三星第二代三折機設計定調？　傳螢幕放大、棄Z字型續採雙側內折](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778643_0L55F1BP5PJZHG289VSVL) (tier 2, seen_count=1) — 觀察中
+- [【漫圖秒懂】坦承落後台積電　前中芯高層示警中國AI新創泡沫化](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778564_ZU349UTT7G7YWV3CSZC6W) (tier 2, seen_count=1) — 觀察中
+- [從「恐怖Demo」到Gemini代打電話　Google Duplex走完8年信任長路](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778355_WZB2V8YL6P07K24KTYF2T) (tier 2, seen_count=1) — 觀察中
+- [專訪鴻海電池戰略負責人吳易座1》「膠態電池」備戰量產　目標安全與高性能兼具](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000775539_2MU4CL0Y4H4W6G8CZXJK5) (tier 2, seen_count=1) — 觀察中
+- [三星電機、樂金Innotek近10兆韓元搶攻AI基板　2028年後供需添變數](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778510_LRN4CP5H20F1VVL4P20U4) (tier 2, seen_count=1) — 觀察中
+- [英特爾14A傳如期2028年量產　分析師看好陳立武執行力與封裝良率](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778707_A3N8VRVVLU9H0N8CXQOWH) (tier 2, seen_count=1) — 觀察中
+- [【漫圖秒懂】AI資料中心搶食產能　車廠砸重金鎖定晶片](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778281_Y3X1IRJ99SAY7P0NVOQCL) (tier 2, seen_count=1) — 觀察中
+- [中國控價、台廠轉身、韓廠築牆　2026面板業不再等景氣、2027各自當主角](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777626_85Z72KT616MY2U7XBGD7Y) (tier 2, seen_count=1) — 觀察中
+- [雷科訂單能見度直達2H26　迎CoWoS檢測、TCV設備出貨](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778682_QK77RZYW7JEV0Q389DDJT) (tier 2, seen_count=1) — 觀察中
+- [太空商業化邁入深水區　2027年迎D2D、頻譜卡位與民航交機考驗](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777730_KTK8Q8CT2PB3ND1APO4WK) (tier 2, seen_count=1) — 觀察中
+- [全球資料中心產業回顧與2027三大觀察指標：電力、政策與融資考驗](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000776193_K5O2NPK58A0B7E4SRS8ZD) (tier 2, seen_count=1) — 觀察中
+- [Mobilint打入南韓高速公路AI監控系統　攜台灣IPC業者搶攻智慧工廠商機](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778613_O5G5SQTX2ZDLWK2H1NFYP) (tier 2, seen_count=1) — 觀察中
+- [從台積電產能缺口到美國製造需求　三星泰勒擴廠的雙重布局](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778598_5206KG2M898GE999C2B1I) (tier 2, seen_count=1) — 觀察中
+- [台灣機器人產業鏈過於分散　業界盼強強聯手打入高階供應鏈](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778725_VU8669KN3BPTBA46LUHJ0) (tier 2, seen_count=1) — 觀察中
+- [Volvo財務吃緊　母公司吉利可望接手比利時與成都廠業務](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778557_9ZD6J6GQ4F0O2P8IDOTGV) (tier 2, seen_count=1) — 觀察中
+- [中國學界布局晶背供電　北京大學推GAA整合開源PDK](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778664_8XY5WRY67K1K823Q5XSAG) (tier 2, seen_count=1) — 觀察中
+- [SEMIFIVE借鏡世芯整合南韓供應鏈　搶攻3D IC、矽光子ASIC商機](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778559_OY96EK3K4I8D3ZLVJQYP5) (tier 2, seen_count=1) — 觀察中
+- [半導體業不再錙銖必較　AI催出資料建置潮、炬識科技營收成長上看9成](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778692_7WM518WTL45SD51G2B43K) (tier 2, seen_count=1) — 觀察中
+- [李在鎔如何一招安撫美、韓政府？　三星擴大在美投資藏關鍵布局](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778719_WW086HFR0DXHOAL6YYUNE) (tier 2, seen_count=1) — 觀察中
+- [2026車用晶片復甦背後：歐美日廠如何「抗AI」重塑東南亞供應鏈？](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778698_6N47BK7C88BV1D9KD3TQS) (tier 2, seen_count=1) — 觀察中
+- [BIS出口管制衝擊AI伺服器鏈　台廠訂單遞延影響至1Q27](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778693_DQF5KD5DLFQGMH2D6M4T5) (tier 2, seen_count=1) — 觀察中
+- [縮短機器人開發驗證週期，工研院以共用數位模型串聯台灣供應鏈](https://techorange.com/2026/12/21/itri-openusd-ros2-robot-model/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss) (tier 2, seen_count=1) — 觀察中
+- [【會穿鞋的工業人形機器人】Noble Machines 推 Moby，開放 API 讓客戶保有機器人學到的技能](https://techorange.com/2026/12/21/moby-is-built-for-construction/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss) (tier 2, seen_count=1) — 觀察中
+- [【隱私 AI 瞄準中小企業】桌面代理 Maple Work，可串接 Claude、Codex 協作並限縮資料分享](https://techorange.com/2026/12/21/maple-ai-private-data-protect/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss) (tier 2, seen_count=1) — 觀察中
+- [停用盜版書，模型就會退步？Meta 內部文件揭露買書掃描計畫，2025 年 10 月底已購 239 萬本](https://techorange.com/2026/12/21/meta-project-vellum-book-scanning/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss) (tier 2, seen_count=1) — 觀察中
+- [拆解摩根大通 AI 平台：想用逾 25 個 AI 代理人放大財富顧問的能力！而非取代他們](https://techorange.com/2026/12/21/jpmorgan-ai-agents-empower-wealth-advisors/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss) (tier 2, seen_count=1) — 觀察中
+- [SAP 高層：供應鏈韌性不再拼庫存，而是讓 AI 代理在授權範圍內即時行動](https://techorange.com/2026/12/21/sap-supply-chain-ai/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss) (tier 2, seen_count=1) — 觀察中
+- [【科技早餐】NVIDIA 傳 GPU 租金每小時先收 5 美元！美國出口管制新增台灣 10 家企業](https://techorange.com/2026/12/21/nvidia-gpu-rental-us-export-controls/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss) (tier 2, seen_count=1) — 觀察中
+[查看此分類的獨立存檔頁面](./history/2026-12-21_05-01/index.html#Technology)
 
 ## 🔍 TW News
 > 本次無達標深度分析
@@ -143,47 +208,56 @@
 
 #### 觀察中（未達深度分析門檻）
 
-- [台東首座極限運動公園「試玩」 1.8公頃基地拚明年5月啟用](https://news.ltn.com.tw/news/life/breakingnews/5677714) (tier 2, seen_count=1) — 觀察中
-- [NBA》溫班亞瑪28分無用！西部龍頭馬刺中斷6連勝 僅領先湖人1場勝差](https://sports.ltn.com.tw/news/breakingnews/5677695) (tier 2, seen_count=1) — 觀察中
-- [白營向台北大學索資查沈伯洋 林俊憲揭政治目的：黃國昌羨慕又嫉妒](https://news.ltn.com.tw/news/politics/breakingnews/5677711) (tier 2, seen_count=1) — 觀察中
-- [新竹縣立總圖開館迎新春  親子劇場手作與視力保健一次玩透透](https://news.ltn.com.tw/news/art/breakingnews/5677520) (tier 2, seen_count=1) — 觀察中
-- [中國抽砂船「華益9號」728萬遭拍賣！ 海巡署：掃蕩、修法讓盜砂絕跡](https://news.ltn.com.tw/news/society/breakingnews/5677707) (tier 2, seen_count=1) — 觀察中
-- [黃樂傳砸30萬拜師「性商教母」外媒爆她遭限制出境「被中國拋棄了」](https://news.ltn.com.tw/news/world/breakingnews/5677651) (tier 2, seen_count=1) — 觀察中
-- [矢板明夫觀點》從蔡康永與吳克群 看中共兩手策略](https://talk.ltn.com.tw/article/breakingnews/5677684) (tier 2, seen_count=1) — 觀察中
-- [香奈兒御用百年工坊面料摸得到！台灣設計師品牌快閃台中 7款頂級材質齊聚](https://istyle.ltn.com.tw/article/41927) (tier 2, seen_count=1) — 觀察中
-- [屁孩「吃過茶碗蒸」放回轉盤上還拍片！台灣壽司郎火速回應了](https://news.ltn.com.tw/news/life/breakingnews/5677709) (tier 2, seen_count=1) — 觀察中
-- [12月就下「雪」！八卦山福田桐花大爆發 雪白花毯如異國森林](https://news.ltn.com.tw/news/life/breakingnews/5677704) (tier 2, seen_count=1) — 觀察中
-- [跟上車！批賴清德指正國防大學學員 陳佩琪：換成我笑笑就過去](https://news.ltn.com.tw/news/politics/breakingnews/5677626) (tier 2, seen_count=1) — 觀察中
-- [比「無人機優勢」計畫大10倍 美擬近4千億買無人系統4成為反無人機](https://news.ltn.com.tw/news/def/breakingnews/5677683) (tier 2, seen_count=1) — 觀察中
-- [藍通過普發1萬元先行動支 賴中強批玩手段：掩飾怠於審查總預算失職](https://news.ltn.com.tw/news/politics/breakingnews/5677708) (tier 2, seen_count=1) — 觀察中
-- [南韓首爾別墅惡火1死1昏迷 妙齡女室內抽菸引發火勢被捕](https://news.ltn.com.tw/news/world/breakingnews/5677658) (tier 2, seen_count=1) — 觀察中
-- [最高海拔拖吊車就位了！武嶺違停亂象迎震撼教育 首日上午「零開張」](https://news.ltn.com.tw/news/society/breakingnews/5677697) (tier 2, seen_count=1) — 觀察中
-- [苑裡鎮中正路深夜2車碰撞！波及電箱、電桿](https://news.ltn.com.tw/news/society/breakingnews/5677696) (tier 2, seen_count=1) — 觀察中
-- [賴清德5大施政心法傳授新科縣市長 贈絕版書親筆題字曝光](https://news.ltn.com.tw/news/politics/breakingnews/5677694) (tier 2, seen_count=1) — 觀察中
-- [台援熊本3-3》花蓮受助青年助8旬災民清理家園 期待未來幫助更多人](https://news.ltn.com.tw/news/life/breakingnews/5677699) (tier 2, seen_count=1) — 觀察中
-- [徐乃麟遭女星尪下戰帖！扯出鹿希派 萬元餐費成賭注](https://ent.ltn.com.tw/news/breakingnews/5677690) (tier 2, seen_count=1) — 觀察中
-- [高雄警友公益路跑 張介宗殺人分屍案承辦警抽中最大獎](https://news.ltn.com.tw/news/society/breakingnews/5677692) (tier 2, seen_count=1) — 觀察中
-- [花蓮議會龍頭複製張峻模式難？ 綠營初步不推人參選](https://news.ltn.com.tw/news/politics/breakingnews/5677691) (tier 2, seen_count=1) — 觀察中
-- [大家都怕吃太鹹！研究揪另一飲食缺口 不到1％成人吃到這個量](https://health.ltn.com.tw/article/breakingnews/5677698) (tier 2, seen_count=1) — 觀察中
-- [新竹縣表揚家庭教育績優團體 湖口、新豐國中及中正國小獲獎](https://news.ltn.com.tw/news/life/breakingnews/5677689) (tier 2, seen_count=1) — 觀察中
-- [2026選舉掀洋流 學者示警這件事](https://news.ltn.com.tw/news/politics/breakingnews/5677681) (tier 2, seen_count=1) — 觀察中
-- [豐原人等到了！亞大豐原醫院今啟用：531床、醫學中心級設備](https://health.ltn.com.tw/article/breakingnews/5677693) (tier 2, seen_count=1) — 觀察中
-- [強烈冷氣團今晚南下！北市籲台北馬選手注意保暖](https://news.ltn.com.tw/news/life/breakingnews/5677688) (tier 2, seen_count=1) — 觀察中
-- [NBA》大頭森關鍵罰球手軟、被敲再見火鍋 衛冕軍不敵AD沒打的巫師](https://sports.ltn.com.tw/news/breakingnews/5677673) (tier 2, seen_count=1) — 觀察中
-- [本田 Civic 搖身一變成美式肌肉車限量登場！六速手排設定強調駕馭樂趣](https://auto.ltn.com.tw/news/33754) (tier 2, seen_count=1) — 觀察中
-- [iPhone用戶崩潰！收藏謎片變超大縮圖　Safari這功能關不掉](https://3c.ltn.com.tw/news/68721) (tier 2, seen_count=1) — 觀察中
-- [日職》兩年共登板151場！前年度MVP淺尾拓也吐心聲：沒那麼辛苦](https://sports.ltn.com.tw/news/breakingnews/5677652) (tier 2, seen_count=1) — 觀察中
-- [檢方偵辦嘉縣村長賄選、嘉市幽靈人口 1收押2聲押](https://news.ltn.com.tw/news/politics/breakingnews/5677682) (tier 2, seen_count=1) — 觀察中
-- [宜陽艦燒焊失火釀1死2傷！服役19年上士殉職 檢憲今相驗並入港勘驗](https://news.ltn.com.tw/news/society/breakingnews/5677679) (tier 2, seen_count=1) — 觀察中
-- [77歲翁白內障術後順利換照 醫籲注意3大高齡眼疾](https://health.ltn.com.tw/article/breakingnews/5677676) (tier 2, seen_count=1) — 觀察中
-- [亞大第三家附屬醫院啟用 融合醫療AI與機器人培育新世代人才](https://health.ltn.com.tw/article/breakingnews/5677678) (tier 2, seen_count=1) — 觀察中
-- [5機關人事遭藍白卡關停擺  立院明年1/8表決NCC人事案](https://news.ltn.com.tw/news/politics/breakingnews/5677677) (tier 2, seen_count=1) — 觀察中
-- [美國黑名單新增12家台灣企業及個人 胡采蘋揭背景直喊「太有趣」](https://ec.ltn.com.tw/article/breakingnews/5677644) (tier 2, seen_count=1) — 觀察中
-- [北海道7.2強震如22顆原子彈！台旅客困飯店19樓驚「逃生門打不開」](https://news.ltn.com.tw/news/world/breakingnews/5677578) (tier 2, seen_count=1) — 觀察中
-- [宇宙少女雪娥來台會粉！祭擊掌開放錄影 售票資訊一次看](https://ent.ltn.com.tw/news/breakingnews/5677657) (tier 2, seen_count=1) — 觀察中
-- [NBA》真狠！東契奇連兩場轟42分跟球迷說掰掰 湖人擒灰狼3連勝](https://sports.ltn.com.tw/news/breakingnews/5677675) (tier 2, seen_count=1) — 觀察中
-- [獨家》直指國民黨藍白協調小組虛設架空他 傅崐萁怒斥：害死藍白合](https://news.ltn.com.tw/news/politics/breakingnews/5677659) (tier 2, seen_count=1) — 觀察中
-[查看此分類的獨立存檔頁面](./history/2026-12-19_04-46/index.html#TW-News)
+- [翁邀女兒運毒判重刑落跑 逃菲2年今押解返台](https://news.ltn.com.tw/news/society/breakingnews/5679223) (tier 2, seen_count=1) — 觀察中
+- [漢翔前進台東偏鄉部落 連3年致贈慰問金傳遞關懷](https://news.ltn.com.tw/news/life/breakingnews/5679225) (tier 2, seen_count=1) — 觀察中
+- [翁曉玲指「無力替總統回應」 潘孟安反嗆：不然我來幹麼？不是來領車馬費！](https://news.ltn.com.tw/news/politics/breakingnews/5679236) (tier 2, seen_count=1) — 觀察中
+- [小宇熬18年的演唱會獲獎了 舞台重摔畫面曝光好氣自己](https://ent.ltn.com.tw/news/breakingnews/5679229) (tier 2, seen_count=1) — 觀察中
+- [義大世界跨年交通攻略  免費接駁直達高鐵左營站](https://news.ltn.com.tw/news/life/breakingnews/5679212) (tier 2, seen_count=1) — 觀察中
+- [華爾街日報：美斡旋重俄輕烏 歐洲情報機構對美設防](https://news.ltn.com.tw/news/world/breakingnews/5679218) (tier 2, seen_count=1) — 觀察中
+- [台南市場推春節年菜 購物節加碼抽獎](https://news.ltn.com.tw/news/life/breakingnews/5679221) (tier 2, seen_count=1) — 觀察中
+- [高雄角頭遭狙殺身亡  陳其邁：已掌握對象](https://news.ltn.com.tw/news/society/breakingnews/5679204) (tier 2, seen_count=1) — 觀察中
+- [台網紅赴中穿藏服拍親暱照 學者：不了解中共政權本質](https://news.ltn.com.tw/news/politics/breakingnews/5679220) (tier 2, seen_count=1) — 觀察中
+- [新竹首場《病人自主權利法》 214人簽署讓醫療自主走入社區](https://health.ltn.com.tw/article/breakingnews/5679213) (tier 2, seen_count=1) — 觀察中
+- [強化嚇阻中國！日本新設無人機部隊 核潛艦有望搭載垂發系統](https://news.ltn.com.tw/news/def/breakingnews/5678966) (tier 2, seen_count=1) — 觀察中
+- [金門縣長當選人陳玉珍宣布 陳春長出任金門副縣長](https://news.ltn.com.tw/news/politics/breakingnews/5679214) (tier 2, seen_count=1) — 觀察中
+- [林信吾殺警案改判無期 藍號召民眾上街為正義守夜](https://news.ltn.com.tw/news/politics/breakingnews/5679216) (tier 2, seen_count=1) — 觀察中
+- [法外長籲以新政府自黎撤軍 譴責屯墾區擴張與屯民暴力](https://news.ltn.com.tw/news/world/breakingnews/5679215) (tier 2, seen_count=1) — 觀察中
+- [以為獨子躺平就能繼承2100萬！50歲男年收92萬卻零存款 父母「1決定」慘了](https://ec.ltn.com.tw/article/breakingnews/5679122) (tier 2, seen_count=1) — 觀察中
+- [雲林65歲以上免繳健保費 確定明年上路、14.4萬人受惠](https://news.ltn.com.tw/news/life/breakingnews/5679219) (tier 2, seen_count=1) — 觀察中
+- [北市救護車導入AI心電圖 15秒判讀搶救心肌梗塞](https://health.ltn.com.tw/article/breakingnews/5679203) (tier 2, seen_count=1) — 觀察中
+- [排民狂歡！《劇場版排球少年！！VS小巨人》2027年6月4日上映](https://news.ltn.com.tw/news/world/breakingnews/5679062) (tier 2, seen_count=1) — 觀察中
+- [北市某高中男學生墜樓亡 教育局：落實關懷機制](https://news.ltn.com.tw/news/society/breakingnews/5679207) (tier 2, seen_count=1) — 觀察中
+- [陳昭姿稱達賴喇嘛願來台「賴不敢邀」？潘孟安傻眼：哪位信徒代表總統發言?](https://news.ltn.com.tw/news/politics/breakingnews/5679210) (tier 2, seen_count=1) — 觀察中
+- [中市教育局明年度要訪視國中小交安教育引質疑 教育局：3年才輪一次](https://news.ltn.com.tw/news/life/breakingnews/5679211) (tier 2, seen_count=1) — 觀察中
+- [成功嶺二兵拒睡被「抬回」寢室又賴床 不甩連長下場慘了](https://news.ltn.com.tw/news/society/breakingnews/5679196) (tier 2, seen_count=1) — 觀察中
+- [中華電信5G A+上路！這群用戶免費用到明年6月底　得先換SIM卡](https://3c.ltn.com.tw/news/68742) (tier 2, seen_count=1) — 觀察中
+- [為爭董座涉掏空逾1.7億 立德前總經理遭起訴](https://news.ltn.com.tw/news/society/breakingnews/5679205) (tier 2, seen_count=1) — 觀察中
+- [許美華頻道》台灣要做的就是守好自己的防線](https://talk.ltn.com.tw/article/breakingnews/5679165) (tier 2, seen_count=1) — 觀察中
+- [八點檔男星驚傳掛急診！淚揭親媽冷血逼喊「阿姨」 重話斷聯：緣分到此為止](https://ent.ltn.com.tw/news/breakingnews/5679202) (tier 2, seen_count=1) — 觀察中
+- [嗆考證照沒用！他狠酸妻子「50歲轉換跑道」 20年後結局大逆轉後悔了](https://ec.ltn.com.tw/article/breakingnews/5679168) (tier 2, seen_count=1) — 觀察中
+- [竹市城市願景展結束 民疑花3千萬公帑沒留下什麼](https://news.ltn.com.tw/news/life/breakingnews/5679193) (tier 2, seen_count=1) — 觀察中
+- [黃淑娥將出任台中市文化局  海灣繪本館送暖：有空要常回來看看大鯨魚](https://news.ltn.com.tw/news/politics/breakingnews/5679188) (tier 2, seen_count=1) — 觀察中
+- [升息推高保險業不動產最低收益率門檻近3％ 恐牽動賣價修正](https://ec.ltn.com.tw/article/breakingnews/5679201) (tier 2, seen_count=1) — 觀察中
+- [環球晶徐秀蘭：2027年產能已賣光 各尺寸全面漲價](https://ec.ltn.com.tw/article/breakingnews/5679190) (tier 2, seen_count=1) — 觀察中
+- [《沙丘3》服裝靈感來自達賴喇嘛踩紅線 學者：中國玻璃心](https://news.ltn.com.tw/news/politics/breakingnews/5679192) (tier 2, seen_count=1) — 觀察中
+- [年關將至 北市士林分局強化「警銀聯防」](https://news.ltn.com.tw/news/society/breakingnews/5679189) (tier 2, seen_count=1) — 觀察中
+- [股匯雙漲！台股狂奔千點 新台幣暫收33.057元](https://ec.ltn.com.tw/article/breakingnews/5679198) (tier 2, seen_count=1) — 觀察中
+- [南投燈會邀歌仔戲團演出 縣長許淑華將扮裝登台](https://news.ltn.com.tw/news/life/breakingnews/5679182) (tier 2, seen_count=1) — 觀察中
+- [珍稀彩鑽與帕拉伊巴碧璽空降台中同場爭豔！DAMIANI歲末珠寶展奢華登場](https://istyle.ltn.com.tw/article/41893) (tier 2, seen_count=1) — 觀察中
+- [再提大法官、監委人事案？ 潘孟安鬆口：總統會適時提名](https://news.ltn.com.tw/news/politics/breakingnews/5679174) (tier 2, seen_count=1) — 觀察中
+- [行憲及元旦跨年接連兩週連假 中市交通局提交通紓解計畫](https://news.ltn.com.tw/news/life/breakingnews/5679154) (tier 2, seen_count=1) — 觀察中
+- [北市17歲高中生校園墜樓送醫不治 教育局曝事前輔導關懷情形](https://news.ltn.com.tw/news/society/breakingnews/5679195) (tier 2, seen_count=1) — 觀察中
+- [張亞中明赴國民黨中央提制度改革方案  籲終結權力內鬥](https://news.ltn.com.tw/news/politics/breakingnews/5679187) (tier 2, seen_count=1) — 觀察中
+[查看此分類的獨立存檔頁面](./history/2026-12-21_05-01/index.html#TW-News)
+
+## 🔍 Economics
+> 本次無達標深度分析
+
+
+#### 觀察中（未達深度分析門檻）
+
+- [Which economy did best in 2026?](https://www.economist.com/finance-and-economics/2026/12/20/which-economy-did-best-in-2026) (tier 2, seen_count=1) — 觀察中
+[查看此分類的獨立存檔頁面](./history/2026-12-21_05-01/index.html#Economics)
 
 ## 🔍 Social Sentiment
 > 本次無達標深度分析
@@ -191,6 +265,15 @@
 
 #### 觀察中（未達深度分析門檻）
 
-- [In 2026, the global #economy faced everything from an #AI boom to trade shifts and #energy disruption. Here&#x27;s what to know, plus the outlook for 2027: - Facebook](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOekJQMXhuZkp2RTJhWVQ2Skg0b2g1SzNwb3ZLTUo1cUZmMTJmWTBURnhvVDF2bFFJb2V6aEt5UVZ3SVYwTUFvT1FKTTFFVUZvOVJzRVhkdTdEdmlsZTFfMU5iWElCU3NneHZieWxuMEdVdmRiZk5GNkhsS25Xanc5Z3JWRF9vNmFrRklOMXE2LVRvWmNQWFVOMTA4elltVGRGR3VlUnNveF9jNzg4dnh4TkRja3daWXh1cUp4V0FVOHExeTBXenFRTkFRaGk4eVA3YnZpUUtNUGRVRXZDZXo2OVp3?oc=5) (tier 4, seen_count=1) — 觀察中
-[查看此分類的獨立存檔頁面](./history/2026-12-19_04-46/index.html#Social-Sentiment)
+- [BlackRock sees the next big investment opportunity beyond the AI boom | BlackRock sees opportunities broadening beyond the AI buildout as adoption spreads and electrification gains momentum, noting that uncertainty over supply and demand calls for selectivity and a willingness to fade extreme market narratives. According to the BlackRock weekly commentary report, the investment story enters a new phase where focus shifts from scarce computing capacity toward actual economic value creation. Full Report Here 👇
+
+https://ow.ly/GlKS510i6sb
+
+#BlackRock #Investment #AI #Electrification #Economy - Facebook](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZ183aFRuUjJ1N1lfaFRScmV1eGRiY0pHQzFWRkNIdjdsc3RTZkhzM0NtQjRfOXZxTHJzZ09xQ1JPODdSTzJRYmpBbUt6d2YtQWFZZ241bHE4MjZONndFcmNDaWRTd0RyeFplNThGN3JwS2o0ajFmUjJSS1hNcWVWcEMxMUJqNlRRclhoalJOalBQdUk1Sm1BYXlyM0JKUVZWVWtVUFk4MlUyVkZwenNlWEZRbE12VFJkd3oyMmFkZ19MZUU4VmlVLXVjZEJIVUlYanc3WkZmMzMzQQ?oc=5) (tier 4, seen_count=1) — 觀察中
+- [BlackRock sees the next big investment opportunity beyond the AI boom | BlackRock sees opportunities broadening beyond the AI buildout as adoption spreads and electrification gains momentum, noting that uncertainty over supply and demand calls for selectivity and a willingness to fade extreme market narratives. According to the BlackRock weekly commentary report, the investment story enters a new phase where focus shifts from scarce computing capacity toward actual economic value creation. Full Report Here 👇
+
+https://ow.ly/GlKS510i6sb
+
+#BlackRock #Investment #AI #Electrification #Economy - Facebook](https://news.google.com/rss/articles/CBMijgFBVV95cUxPMTlneGczQUZUemc1cXZ1S1ZYaTg2RERrYjg4ZXhudUdEV2s4X1NYUS0zaVZqYmIzeTR5R2RXRVhuZzZONVdIc3k1SGhQUi10WUU0eWNBbUFteUcydE15ejlLb050dU1LMF9jTHRvaWJid2xtMXhjNklOT1hValFpTzk3RkNhMG03bzR4Y2pn?oc=5) (tier 4, seen_count=1) — 觀察中
+[查看此分類的獨立存檔頁面](./history/2026-12-21_05-01/index.html#Social-Sentiment)
 
