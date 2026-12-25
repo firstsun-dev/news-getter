@@ -1,0 +1,236 @@
+{
+  "category": "Technology",
+  "timestamp": "2026-12-25_05-32",
+  "stories": [],
+  "watchlist": [
+    {
+      "title": "腸道菌毒素導致 DNA 損傷，可能童年就種下大腸癌的病因",
+      "url": "https://technews.tw/2026/12/25/gut-bacterial-toxins-damage-dna-and-increase-colorectal-cancer-risk/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "微軟揭露駭客 AI 代理實戰紀錄：5 天狂攻 25 個金融主機僅花 30 美元，卻也頻現誤解與造假",
+      "url": "https://infosecu.technews.tw/2026/12/25/what-agentic-attackers-own-conversations-reveal/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "「草莓大」2.7 億年頭骨化石改寫演化史，爬行動物聽覺起源提早 2,500 萬年",
+      "url": "https://technews.tw/2026/12/25/270-million-year-old-skull-fossil-reptile-hearing-evolution/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "OpenAI 籌辦「AI 轉型學院」開高薪找校長，幫政府與企業上課",
+      "url": "https://technews.tw/2026/12/25/openai-global-head-of-ai-transformation-academy/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "國際太空站冷卻泵故障，太空人平安夜出艙漫步維修",
+      "url": "https://technews.tw/2026/12/25/astronauts-complete-first-spacewalk-for-thermal-repairs/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "15 萬參數、每秒約 1 個詞元，超迷你 AI 模型 USTM-1 在卡西歐計算機上離線聊天",
+      "url": "https://technews.tw/2026/12/25/tiny-tsundere-ai-chatbot-runs-natively-on-casio-graphic-calculator/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "紐時：美超微是輝達最老盟友，如今疑成晶片走私中國後門",
+      "url": "https://technews.tw/2026/12/25/how-nvidias-oldest-ally-became-a-back-door-for-chinese-chip-smuggling/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "傳 iPhone 20 Pro 四曲面玻璃蓋板照片曝光，爆料者稱源自鴻海",
+      "url": "https://technews.tw/2026/12/25/iphone-20-pro-leak-offers-a-closer-look-at-rumored-quad-curved-glass/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "研調：今年全球晶圓代工營收估增 37%，台積領跑",
+      "url": "https://technews.tw/2026/12/25/foundry-2-0-revenue-reaches-109-billion-in-q3-2026-as-ai-lifts-the-whole-chain-and-tsmc-captures-most-of-the-growth/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "瑞薩電子攜手東京新創 Atom，開發人型機器人專用晶片",
+      "url": "https://technews.tw/2026/12/25/renesas-and-robotics-startup-atom-agree-to-develop-humanoid-robot-chips/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "氣候變暖改變北歐農作，買家重新盤點貨源；高緯度新興原料崛起，考驗食品採購供應鏈",
+      "url": "https://technews.tw/2026/12/25/global-warming-nordic-agriculture-buyers-reassess-sourcing-high-latitude-ingredients-test-supply-chains/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "台灣強化能源韌性，2030 年自主能源占比拚 20%",
+      "url": "https://technews.tw/2026/12/25/taiwan-energy-resilience-2030-target/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "美國出口管制衝擊，輝達 AI 晶片湧入二手市場供過於求",
+      "url": "https://technews.tw/2026/12/25/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "不必等到 AGI，分析指 AI 多代理已可能用情緒手段操控人類判斷",
+      "url": "https://infosecu.technews.tw/2026/12/25/ai-emotional-blackmail/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "專訪》AI 喧囂下的冷思考，西門子談算力背後的危機與轉機",
+      "url": "https://infosecu.technews.tw/2026/12/25/ai-hype-siemens-computing-power-crisis-opportunity/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "偽裝成「電子廢料」闖關！外媒揭輝達 AI 伺服器走私中國新手法，黑市加價 50% 轉賣",
+      "url": "https://technews.tw/2026/12/25/nvidia-servers-disguised-as-broken-e-waste-and-smuggled-to-china/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "中國 2026 年晶圓設備進口達 315 億美元料創高！中芯、長鑫成拉貨主力，星馬躍升關鍵供應地",
+      "url": "https://technews.tw/2026/12/25/chinas-chipmaking-equipment-imports-hit-a-record-31-5-billion/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "草莓葉不再只是農業廢棄物，可能有助於保護大腦神經細胞",
+      "url": "https://technews.tw/2026/12/25/strawberry-leaves-may-help-protect-brain-cells/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "詹姆斯出脫新興青少年聯賽持股，保住 Nike 終身合約",
+      "url": "https://finance.technews.tw/2026/12/25/sixers-lebron-james-moves-to-save-nike-deal-with-basketball-league-exit/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "Meta 智慧眼鏡易用於偷拍，荷蘭法院禁售",
+      "url": "https://technews.tw/2026/12/25/dutch-court-bans-sales-of-meta-smart-glasses/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "AI 不只要會預測，更要懂驗證：打造「實驗回饋迴路」成次世代研發核心",
+      "url": "https://technews.tw/2026/12/25/ai-next-breakthrough-integration-architecture/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "半導體業者再添變數，川普將簽署晶片出口管制法案",
+      "url": "https://technews.tw/2026/12/25/trump-chip-export-control-bill-semiconductor-uncertainty/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "美加強晶片管制打亂紅鏈擴產腳步，記憶體台廠景氣陰霾消退",
+      "url": "https://finance.technews.tw/2026/12/25/us-chip-controls-disrupt-supply-chain-taiwan-memory-outlook-improves/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "提前鎖定供應，傳三星、SK 海力士長約延長至 7 年",
+      "url": "https://technews.tw/2026/12/25/samsung-electronics-sk-hynix-reportedly-extend-ltas-to-7-yrs/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "美國擴大晶片出口管制，輝達中國業務添變數",
+      "url": "https://technews.tw/2026/12/25/us-chip-export-controls-nvidia-china-uncertainty/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "美晶片出口管制，分析：中國 DUV 製造技術仍遠落後",
+      "url": "https://technews.tw/2026/12/25/us-chip-export-controls-china-duv-manufacturing-lag/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "研究：補充維生素 D 有望降 13% 癌症死亡率，但僅對「缺乏者」有效",
+      "url": "https://technews.tw/2026/12/25/vitamin-d-cancer-mortality-reduction-deficient-13-percent/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "綠電搶購潮來了！2030 年大限逼近，台積電恐仍缺百億度再生能源",
+      "url": "https://finance.technews.tw/2026/12/25/taiwan-faces-challenges-in-closing-green-energy-gap/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "美國公布2026年網路戰略，將借助超級智慧以及民間企業強化網路作戰",
+      "url": "https://www.ithome.com.tw/news/181674",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "哈伯太空望遠鏡 20 年觀測揭開妊神星內部結構，岩石核心外裹約 160 公里厚冰層",
+      "url": "https://technews.tw/2026/12/25/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "微軟揭露AI代理人網攻手法，5天網攻推論成本僅30美元",
+      "url": "https://www.ithome.com.tw/news/181673",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "Anthropic以AI掃描開源軟體兩個月，協助修補逾4,300個高風險與重大漏洞",
+      "url": "https://www.ithome.com.tw/news/181668",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "荷蘭法院下令Meta立即停售智慧眼鏡",
+      "url": "https://www.ithome.com.tw/news/181672",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "Arctic Wolf將併購RAD Security，擴大AI安全布局，強化企業AI工具與代理的使用管控能力",
+      "url": "https://www.ithome.com.tw/news/181604",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "彩晶新加坡投資案拍板　斥14.54億元設立全資子公司",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000779356_CC4408W14TKWC57YTPX8C",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "川普鬆口願簽晶片管制法　中美晶片戰恐快速升溫",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000779397_JTL4QM1S8W6LQM8MICWO1",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "中加關稅破冰　吉利千輛電動休旅抵港搶2027年加拿大市場",
+      "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000779309_ST94YH16LN5YQ9LPATXA1",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "完成率 98% 還不能上線？人形機器人 Atlas 速度僅車廠最低需求一半，平均每 20 分鐘仍需人員介入",
+      "url": "https://techorange.com/2026/12/25/atlas-robot-too-slow-for-car-plants/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+      "tier": 2,
+      "seen_count": 1
+    }
+  ],
+  "no_signal": true
+}
