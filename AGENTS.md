@@ -22,7 +22,7 @@ None of these fetches news or calls the AI endpoint. `./run_pipeline.sh` does bo
 
 | Requirement | Scope | Reason | Compensating control | Approved by | Review by |
 | --- | --- | --- | --- | --- | --- |
-| HS-INIT-4 | Python packages in `init.sh` | `requirements.txt` has no versions or hashes, so installs are not reproducible | `--full` runs the Python tests against what was installed; the site install uses its frozen lockfile | pending maintainer approval | 2027-06-30 (proposed) |
+| HS-INIT-4 | Python packages in `init.sh` | `requirements.txt` has no versions or hashes, so installs are not reproducible | `--full` runs the Python tests against what was installed; the site install uses its frozen lockfile | ClaudiaFang, 2026-12-29 | 2027-06-30 |
 
 ## Running the Pipeline
 
