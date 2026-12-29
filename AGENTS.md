@@ -6,6 +6,24 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 An automated AI news aggregation pipeline that fetches RSS feeds, scores stories deterministically by source tier/corroboration, runs AI-powered summarization via the local Qwen endpoint (OpenAI-compatible, served on `firstsun-nas:14000`) only on stories that clear the evidence gate, and publishes results as an Astro-built static site (GitHub Pages) and RSS feed. The data-fetch pipeline runs twice daily via a **self-hosted macOS GitHub Actions runner**; a separate build-deploy workflow builds Astro on `ubuntu-latest` and deploys `dist/` to Pages. See `docs/specs/2026-07-19-astro-site-redesign/` for the current design.
 
+## Setup and Verification
+
+```bash
+./init.sh            # prepare .venv and astro-src/node_modules; verifies nothing
+./init.sh --check    # read-only readiness report
+./init.sh --verify   # Python and site unit tests (`--verify types` adds astro check)
+./init.sh --full     # every gate: tests, astro check, Astro build. Run before calling work done
+```
+
+Exit 3 means blocked, not passed: run `./init.sh`. Run it in each worktree; needs Python >= 3.11, Node >= 24 and pnpm.
+None of these fetches news or calls the AI endpoint. `./run_pipeline.sh` does both and rewrites `data/`, so never use it as a check.
+
+### Harness exemptions
+
+| Requirement | Scope | Reason | Compensating control | Approved by | Review by |
+| --- | --- | --- | --- | --- | --- |
+| HS-INIT-4 | Python packages in `init.sh` | `requirements.txt` has no versions or hashes, so installs are not reproducible | `--full` runs the Python tests against what was installed; the site install uses its frozen lockfile | ClaudiaFang, 2026-12-29 | 2027-06-30 |
+
 ## Running the Pipeline
 
 ```bash
