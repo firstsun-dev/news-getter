@@ -9,10 +9,15 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: data-fetch
+  cancel-in-progress: false
+
 jobs:
   fetch:
     name: Pipeline (fetch → summarize → data JSON)
     runs-on: [self-hosted, Linux]
+    timeout-minutes: 20
     steps:
       - name: Strip stale .claude/ from runner workspace
         run: rm -rf .claude 2>/dev/null || true
@@ -20,7 +25,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v6
         with:
-          fetch-depth: 0
+          fetch-depth: 1
 
       - name: Run pipeline (data only, no Astro build)
         env:
