@@ -1,5 +1,5 @@
 name: Data Fetch
-description: 抓取 RSS、AI 摘要、產出 data/ JSON（不自動部署網站）。
+# 抓取 RSS、AI 摘要、產出 data/ JSON（不自動部署網站）。
 
 on:
   schedule:
@@ -7,20 +7,27 @@ on:
   workflow_dispatch: {}
 
 permissions:
-  contents: write
+  contents: read
+
+concurrency:
+  group: data-fetch
+  cancel-in-progress: false
 
 jobs:
   fetch:
     name: Pipeline (fetch → summarize → data JSON)
     runs-on: [self-hosted, Linux]
+    timeout-minutes: 20
+    permissions:
+      contents: write
     steps:
       - name: Strip stale .claude/ from runner workspace
         run: rm -rf .claude 2>/dev/null || true
 
       - name: Checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
-          fetch-depth: 0
+          fetch-depth: 1
 
       - name: Run pipeline (data only, no Astro build)
         env:

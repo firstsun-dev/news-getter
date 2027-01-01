@@ -90,12 +90,108 @@ QWEN_MODEL = os.environ.get("QWEN_MODEL", "delta/qwen3.5-112B")
 QWEN_TIMEOUT = int(os.environ.get("QWEN_TIMEOUT", "90"))
 QWEN_MAX_RETRIES = int(os.environ.get("QWEN_MAX_RETRIES", "3"))
 QWEN_RETRY_BACKOFF = float(os.environ.get("QWEN_RETRY_BACKOFF", "2"))
+QWEN_RETRY_MAX_BACKOFF = float(os.environ.get("QWEN_RETRY_MAX_BACKOFF", "10"))
+QWEN_RATE_LIMIT_MAX_RETRIES = int(os.environ.get("QWEN_RATE_LIMIT_MAX_RETRIES", "2"))
+QWEN_AUTH_FAIL_THRESHOLD = int(os.environ.get("QWEN_AUTH_FAIL_THRESHOLD", "2"))
+QWEN_RATE_LIMIT_FAIL_THRESHOLD = int(os.environ.get("QWEN_RATE_LIMIT_FAIL_THRESHOLD", "5"))
 QWEN_MAX_PARALLEL = int(os.environ.get("QWEN_MAX_PARALLEL", "3"))
 
+FATAL_AUTH_STATUS_CODES = frozenset({401, 403})
+RATE_LIMIT_STATUS_CODE = 429
 
-async def run_qwen_async(session, prompt, story_title, semaphore):
+
+class QwenFatalError(RuntimeError):
+    """Unrecoverable Qwen API error that must fail-fast the summarization run."""
+
+
+class QwenAuthError(QwenFatalError):
+    """Raised when Qwen API repeatedly returns 401/403 authentication errors."""
+
+
+class QwenRateLimitError(QwenFatalError):
+    """Raised when Qwen API repeatedly exhausts retries on HTTP 429."""
+
+
+class QwenCircuitBreaker:
+    """Tracks consecutive fatal Qwen API errors across stories and categories.
+
+    Trips immediately once consecutive auth errors (401/403) or consecutive
+    rate-limit exhaustions (429) reach their configured thresholds. Any
+    successful response resets the consecutive counters.
+    """
+
+    def __init__(
+        self,
+        auth_fail_threshold: int | None = None,
+        rate_limit_fail_threshold: int | None = None,
+    ):
+        self.auth_fail_threshold = max(
+            1, QWEN_AUTH_FAIL_THRESHOLD if auth_fail_threshold is None else auth_fail_threshold
+        )
+        self.rate_limit_fail_threshold = max(
+            1, QWEN_RATE_LIMIT_FAIL_THRESHOLD if rate_limit_fail_threshold is None else rate_limit_fail_threshold
+        )
+        self.consecutive_auth_failures = 0
+        self.consecutive_rate_limit_failures = 0
+        self.tripped_error: QwenFatalError | None = None
+
+    @property
+    def is_open(self) -> bool:
+        return self.tripped_error is not None
+
+    def check(self) -> None:
+        if self.tripped_error is not None:
+            raise self.tripped_error
+
+    def record_success(self) -> None:
+        self.consecutive_auth_failures = 0
+        self.consecutive_rate_limit_failures = 0
+
+    def record_auth_failure(self, status_code: int, detail: str = "") -> None:
+        self.consecutive_auth_failures += 1
+        if self.consecutive_auth_failures >= self.auth_fail_threshold:
+            suffix = f" ({detail})" if detail else ""
+            err = QwenAuthError(
+                f"Qwen API 連續 {self.consecutive_auth_failures} 次回傳認證失敗 HTTP {status_code}{suffix}；"
+                "請檢查 QWEN_API_KEY / QWEN_BASE_URL 設定與金鑰有效性。"
+            )
+            self.tripped_error = err
+            raise err
+
+    def record_rate_limit_failure(self, detail: str = "") -> None:
+        self.consecutive_rate_limit_failures += 1
+        if self.consecutive_rate_limit_failures >= self.rate_limit_fail_threshold:
+            suffix = f" ({detail})" if detail else ""
+            err = QwenRateLimitError(
+                f"Qwen API 連續 {self.consecutive_rate_limit_failures} 篇觸發 HTTP 429 速率／配額限制{suffix}；"
+                "請檢查 API 配額與速率上限。"
+            )
+            self.tripped_error = err
+            raise err
+
+
+def _compute_retry_delay(attempt: int, retry_after: str | None = None) -> float:
+    """Compute a bounded retry delay in seconds, capped by QWEN_RETRY_MAX_BACKOFF."""
+    base_delay = QWEN_RETRY_BACKOFF ** attempt
+    if retry_after:
+        try:
+            parsed = float(retry_after.strip())
+            if parsed > 0:
+                base_delay = max(base_delay, parsed)
+        except (ValueError, AttributeError):
+            pass
+    return min(base_delay, QWEN_RETRY_MAX_BACKOFF)
+
+
+async def run_qwen_async(session, prompt, story_title, semaphore, breaker=None):
     """Call the local Qwen endpoint asynchronously with progress output."""
+    if breaker is not None:
+        breaker.check()
+
     async with semaphore:
+        if breaker is not None:
+            breaker.check()
+
         url = QWEN_BASE_URL.rstrip("/") + "/chat/completions"
         headers = {
             "Authorization": f"Bearer {QWEN_API_KEY}",
@@ -109,52 +205,92 @@ async def run_qwen_async(session, prompt, story_title, semaphore):
         }
 
         last_reason = ""
+        rate_limit_retries = 0
+        ended_on_rate_limit = False
+
         for attempt in range(1, QWEN_MAX_RETRIES + 1):
+            if breaker is not None:
+                breaker.check()
+
+            ended_on_rate_limit = False
             try:
                 async with session.post(url, headers=headers, json=payload, timeout=aiohttp.ClientTimeout(total=QWEN_TIMEOUT)) as resp:
+                    if resp.status in FATAL_AUTH_STATUS_CODES:
+                        err_body = " ".join((await resp.text())[:300].split())
+                        last_reason = f"HTTP {resp.status}" + (f": {err_body}" if err_body else "")
+                        print(f"    ✗ {story_title[:40]}... 認證失敗（不重試）：{last_reason}")
+                        sys.stdout.flush()
+                        if breaker is not None:
+                            breaker.record_auth_failure(resp.status, err_body)
+                        return ""
+
+                    if resp.status == RATE_LIMIT_STATUS_CODE:
+                        err_body = " ".join((await resp.text())[:300].split())
+                        retry_after = resp.headers.get("Retry-After") if getattr(resp, "headers", None) else None
+                        last_reason = "HTTP 429" + (f": {err_body}" if err_body else "")
+                        ended_on_rate_limit = True
+                        if rate_limit_retries < QWEN_RATE_LIMIT_MAX_RETRIES and attempt < QWEN_MAX_RETRIES:
+                            rate_limit_retries += 1
+                            delay = _compute_retry_delay(rate_limit_retries, retry_after=retry_after)
+                            logging.warning(
+                                "Qwen HTTP 429 (%s)，%.1fs 後第 %d/%d 次重試",
+                                story_title[:40], delay, rate_limit_retries, QWEN_RATE_LIMIT_MAX_RETRIES,
+                            )
+                            await asyncio.sleep(delay)
+                            continue
+                        break
+
                     if resp.status != 200:
                         last_reason = f"HTTP {resp.status}"
                         if attempt < QWEN_MAX_RETRIES:
-                            delay = QWEN_RETRY_BACKOFF ** attempt
+                            delay = _compute_retry_delay(attempt)
                             await asyncio.sleep(delay)
                         continue
-                    
+
                     raw = await resp.text()
                     data = json.loads(raw)
                     content = data["choices"][0]["message"]["content"]
-            except (aiohttp.ClientError, asyncio.TimeoutError, json.JSONDecodeError, KeyError) as e:
+            except (aiohttp.ClientError, asyncio.TimeoutError, json.JSONDecodeError, KeyError, IndexError) as e:
                 last_reason = str(e)[:100]
                 if attempt < QWEN_MAX_RETRIES:
-                    delay = QWEN_RETRY_BACKOFF ** attempt
+                    delay = _compute_retry_delay(attempt)
                     await asyncio.sleep(delay)
                 continue
-            
+
             content = (content or "").strip()
             if not content:
                 last_reason = "空回應"
                 if attempt < QWEN_MAX_RETRIES:
-                    delay = QWEN_RETRY_BACKOFF ** attempt
+                    delay = _compute_retry_delay(attempt)
                     await asyncio.sleep(delay)
                 continue
-            
+
             # 清理 AI 加上去的 code block
             if content.startswith("```"):
                 content = "\n".join(content.splitlines()[1:-1]) if content.endswith("```") else "\n".join(content.splitlines()[1:])
+            if breaker is not None:
+                breaker.record_success()
             print(f"    ✓ {story_title[:40]}... 完成")
             sys.stdout.flush()
             return content
 
         print(f"    ✗ {story_title[:40]}... 失敗：{last_reason}")
         sys.stdout.flush()
+        if ended_on_rate_limit and breaker is not None:
+            breaker.record_rate_limit_failure(last_reason)
         return ""
 
 
-def run_qwen(prompt):
+def run_qwen(prompt, breaker=None):
     """Call the local Qwen endpoint (OpenAI-compatible) and return raw text.
 
-    Retries up to QWEN_MAX_RETRIES times on connection errors, non-2xx HTTP,
-    or unparseable/empty responses, with exponential backoff (base^attempt seconds).
+    Retries up to QWEN_MAX_RETRIES times on transient connection errors,
+    non-2xx HTTP, or unparseable/empty responses with bounded exponential backoff.
+    Does not retry 401/403 auth errors and caps 429 retries and backoff.
     """
+    if breaker is not None:
+        breaker.check()
+
     url = QWEN_BASE_URL.rstrip("/") + "/chat/completions"
     headers = {
         "Authorization": f"Bearer {QWEN_API_KEY}",
@@ -168,13 +304,40 @@ def run_qwen(prompt):
     }
 
     last_reason = ""
+    rate_limit_retries = 0
+    ended_on_rate_limit = False
+
     for attempt in range(1, QWEN_MAX_RETRIES + 1):
+        if breaker is not None:
+            breaker.check()
+
+        ended_on_rate_limit = False
         try:
             resp = requests.post(url, headers=headers, json=payload, timeout=QWEN_TIMEOUT)
         except requests.RequestException as e:
             last_reason = f"連線失敗: {e}"
             print(f"❌ Qwen {last_reason} (attempt {attempt}/{QWEN_MAX_RETRIES})")
         else:
+            if resp.status_code in FATAL_AUTH_STATUS_CODES:
+                err_body = " ".join(resp.text[:300].split())
+                last_reason = f"HTTP {resp.status_code}" + (f": {err_body}" if err_body else "")
+                print(f"❌ Qwen 認證失敗（不重試）：{last_reason}")
+                if breaker is not None:
+                    breaker.record_auth_failure(resp.status_code, err_body)
+                return ""
+            if resp.status_code == RATE_LIMIT_STATUS_CODE:
+                err_body = " ".join(resp.text[:300].split())
+                retry_after = resp.headers.get("Retry-After") if getattr(resp, "headers", None) else None
+                last_reason = "HTTP 429" + (f": {err_body}" if err_body else "")
+                ended_on_rate_limit = True
+                print(f"Qwen {last_reason} (attempt {attempt}/{QWEN_MAX_RETRIES})")
+                if rate_limit_retries < QWEN_RATE_LIMIT_MAX_RETRIES and attempt < QWEN_MAX_RETRIES:
+                    rate_limit_retries += 1
+                    delay = _compute_retry_delay(rate_limit_retries, retry_after=retry_after)
+                    print(f"⏳ HTTP 429，{delay:.1f}s 後第 {rate_limit_retries}/{QWEN_RATE_LIMIT_MAX_RETRIES} 次重試…")
+                    time.sleep(delay)
+                    continue
+                break
             if resp.status_code != 200:
                 last_reason = f"HTTP {resp.status_code}: {resp.text[:500]}"
                 print(f"Qwen {last_reason} (attempt {attempt}/{QWEN_MAX_RETRIES})")
@@ -194,14 +357,18 @@ def run_qwen(prompt):
                         # 清理 AI 加上去的 code block
                         if content.startswith("```"):
                             content = "\n".join(content.splitlines()[1:-1]) if content.endswith("```") else "\n".join(content.splitlines()[1:])
+                        if breaker is not None:
+                            breaker.record_success()
                         return content
 
         if attempt < QWEN_MAX_RETRIES:
-            delay = QWEN_RETRY_BACKOFF ** attempt
+            delay = _compute_retry_delay(attempt)
             print(f"⏳ {delay:.1f}s 後重試…")
             time.sleep(delay)
 
-    print(f"❌ Qwen 重試 {QWEN_MAX_RETRIES} 次仍失敗：{last_reason}")
+    print(f"❌ Qwen 重試失敗：{last_reason}")
+    if ended_on_rate_limit and breaker is not None:
+        breaker.record_rate_limit_failure(last_reason)
     return ""
 
 
@@ -276,8 +443,9 @@ def render_headline_list(stories):
     return "\n".join(lines)
 
 
-def process_category(category, articles, base_dir, timestamp):
+def process_category(category, articles, base_dir, timestamp, breaker=None):
     stories = group_stories(articles)
+    active_breaker = breaker if breaker is not None else QwenCircuitBreaker()
 
     deep_blocks = []
     headline_stories = []
@@ -297,26 +465,28 @@ def process_category(category, articles, base_dir, timestamp):
 
     # Process AI stories in parallel with progress bar
     if stories_to_analyze:
+        active_breaker.check()
         semaphore = asyncio.Semaphore(QWEN_MAX_PARALLEL)
-        
-        async def analyze_story(fp, story, scores):
+
+        async def analyze_story(session, fp, story, scores):
             allowed_urls = {art["link"] for art in story["articles"]}
             prompt = build_prompt_deep(story, allowed_urls)
-            
-            async with aiohttp.ClientSession() as session:
-                raw_response = await run_qwen_async(session, prompt, story["title"], semaphore)
-            
+
+            raw_response = await run_qwen_async(
+                session, prompt, story["title"], semaphore, breaker=active_breaker
+            )
+
             if not raw_response:
                 logging.warning("Qwen 無回應，story 降級為速報：%s", story["title"])
                 headline_stories.append(story)
                 return
-            
+
             digest, reason = parse_digest(raw_response, allowed_urls)
             if digest is None:
                 logging.warning("Story 被丟棄（%s）: %s", reason, story["title"])
                 headline_stories.append(story)
                 return
-            
+
             deep_blocks.append(render_story_block(story["title"], digest, scores))
             story_records.append(StoryRecord(
                 title=story["title"],
@@ -329,8 +499,19 @@ def process_category(category, articles, base_dir, timestamp):
             ))
 
         async def run_all():
-            tasks = [analyze_story(fp, story, scores) for fp, story, scores in stories_to_analyze]
-            await asyncio.gather(*tasks)
+            async with aiohttp.ClientSession() as session:
+                tasks = [
+                    asyncio.create_task(analyze_story(session, fp, story, scores))
+                    for fp, story, scores in stories_to_analyze
+                ]
+                try:
+                    await asyncio.gather(*tasks)
+                except QwenFatalError:
+                    for task in tasks:
+                        if not task.done():
+                            task.cancel()
+                    await asyncio.gather(*tasks, return_exceptions=True)
+                    raise
 
         asyncio.run(run_all())
 
@@ -385,6 +566,7 @@ def summarize_all():
     cat_order = ["Strategy", "Global", "Finance", "Investments", "AI", "Energy", "Technology", "TW Social", "TW News"]
     sorted_categories = sorted(categorized_data.keys(), key=lambda x: cat_order.index(x) if x in cat_order else 999)
 
+    breaker = QwenCircuitBreaker()
     category_bodies = {}
     successful = 0
     total_cats = len(sorted_categories)
@@ -392,10 +574,15 @@ def summarize_all():
         articles = categorized_data[category]
         print(f"[{idx}/{total_cats}] 正在處理分類：{category} ({len(articles)} 篇文章)...")
         try:
-            body, _archive = process_category(category, articles, base_dir, timestamp)
+            body, _archive = process_category(category, articles, base_dir, timestamp, breaker=breaker)
             category_bodies[category] = body
             successful += 1
             print(f"[{idx}/{total_cats}] ✓ {category} 完成")
+        except QwenFatalError as e:
+            logging.error("Qwen 熔斷器觸發，立即中止摘要流程：%s", e)
+            print(f"❌ [FAIL-FAST] Qwen 熔斷器觸發，立即中止摘要流程：{e}", file=sys.stderr)
+            shutil.rmtree(base_dir, ignore_errors=True)
+            raise
         except Exception as e:
             logging.exception("分類 %s 處理失敗: %s", category, e)
             print(f"[{idx}/{total_cats}] ✗ {category} 失敗：{e}")
@@ -420,4 +607,8 @@ def summarize_all():
 
 
 if __name__ == "__main__":
-    summarize_all()
+    try:
+        summarize_all()
+    except QwenFatalError as e:
+        print(f"❌ summarizer.py 快速失敗終止：{e}", file=sys.stderr)
+        sys.exit(1)

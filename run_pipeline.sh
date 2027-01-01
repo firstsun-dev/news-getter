@@ -13,15 +13,28 @@ MODE="${1:-full}"
 
 echo "=== [$(date)] 啟動新聞深度總結 Pipeline (mode: $MODE) ==="
 
-if [ ! -d ".venv" ]; then
+if [ ! -d ".venv" ] || [ ! -x ".venv/bin/python3" ]; then
     echo "正在建立隔離的 Python 虛擬環境 (.venv)..."
     python3 -m venv .venv
 fi
 
 echo "Step 1: 啟動環境並抓取 RSS..."
 source .venv/bin/activate
-./.venv/bin/pip install --upgrade pip --quiet
-./.venv/bin/pip install -r requirements.txt --quiet
+
+if command -v sha256sum >/dev/null 2>&1; then
+    REQ_HASH=$(sha256sum requirements.txt | awk '{print $1}')
+else
+    REQ_HASH=$(shasum -a 256 requirements.txt | awk '{print $1}')
+fi
+REQ_STAMP=".venv/.requirements.sha256"
+
+if [ ! -f "$REQ_STAMP" ] || [ "$(cat "$REQ_STAMP" 2>/dev/null)" != "$REQ_HASH" ]; then
+    echo "安裝／更新 Python 依賴 (requirements.txt)..."
+    ./.venv/bin/python3 -m pip install -r requirements.txt --quiet
+    printf '%s\n' "$REQ_HASH" > "$REQ_STAMP"
+else
+    echo "Python 依賴已是最新（略過 pip install）。"
+fi
 PYTHONPATH=. ./.venv/bin/python3 src/fetch.py
 
 if [ ! -f "data/raw_data.json" ]; then
