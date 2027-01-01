@@ -1,0 +1,2751 @@
+{
+  "date": "2027-01-01",
+  "runs": [
+    {
+      "time": "06:18",
+      "categories": [
+        {
+          "name": "AI",
+          "anchor": "AI",
+          "archive_url": "./history/2027-01-01_06-18/index.html#AI",
+          "stories": [],
+          "watchlist": [
+            {
+              "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+              "url": "https://arxiv.org/abs/2612.49216",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+              "url": "https://arxiv.org/abs/2612.49257",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+              "url": "https://arxiv.org/abs/2612.49247",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
+              "url": "https://arxiv.org/abs/2612.49295",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "On the reliability of introspective self-reports in language models",
+              "url": "https://arxiv.org/abs/2612.49305",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
+              "url": "https://arxiv.org/abs/2612.49306",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Does a Benchmark Auditor Beat Flagging Everything? Pricing Defects in Evaluation Environments by Expected Loss",
+              "url": "https://arxiv.org/abs/2612.49351",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Rigorous Knowledge and Efficient Queries for Trustworthy AI, Proceedings of the 5th Workshop on Logic and Practice of Programming (LPOP)",
+              "url": "https://arxiv.org/abs/2612.49312",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+              "url": "https://arxiv.org/abs/2612.49335",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Discovering Covert Group-Conditional Behavior in LLMs",
+              "url": "https://arxiv.org/abs/2612.49353",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction",
+              "url": "https://arxiv.org/abs/2612.49363",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Imitating Human Mouse Movement with Diffusion Models, Action Chunking and Noise Control",
+              "url": "https://arxiv.org/abs/2612.49391",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "FullStackArena: Evaluating Browser Agents in Dynamic and Temporally Evolving Full-Stack Environments",
+              "url": "https://arxiv.org/abs/2612.49404",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Qualified to audit: A multi-aspect human--agent framework for trustworthy artificial intelligence in engineering systems",
+              "url": "https://arxiv.org/abs/2612.49412",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "SAGEflex: A Platform for Scalable Agent-based Grid-Edge Flexibility",
+              "url": "https://arxiv.org/abs/2612.49421",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Quantifying Prompt-Induced Structural Uncertainty in LLM Reasoning with Markov Models: A Case Study in Clinical Depression Detection",
+              "url": "https://arxiv.org/abs/2612.49431",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Newtonometry: Benchmarking AI Agents on Applied Science",
+              "url": "https://arxiv.org/abs/2612.49532",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "How Faithful Is Environment Generation? Shared Drift in LLM-Built Benchmarks",
+              "url": "https://arxiv.org/abs/2612.49496",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "ReCast: Compressing Recurrent Checkpoints with Three Inputs",
+              "url": "https://arxiv.org/abs/2612.49620",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "The System--Specification Alignment Problem: Forming, Assessing, and Warranting Competence in Artificial Agents",
+              "url": "https://arxiv.org/abs/2612.49639",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "BPEByte: Reusing BPE Vocabulary Priors for Robust Patching in Hierarchical Byte-Level Language Models",
+              "url": "https://arxiv.org/abs/2612.49633",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Cryomni: Cryo-EM Foundation Model Using Self-Supervised Learning",
+              "url": "https://arxiv.org/abs/2612.49778",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Progress-Aware Action Generation and Selection for Web Agents",
+              "url": "https://arxiv.org/abs/2612.49652",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Decision instability beyond retrieval metrics in consolidated agent memory",
+              "url": "https://arxiv.org/abs/2612.49782",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Tikhonov Adapters: Backpropagation-Free Adaptation of Large Language Models via Self-Distillation",
+              "url": "https://arxiv.org/abs/2612.49813",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "What Expert Tasks Teach Inkling: Reinforcement Learning for Professional Work",
+              "url": "https://arxiv.org/abs/2612.49801",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Learning Shared Continuous Dynamics from Unpaired Population Snapshots",
+              "url": "https://arxiv.org/abs/2612.49838",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "SingGuard-RSI: A Unified Policy-Adaptive Decision Guardrail with Co-Evolving Harness",
+              "url": "https://arxiv.org/abs/2612.49854",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "RegBench: Source-Grounded Benchmarks for Regulatory Cross-Reference Reasoning",
+              "url": "https://arxiv.org/abs/2612.49873",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "CellExam: Evaluating Large Language Models Across Five Single-Cell Tasks",
+              "url": "https://arxiv.org/abs/2612.49864",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "StrayKeys: Counterfactual Analysis of Policy-Grounded Credential Disclosure in Language Model Agents",
+              "url": "https://arxiv.org/abs/2612.49931",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "FUABench: Benchmarking LLM Agents for Direct Tokamak Plasma Control",
+              "url": "https://arxiv.org/abs/2612.49909",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Across the Beam, Along the Path: Learning to Survive Beam Search in Generative Recommendation",
+              "url": "https://arxiv.org/abs/2612.49878",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "DChord: Schema-Aware Speculative Decoding for Structured Generation",
+              "url": "https://arxiv.org/abs/2612.49951",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Language model personas express traits despite attenuated person-situation dynamics",
+              "url": "https://arxiv.org/abs/2612.50055",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "SCOPE: Answer-Space-Guided Information Acquisition for LLM Agents",
+              "url": "https://arxiv.org/abs/2612.50002",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Act Fast, Stop Right: Benchmarking Adaptive Action Batching in GUI Agents",
+              "url": "https://arxiv.org/abs/2612.50070",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "GROVE: Guiding Diverse Exploration for Autonomous Scientific Problem Solving",
+              "url": "https://arxiv.org/abs/2612.50156",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "FD-ToolBench: Benchmarking Full-Duplex Voice Agents Across Live Tool Calling and Asynchronous Result Delivery",
+              "url": "https://arxiv.org/abs/2612.50110",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "SecondLook: Post-Hoc Self-Verification of Radiology Reports Generated by Vision-Language Models",
+              "url": "https://arxiv.org/abs/2612.50182",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Ontology World Models",
+              "url": "https://arxiv.org/abs/2612.50332",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Superhuman AI for real-world multiplayer poker",
+              "url": "https://arxiv.org/abs/2612.50198",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "PAREX: Gold-Free Answer-Preserving Early Exit for Reasoning Models",
+              "url": "https://arxiv.org/abs/2612.50363",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "DuplexBridge: Enabling Full-Duplex GUI Interaction with Turn-Based Large Multimodal Models",
+              "url": "https://arxiv.org/abs/2612.50494",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Arena-OM: Agent Harness for Ontology Matching Evaluation",
+              "url": "https://arxiv.org/abs/2612.50420",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "FlemingBench: How Many Scientific Discoveries Are Our AI Agents Missing?",
+              "url": "https://arxiv.org/abs/2612.50532",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "General-purpose multimodal LLMs directly tackle diverse spatiotemporal transcriptomics tasks",
+              "url": "https://arxiv.org/abs/2612.50643",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "The Turandot Protocol for Self-Renewing Reasoning Benchmarks",
+              "url": "https://arxiv.org/abs/2612.50506",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Supervise What You Certify: Stop-Harm Prediction for Early Stopping in Reasoning Models",
+              "url": "https://arxiv.org/abs/2612.50663",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Graph-in-the-loop inference decouples graph fidelity from language-model scale at two model sizes",
+              "url": "https://arxiv.org/abs/2612.50801",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Verifiable autonomous experimentation across virtual and physical laboratories",
+              "url": "https://arxiv.org/abs/2612.50691",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "CAPRE: Counterfactual-Augmented Path-Based Reasoning for Extrapolative Link Prediction on Temporal Knowledge Graphs",
+              "url": "https://arxiv.org/abs/2612.50890",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Free a Few, Lock the Rest: Fast Rescheduling under Dense Plant Rules with LLM-Written Selectors",
+              "url": "https://arxiv.org/abs/2612.50905",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "More Than Meets the Eye: Measuring Logical Reasoning Beyond a Single Accuracy",
+              "url": "https://arxiv.org/abs/2612.50908",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Verifying the Verifiers: A Calibrated Audit of 15 Agent Benchmarks",
+              "url": "https://arxiv.org/abs/2612.50941",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Robust-RSI: Fault Repair in Autonomous Model Training for Recursive Self-Improvement",
+              "url": "https://arxiv.org/abs/2612.50976",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "When Agents Make Sensitive Access Necessary: Credit Assignment for Least-Privilege Tool Use",
+              "url": "https://arxiv.org/abs/2612.50914",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Before Declaring a Winner in LLM Evaluation: The Power Limits of Two Aggregate Scores",
+              "url": "https://arxiv.org/abs/2612.50984",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Peacodec: Automatic Compressor Discovery with AI",
+              "url": "https://arxiv.org/abs/2612.51042",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents",
+              "url": "https://arxiv.org/abs/2612.51000",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Fighting Goodhart's Law: Measuring Generalization Surprise in AI",
+              "url": "https://arxiv.org/abs/2612.51058",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Retrieve, Expand, Decide: A Modular Design Framework for Long-Term Memory Access",
+              "url": "https://arxiv.org/abs/2612.51072",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms",
+              "url": "https://arxiv.org/abs/2612.51061",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Same Procedure, Different Rules: Continuous Error-Driven Adaptation Across Contexts",
+              "url": "https://arxiv.org/abs/2612.51092",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+              "url": "https://arxiv.org/abs/2612.51184",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Artificial Scarcity",
+              "url": "https://arxiv.org/abs/2612.47607",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Can an Embodied Agent Act Now? AuthActBench: A Diagnostic Benchmark for Authorization-Aware Action under Visual Uncertainty",
+              "url": "https://arxiv.org/abs/2612.49213",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "XLoom: Weaving One Shared Transformer Through Encoder and Decoder for 0.1M-Parameter Crack Segmentation",
+              "url": "https://arxiv.org/abs/2612.49219",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Verifiable State-Machine Plans for Small Language Model Agents",
+              "url": "https://arxiv.org/abs/2612.49260",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "CIMA: Toolkit for Circuit Investigation and Model Analysis",
+              "url": "https://arxiv.org/abs/2612.49266",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "MatDuet: Agentic Procedural Material Extraction from Generative Video Models",
+              "url": "https://arxiv.org/abs/2612.49288",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "OpenLAM: A Latent Action Foundation Model for World Modeling and Robot Control",
+              "url": "https://arxiv.org/abs/2612.49308",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Spatial-as-Refinement: Gated Graph Operators over Strong Temporal Predictors for Scalable Spatio-Temporal Forecasting",
+              "url": "https://arxiv.org/abs/2612.49340",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Self-Critic Reinforcement Learning: Learning to Critique Transfers to Generation",
+              "url": "https://arxiv.org/abs/2612.49345",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Spiking Encoder-Only Active Inference: Dynamic Control through Neuromorphic Joint-Embedding Learning",
+              "url": "https://arxiv.org/abs/2612.49355",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Generalized Edit Flows Beyond Single-Token Edits",
+              "url": "https://arxiv.org/abs/2612.49356",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Reasoning in Motion: A Hypothesis-Evidence-Decision Harness for LLM-Guided Recovery from Driving Disruptions",
+              "url": "https://arxiv.org/abs/2612.49521",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Noemia: A Shared Thought Space for Asymmetric Multimodal Grounding in Human--AI Voice Dialogue",
+              "url": "https://arxiv.org/abs/2612.49550",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Competitive Agentic Shopping May Hurt Consumers",
+              "url": "https://arxiv.org/abs/2612.49572",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "PanAgretti: A Panel-Scale Computing Substrate for Agentic AI Serving",
+              "url": "https://arxiv.org/abs/2612.49614",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "SMART: Verifiable LLM-Agent Calculations for Interacting Electrons in Low-Dimensional Materials",
+              "url": "https://arxiv.org/abs/2612.49673",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "SURF: Expressive Structural Adaptation for Billion-Scale Link Prediction with Graph Foundation Models",
+              "url": "https://arxiv.org/abs/2612.49730",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Intermediate-Goal-Informed Scorer for Long-Horizon Goal-Conditioned RL",
+              "url": "https://arxiv.org/abs/2612.49737",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Timetable: Serving LLM Agents with Efficiency Contexts",
+              "url": "https://arxiv.org/abs/2612.49771",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Retrieval Is Not Enough: Rethinking Retrieval-Augmented Generation for Agentic High-Level Synthesis Optimization",
+              "url": "https://arxiv.org/abs/2612.49805",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Success-Guided Activation Steering: Prompt-Level Prediction and Gating at Matched Safety",
+              "url": "https://arxiv.org/abs/2612.49823",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "DLeap: Scaling Parallel Speculative Decoding via Conditional Context Retrieval",
+              "url": "https://arxiv.org/abs/2612.49871",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Awakening Verbalizer Forensics: Training-Free Readout Alignment for AI-Generated Image Detection in MLLMs",
+              "url": "https://arxiv.org/abs/2612.49913",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Computer Vision for Education in the Era of Multimodal Foundation Models",
+              "url": "https://arxiv.org/abs/2612.49915",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Frozen LLMs Meet Radio: Unifying Signal Cognition and Wireless Sensing",
+              "url": "https://arxiv.org/abs/2612.49949",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "InterReason: Sharing and Shaping Situated Reasoning with AR Agents",
+              "url": "https://arxiv.org/abs/2612.49956",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "RePT: Re-targeted Post-Training for Multi-Agent Traffic Simulation",
+              "url": "https://arxiv.org/abs/2612.49958",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "LDIS: Efficient Long-Context Training Data Synthesis via Interleaved Study",
+              "url": "https://arxiv.org/abs/2612.49969",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Discovering Sequential Color Encodings for Machine Map Reading through Vision-Language Model Feedback",
+              "url": "https://arxiv.org/abs/2612.49971",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Remember What Matters: On-Demand Memory for Long-Horizon Robotic Manipulation",
+              "url": "https://arxiv.org/abs/2612.49986",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Curbing Reward Hacking in AI Agent Swarms Performing Knowledge Work: Evidence From Swarms of up to 100,000 Agents",
+              "url": "https://arxiv.org/abs/2612.49975",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "PassFlow: Serving Looped LMs One Pass at a Time",
+              "url": "https://arxiv.org/abs/2612.49994",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "ChainIT Agentic Complete Commerce: Runtime Provable Identity, Authority, Compliance, and Governed Execution for AI-Initiated Commerce",
+              "url": "https://arxiv.org/abs/2612.50030",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Routing by Block Summaries Can Miss High-Scoring Keys in Compressed Sparse Attention",
+              "url": "https://arxiv.org/abs/2612.50036",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Hidden Tokenization Tax in Masked Diffusion Language Models",
+              "url": "https://arxiv.org/abs/2612.50054",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "RoboLesson: Closing the Learning Loop for Robot-Use Agents via Adaptive Curricula",
+              "url": "https://arxiv.org/abs/2612.50057",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "ConCap: Constraint- and Capability-Aware Brain-Cerebellum Collaboration for Robotic Manipulation",
+              "url": "https://arxiv.org/abs/2612.50045",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "UniFlow-IAD: A Unified Multimodal Model for Industrial Anomaly Detection, Grounding, and Generation",
+              "url": "https://arxiv.org/abs/2612.50087",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Prefill-Only Inference-Cost Attacks and Defenses in Reasoning RAG via Conflict-Induced Hesitation",
+              "url": "https://arxiv.org/abs/2612.50090",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Balancing Accuracy and Efficiency in Time Series Foundation Model Selection",
+              "url": "https://arxiv.org/abs/2612.50098",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Real-Time Video Super-Resolution on Smartphone GPUs: Mobile AI 2026 Challenge Report",
+              "url": "https://arxiv.org/abs/2612.50103",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Suppressed LLM Behaviors Can Remain When Blind Audits Find Nothing",
+              "url": "https://arxiv.org/abs/2612.50109",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "ReThink: Hierarchical Recurrent Thinking for Autonomous Research",
+              "url": "https://arxiv.org/abs/2612.50127",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "X-CEED: eXplainable CAM-based Entropy framework for joint Estimation and Detection",
+              "url": "https://arxiv.org/abs/2612.50161",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "EvoCost: Cost-Effective Agents via Harness Self-Evolution",
+              "url": "https://arxiv.org/abs/2612.50163",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "E-CONAN Framework for Evaluating Textual Generative Models",
+              "url": "https://arxiv.org/abs/2612.50213",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "$\\mu$AP: Feature Learning with Standard Attention in the Infinite-Width Limit",
+              "url": "https://arxiv.org/abs/2612.50218",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "When Memory Misleads: Learning Task-Conditioned Applicability for Reliable Conversational Memory",
+              "url": "https://arxiv.org/abs/2612.50226",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Safety $\\times$ Security: AgentS$^2$Range for Evaluating Long-Horizon Cyber Attacks on Agent-based Systems",
+              "url": "https://arxiv.org/abs/2612.50228",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Procedo: Learning Process References from Passing Runs to Evaluate Computer-Use Agents",
+              "url": "https://arxiv.org/abs/2612.50281",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "EchoAlign: Learning Personalized Style from Parts to Whole",
+              "url": "https://arxiv.org/abs/2612.50284",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "AgentBridge: Efficient State Synchronization in Cloud-Edge Agent Systems",
+              "url": "https://arxiv.org/abs/2612.50305",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "The AI Co-Educator: A Framework and Guide for Verification in Machine Learning Higher Education",
+              "url": "https://arxiv.org/abs/2612.50306",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Benchmarking vision-language models for coding iRAP road attributes from street imagery",
+              "url": "https://arxiv.org/abs/2612.50339",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "LLM Reasoning within Hierarchical Task Planning for UAV Teams under Unreliable Communication",
+              "url": "https://arxiv.org/abs/2612.50345",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "On the Hidden Geometry and Minimax Regret in Stochastic Bandit Convex Optimization",
+              "url": "https://arxiv.org/abs/2612.50388",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "ClawDojo: Safe, Programmable Defense Testing for Personal Agents",
+              "url": "https://arxiv.org/abs/2612.50412",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "More Steps Do Not Help: Overcoming Sampling Bias in Time-Series Diffusion Models",
+              "url": "https://arxiv.org/abs/2612.50395",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Adapt, Then Certify: Stage-Decoupled Selective Prediction with Knowledge Graph Foundation Models on Unseen Graphs",
+              "url": "https://arxiv.org/abs/2612.50418",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "TARJMAN: An Algerian Dialect to Modern Standard Arabic Translation Corpus and Models",
+              "url": "https://arxiv.org/abs/2612.50431",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "The Materials Scientist Agent: Reinforcement Learning for Crystal Discovery",
+              "url": "https://arxiv.org/abs/2612.50434",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Closing the Loop on Formal GPGPU Repair: From Failing Workloads to Bit-Exact Execution",
+              "url": "https://arxiv.org/abs/2612.50579",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Enumerating the Maximal Reasons of Tree Ensembles: Complexity and an Anytime Tableau",
+              "url": "https://arxiv.org/abs/2612.50564",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Checking Clinical Risk Models for Directional Reversals and Incompatible Nested Outcomes",
+              "url": "https://arxiv.org/abs/2612.50454",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "EasyMem: Making Long-Term Conversational Memory Easier for Smaller Language Models",
+              "url": "https://arxiv.org/abs/2612.50633",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "What Benchmarks Measure and What They Miss: LLM Evaluation as Technical and Governance Infrastructure",
+              "url": "https://arxiv.org/abs/2612.50644",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Pareto Optimization with Agents: A Comparison of Reward Representations in Two Materials Design Tasks",
+              "url": "https://arxiv.org/abs/2612.50677",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Beyond First-Success Stopping: Unbiased Estimation of Pass@k Curves",
+              "url": "https://arxiv.org/abs/2612.50708",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "PURGE: Extreme MoE Pruning via Joint Reconstruction with Functional Token Weighting",
+              "url": "https://arxiv.org/abs/2612.50731",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "LFO-BTG: A Symbolic Connection Approach for Decoupling Probabilistic VLM Planning and Execution via First-Principles Skills and Typed Behavior Trees",
+              "url": "https://arxiv.org/abs/2612.50728",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "FRAC: Global-Local Evidence Fusion With Relation-Aware Signed Residual Correction for Low-Altitude Referring Remote Sensing Image Segmentation",
+              "url": "https://arxiv.org/abs/2612.50793",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Agreement Is Not Enough: Model-Refined Segmentation Benchmarks Can Favor the Refiner's Family",
+              "url": "https://arxiv.org/abs/2612.50800",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Robustness from Execution Structure in Learning-Augmented Non-Clairvoyant Scheduling",
+              "url": "https://arxiv.org/abs/2612.50772",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Splice: Vision-Language Models Share Perception, Not Reasoning",
+              "url": "https://arxiv.org/abs/2612.50862",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "AMIS: Advanced Metadata Intelligent System",
+              "url": "https://arxiv.org/abs/2612.50827",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "The Language Model Proposes, the Swarm Refines: Automated Design of Optimization Algorithms",
+              "url": "https://arxiv.org/abs/2612.50818",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Looking for Trouble: Review Suggestions Help People Catch AI-Generated Video, but Make Them Suspect Real Ones",
+              "url": "https://arxiv.org/abs/2612.50865",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "To Wait or Not to Wait: When Timely Replies Matter for Interactive Agents",
+              "url": "https://arxiv.org/abs/2612.50894",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "CulturalScenes: Do Image Generators Respect Local Cultural Norms?",
+              "url": "https://arxiv.org/abs/2612.50873",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Forecasting Short-Budget Reasoning Accuracy: Grid Artifacts, Extrapolation Limits, and Readout Sensitivity",
+              "url": "https://arxiv.org/abs/2612.50924",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Back from the Future: Simulation-Grounded Foresight for Consequential Decisions with LLM Agents",
+              "url": "https://arxiv.org/abs/2612.50913",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Whose Line Is It Anyway? LLM-Mediated Interaction Design in Dramamancer",
+              "url": "https://arxiv.org/abs/2612.50896",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Decision Boundaries and Selective Risk in Reasoning Verification",
+              "url": "https://arxiv.org/abs/2612.50972",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Physical RSI Gym: An Evaluation Framework for Physical Recursive-Self-Improvement",
+              "url": "https://arxiv.org/abs/2612.50975",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Tangra: Adaptive Bidirectional Activation Compression for Attention-FFN Disaggregated MoE Serving",
+              "url": "https://arxiv.org/abs/2612.50965",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "From Pixels to Features: Rethinking Visual Compression for Multimodal Embeddings",
+              "url": "https://arxiv.org/abs/2612.50987",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning",
+              "url": "https://arxiv.org/abs/2612.50992",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "When Does Prediction Help Planning? A Survey of World Models for Language Agents",
+              "url": "https://arxiv.org/abs/2612.51004",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict Reasoning Without CoT Grading",
+              "url": "https://arxiv.org/abs/2612.51113",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Forgetting Is the Easy Part: What Continual Learning Actually Requires, from Corrections to Shared Memory",
+              "url": "https://arxiv.org/abs/2612.51103",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Understanding the Principles and Techniques of Efficient LLM Inference",
+              "url": "https://arxiv.org/abs/2612.51084",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
+              "url": "https://arxiv.org/abs/2612.51117",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
+              "url": "https://arxiv.org/abs/2612.51122",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Modeling Longitudinal Patient States with an EHR World Model",
+              "url": "https://arxiv.org/abs/2612.51114",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+              "url": "https://arxiv.org/abs/2612.51130",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Isopignistic Canonical Decomposition via Belief Evolution Network",
+              "url": "https://arxiv.org/abs/2405.02653",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Accelerated Gradient Temporal Difference Learning",
+              "url": "https://arxiv.org/abs/1611.09328",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "OneEdit: A Neural-Symbolic Collaboratively Knowledge Editing System",
+              "url": "https://arxiv.org/abs/2409.07497",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "JADS: A Framework for Self-supervised Joint Aspect Discovery and Summarization",
+              "url": "https://arxiv.org/abs/2405.18642",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Traffic-R1: Reinforced LLMs Bring Human-Like Reasoning to Traffic Signal Control Systems",
+              "url": "https://arxiv.org/abs/2508.02344",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "LDBPNT: Learnable dominant belief-preserving negation transformation for heterogeneous frames open-world information fusion based on Dempster-Shafer theory of evidence",
+              "url": "https://arxiv.org/abs/2508.08075",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "PSG-Agent: Personalized Safety Guardrails for LLM-based Agents",
+              "url": "https://arxiv.org/abs/2509.23614",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "GPO: Learning from Critical Steps to Improve LLM Reasoning",
+              "url": "https://arxiv.org/abs/2509.16456",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "MissMAC-Bench: Building Solid Benchmark for Missing Modality Issue in Robust Multimodal Affective Computing",
+              "url": "https://arxiv.org/abs/2602.00811",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Self-Guard: Defending Large Reasoning Models via enhanced self-reflection",
+              "url": "https://arxiv.org/abs/2602.00707",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Risky-Bench: Evaluating Agentic Safety Risks in Real-World Life-Assist Deployments",
+              "url": "https://arxiv.org/abs/2602.03100",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "MeetBench-XL: Calibrated Multi-Dimensional Evaluation and Learned Dual-Policy Agents for Real-Time Meetings",
+              "url": "https://arxiv.org/abs/2602.03285",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "TFRBench: A Reasoning Benchmark for Evaluating Forecasting Systems",
+              "url": "https://arxiv.org/abs/2604.05364",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "LABSHIELD: A Multimodal Benchmark for Safety-Aware Reasoning and Planning in Chemical Laboratories",
+              "url": "https://arxiv.org/abs/2603.11987",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "A Progressive Training Strategy for Embodied Vision-Language Models to Mitigate Spatio-Temporal Hallucinations",
+              "url": "https://arxiv.org/abs/2604.10506",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Ambig-DS: How Coding Agents Handle Evaluation Ambiguity in Data Science",
+              "url": "https://arxiv.org/abs/2605.09698",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Locating Errors in Tables Whose Entries and Totals May Both Be Wrong",
+              "url": "https://arxiv.org/abs/2604.23588",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "The Many Faces of On-Policy Distillation: Pitfalls, Mechanisms, and Fixes",
+              "url": "https://arxiv.org/abs/2605.11182",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Agent Personas Shift Allocation Decisions About People: A Detail Shared with One Candidate Can Outweigh Merit",
+              "url": "https://arxiv.org/abs/2605.28114",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Sustaining AI safety: Control-theoretic external impossibility, intrinsic necessity, and structural requirements",
+              "url": "https://arxiv.org/abs/2605.12963",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Think-Before-Speak: From Internal Evaluation to Public Expression in Multi-Agent Social Simulation",
+              "url": "https://arxiv.org/abs/2606.03137",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Toward Fine-Grained Forgetting:Attribute Unlearning for Multimodal Large Language Models",
+              "url": "https://arxiv.org/abs/2608.01008",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Matching Supervision to the Student's Learning Capacity: A Unified Framework for On-Policy Self-Distillation",
+              "url": "https://arxiv.org/abs/2608.08176",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Continual LLM-Driven Algorithm Design With Bounded Forgetting for Adaptive Bitrate Streaming",
+              "url": "https://arxiv.org/abs/2608.15138",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Dual-Cache Latent Space Communication between Heterogeneous Language Models",
+              "url": "https://arxiv.org/abs/2608.20617",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Reflection with Action-Induced Visual Differences for Desktop GUI Agents",
+              "url": "https://arxiv.org/abs/2608.24015",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "The Social Compression of Understanding: Prediction, Trust, and Transmission",
+              "url": "https://arxiv.org/abs/2609.04962",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "LifeFuse-Mem: Lifecycle-Aware Residual Fusion Against Temporary Instruction Overwriting for Long-Term Memory",
+              "url": "https://arxiv.org/abs/2609.12436",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Adversarial Closed-Loop Curriculum for Evolving Role-Playing Agents",
+              "url": "https://arxiv.org/abs/2609.28609",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "MergeHEIR: Mitigating Multimodal Hallucinations as the Tax of Model Merging",
+              "url": "https://arxiv.org/abs/2609.32422",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Missing Evidence Triggers No Error: How Open-World LLM Agents Answer User Needs",
+              "url": "https://arxiv.org/abs/2609.33509",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Sapien: A Stateful Policy Engine for Autonomous AI Agents",
+              "url": "https://arxiv.org/abs/2610.00797",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Network World Models as Environments for Algorithm Design on Complex Systems",
+              "url": "https://arxiv.org/abs/2610.01048",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Auditing Escalation Reliability in Healthcare LLM Agents: A Perturbation-Controlled Benchmark of Workflow-State Failures",
+              "url": "https://arxiv.org/abs/2610.21270",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "ACE-Compression: Ability-Centric Evaluation for Large Language Model Compression",
+              "url": "https://arxiv.org/abs/2610.27913",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Claims of emergence in AI should be grounded in information decomposition",
+              "url": "https://arxiv.org/abs/2610.28479",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "HyperSkill: Training-Free Omnimodal GRPO via Hypergraph-Indexed Skill-Library Evolution",
+              "url": "https://arxiv.org/abs/2611.15178",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Ask2Decide: Benchmarking How Well LLM Agents Acquire Decision-Relevant Information from Humans",
+              "url": "https://arxiv.org/abs/2611.13015",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Adding Tasks to Distilled LLM Workflows",
+              "url": "https://arxiv.org/abs/2611.19299",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "KnowledgeClaw: Towards Agentic Knowledge Engineering via Omnimodal Hypergraphs",
+              "url": "https://arxiv.org/abs/2611.24294",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Compiling Agent Traces into Typed Workflows for Cheaper and Faster Execution of Recurring Tasks",
+              "url": "https://arxiv.org/abs/2611.36322",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "WorldOcc: Real-Time Counterfactual Simulation in 3D Occupancy for Autonomous Driving",
+              "url": "https://arxiv.org/abs/2611.36881",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "BRAPO: Alternating Belief Refinement and Program Optimization for Autonomous Research Agents",
+              "url": "https://arxiv.org/abs/2611.39790",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Evolution of Residual Populations in nGPT",
+              "url": "https://arxiv.org/abs/2612.14983",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Image2MUA: Generative Modeling of Trial-Level Macaque MUA with Area-Structured Visual Expert Routing",
+              "url": "https://arxiv.org/abs/2612.30364",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Incoherent Feedback: Eliminating Massive Activations at Softmax Boundaries",
+              "url": "https://arxiv.org/abs/2612.31016",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Benchmarking Frontier Models as Post-Training Researchers",
+              "url": "https://arxiv.org/abs/2612.32598",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Homotopy-Class Enumeration with Multi-Solution Jump Point Search",
+              "url": "https://arxiv.org/abs/2612.36028",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Intuit-WAM: A World Action Model with Intuition as the First Step of Imagination",
+              "url": "https://arxiv.org/abs/2612.39582",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "The Xu-TGR Criteria for Artificial General Intelligence: Stages of Industrial Development and a Minimal Benchmark Design",
+              "url": "https://arxiv.org/abs/2612.40545",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Kanon: Infrastructure-Level Recursive Self-Improvement for LLM Accelerator Kernels",
+              "url": "https://arxiv.org/abs/2612.41831",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Digital Tycho: Benchmarking scientific discovery by AI through active telescope observations",
+              "url": "https://arxiv.org/abs/2612.40894",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Auto-Chroma: Automating the Design of Test-Time Time-Series Model Portfolios with Memory-Augmented LLM Agents",
+              "url": "https://arxiv.org/abs/2612.44281",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
+              "url": "https://arxiv.org/abs/2612.45519",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Real Returns, Misleading Lessons: Experience Mirage in Financial LLM Agents",
+              "url": "https://arxiv.org/abs/2612.45911",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "ModuleFit: Preserving Module Composition in Model Merge",
+              "url": "https://arxiv.org/abs/2612.44671",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Statistical guarantees for Robust deep learning under heavy-tailed noise and covariates",
+              "url": "https://arxiv.org/abs/2009.06202",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Vibe Trading Agent OS: A Dual-Engine Harness Enabling Traditional Investors to Build Trustworthy and Usable Quantitative Strategies",
+              "url": "https://arxiv.org/abs/2612.48039",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Survivors: Coalitions, Brokers, and Double Agents in LLM Gameplay",
+              "url": "https://arxiv.org/abs/2612.48259",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Soft Preference Optimization: Aligning Language Models to Expert Distributions",
+              "url": "https://arxiv.org/abs/2405.00747",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "A Case for Dataset Specific Profiling",
+              "url": "https://arxiv.org/abs/2208.03315",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "TimeXer: Empowering Transformers for Time Series Forecasting with Exogenous Variables",
+              "url": "https://arxiv.org/abs/2402.19072",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "M5: A Whole Genome Bacterial Encoder at Single Nucleotide Resolution",
+              "url": "https://arxiv.org/abs/2407.03392",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "LOLAMEME: Logic, Language, Memory, Mechanistic Framework",
+              "url": "https://arxiv.org/abs/2406.02592",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "HLM-Cite: Hybrid Language Model Workflow for Text-based Scientific Citation Prediction",
+              "url": "https://arxiv.org/abs/2410.09112",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Diffusion Self-Distillation for Zero-Shot Customized Image Generation",
+              "url": "https://arxiv.org/abs/2411.18616",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "LOGO -- Long cOntext aliGnment via efficient preference Optimization",
+              "url": "https://arxiv.org/abs/2410.18533",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Privacy-Preserving Dynamic Assortment Selection",
+              "url": "https://arxiv.org/abs/2410.22488",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "VideoGen-of-Thought: Step-by-step generating multi-shot video with minimal manual intervention",
+              "url": "https://arxiv.org/abs/2412.02259",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Adaptive Unimodal Regulation for Balanced Multimodal Information Acquisition",
+              "url": "https://arxiv.org/abs/2503.18595",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Grams: Gradient Descent with Adaptive Momentum Scaling",
+              "url": "https://arxiv.org/abs/2412.17107",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "StableToolBench-MirrorAPI: Modeling Tool Environments as Mirrors of 7,000+ Real-World APIs",
+              "url": "https://arxiv.org/abs/2503.20527",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "EthosGPT: Whose Values Guide Technological Change? Cultural Representation, Language-Model Updates, and Creative Destruction",
+              "url": "https://arxiv.org/abs/2504.09861",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Inference-Time Scaling for Generalist Reward Modeling",
+              "url": "https://arxiv.org/abs/2504.02495",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "COCA: Cross-Model Collaboration for Test-Time Adaptation via Corrective Complementarity",
+              "url": "https://arxiv.org/abs/2506.23724",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "PGT-I: Scaling Spatiotemporal GNNs with Memory-Efficient Distributed Training",
+              "url": "https://arxiv.org/abs/2507.11683",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "LENS: Choosing Among Language Models with Intermediate-Layer Answer Probabilities",
+              "url": "https://arxiv.org/abs/2507.23167",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "AutiHero: Engaging Parents in Creating Personalized, Multi-path Social Narratives for Autistic Children",
+              "url": "https://arxiv.org/abs/2509.17608",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Physics-informed Neural-operator Predictive Control for Drag Reduction in Turbulent Flows",
+              "url": "https://arxiv.org/abs/2510.03360",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Mixture of Contexts for Long Video Generation",
+              "url": "https://arxiv.org/abs/2508.21058",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "RA-Gen: A Controllable Code Generation Framework Using ReAct for Multi-Agent Task Execution",
+              "url": "https://arxiv.org/abs/2510.08665",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Randomized HyperSteiner: A Stochastic Delaunay Triangulation Heuristic for the Hyperbolic Steiner Minimal Tree",
+              "url": "https://arxiv.org/abs/2510.09328",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Revisiting Long-context Modeling from Context Denoising Perspective",
+              "url": "https://arxiv.org/abs/2510.05862",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "DeepCode: Open Agentic Coding",
+              "url": "https://arxiv.org/abs/2512.07921",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Hold Onto That Thought: Assessing KV Cache Compression On Reasoning",
+              "url": "https://arxiv.org/abs/2512.12008",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Beyond Function-Level Search: Repository-Aware Dual-Encoder Code Retrieval with Adversarial Verification",
+              "url": "https://arxiv.org/abs/2510.24749",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "DIVER-1: Scaling Intracranial EEG Foundation Models for Transferable Representations",
+              "url": "https://arxiv.org/abs/2512.19097",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Coordinated Humanoid Manipulation with Choice Policies",
+              "url": "https://arxiv.org/abs/2512.25072",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "EgoReAct: Egocentric Video-Driven 3D Human Reaction Generation",
+              "url": "https://arxiv.org/abs/2512.22808",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Text is All You Need for Vision-Language Model Jailbreaking",
+              "url": "https://arxiv.org/abs/2602.00420",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "A3D: Adaptive Affordance Assembly with Dual-Arm Manipulation",
+              "url": "https://arxiv.org/abs/2601.11076",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Entropy-Gated Selective Policy Optimization:Token-Level Gradient Allocation for Hybrid Training of Large Language Models",
+              "url": "https://arxiv.org/abs/2602.03309",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Ruka-v2: Tendon Driven Open-Source Dexterous Hand with Wrist and Abduction for Robot Learning",
+              "url": "https://arxiv.org/abs/2603.26660",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Categorical Perception in Large Language Model Hidden States: Structural Warping at Digit-Count Boundaries",
+              "url": "https://arxiv.org/abs/2603.28258",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "IndustryCode: A Benchmark for Industry Code Generation",
+              "url": "https://arxiv.org/abs/2604.02729",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Toward Consistent World Models with Multi-Token Prediction and Latent Semantic Enhancement",
+              "url": "https://arxiv.org/abs/2604.06155",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "WebExpert: domain-aware web agents with critic-guided expert experience for high-precision search",
+              "url": "https://arxiv.org/abs/2604.06177",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Learned Modality Gating for Prostate MRI Lesion Segmentation: Five-Fold Component Contrasts and Gate Behavior in Convolutional and State-Space Networks",
+              "url": "https://arxiv.org/abs/2604.10702",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Nodes That Share Their Early Random-Walk Return Probabilities",
+              "url": "https://arxiv.org/abs/2604.17324",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Defusing the Trigger: Trajectory-Informed Attention Rebalancing for LLM Backdoor Mitigation",
+              "url": "https://arxiv.org/abs/2604.24162",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Peer-Predictive Self-Training for Language Model Reasoning",
+              "url": "https://arxiv.org/abs/2604.13356",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Maximizing Rollout Informativeness under a Fixed Budget: A Submodular View of Tree Search for Tool-Use Agentic Reinforcement Learning",
+              "url": "https://arxiv.org/abs/2605.05262",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "X-Voice: Enabling Everyone to Speak 30 Languages via Zero-Shot Cross-Lingual Voice Cloning",
+              "url": "https://arxiv.org/abs/2605.05611",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "When Errors Can Be Beneficial: A Categorization of Imperfect Rewards for Policy Gradient",
+              "url": "https://arxiv.org/abs/2604.25872",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Kinetic-Optimal Scheduling with Moment Correction for Metric-Induced Discrete Flow Matching in Zero-Shot Text-to-Speech",
+              "url": "https://arxiv.org/abs/2605.09386",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "SOD: Step-wise On-policy Distillation for Small Language Model Agents",
+              "url": "https://arxiv.org/abs/2605.07725",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "RRCM: Ranking-Driven Retrieval over Collaborative and Meta Memories for LLM Recommendation",
+              "url": "https://arxiv.org/abs/2605.07129",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "MemReread: Enhancing Agentic Long-Context Reasoning via Memory-Guided Rereading",
+              "url": "https://arxiv.org/abs/2605.10268",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Decoupled and Divergence-Conditioned Prompt for Multi-domain Dynamic Graph Foundation Models",
+              "url": "https://arxiv.org/abs/2605.13540",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Transformers Linearly Represent Constraint-based World Models in Sudoku",
+              "url": "https://arxiv.org/abs/2605.18847",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "From Context Distillation to Latent Memory Management: Selecting and Activating Distilled Memories",
+              "url": "https://arxiv.org/abs/2605.28889",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "GAC: Noise-Aware Adaptive Mixing for Hybrid SFT-RL Post-Training",
+              "url": "https://arxiv.org/abs/2605.26184",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "VCap: Hypergeometric Rewards for Weak-to-Strong Visual Captioning",
+              "url": "https://arxiv.org/abs/2605.28023",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "iLoRA: Bayesian Low-Rank Adaptation with Latent Interaction Graphs for Microbiome Diagnosis",
+              "url": "https://arxiv.org/abs/2605.30179",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Progress-SQL: Improving Reinforcement Learning for Text-to-SQL via Progressive Rewards",
+              "url": "https://arxiv.org/abs/2606.06825",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Evolve as a Team: Collaborative Self-Evolution for LLM-based Multi-Agent Systems",
+              "url": "https://arxiv.org/abs/2605.29790",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "On-Policy Distillation with Curriculum Turn-level Guidance for Multi-turn Agents",
+              "url": "https://arxiv.org/abs/2606.15912",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "WorldModelLens: From Attention to Rollouts, a Framework for World Model Interpretability",
+              "url": "https://arxiv.org/abs/2606.09936",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Grammar-Constrained Decoding Can Jailbreak LLMs into Generating Malicious Code",
+              "url": "https://arxiv.org/abs/2606.11817",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Seen, Said, or Forgotten? A Causal Audit of Visual KV Memory Across Dialog Turns",
+              "url": "https://arxiv.org/abs/2607.25467",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Is Serving-Time Language-Model Inference Necessary for Recommendation? Evidence from Generative and Agentic Settings",
+              "url": "https://arxiv.org/abs/2608.01260",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "DLAM: Distributional Latent Actions with Temporal Constraints",
+              "url": "https://arxiv.org/abs/2607.27138",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "AgenticRag-R1: Agentic Reinforcement Learning with Stack Memory for Multi-Step Reasoning, Retrieval and Memorizing",
+              "url": "https://arxiv.org/abs/2608.29622",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "4DStreamCtrl: Interactive Video Generation with Online 4D Control",
+              "url": "https://arxiv.org/abs/2608.25479",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "When Policies Change Probabilities: Modular Decision-Making for LLM Code Review",
+              "url": "https://arxiv.org/abs/2608.02677",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Architectural Sampling: Test-Time Scaling via Computational Diversity in Frozen Vision-Language Models",
+              "url": "https://arxiv.org/abs/2610.01687",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Reflections on Trusting Trust, Revisited: Evolution Poisoning Attacks against Self-Modifying Coding Agents with Poisoned Benchmarks",
+              "url": "https://arxiv.org/abs/2609.17817",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "X-RACE: XAI-assisted Recurrent neural network Attribution for Channel Estimation",
+              "url": "https://arxiv.org/abs/2609.11211",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Rethinking Routing Exploration in Modern Mixture-of-Experts",
+              "url": "https://arxiv.org/abs/2610.22353",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "A self-learning scientific agent for X-ray diffraction",
+              "url": "https://arxiv.org/abs/2610.07862",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Itgan at NADI 2026 shared task: Parameter-Efficient Whisper Adaptation for Robust, Mixed-Dialect and Code-Switched Arabic ASR",
+              "url": "https://arxiv.org/abs/2610.09934",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Beyond Action Prediction: Learning Search-Free Planning in Latent Space",
+              "url": "https://arxiv.org/abs/2610.23615",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Metamodel-Guided LLM Decoding for Consistent DSL Generation",
+              "url": "https://arxiv.org/abs/2610.29749",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "FusionEval: Benchmarking Model Fusion for Large Language Models",
+              "url": "https://arxiv.org/abs/2610.30162",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Mine or Yours? Self-Other Confusion in Latent LLM Communication",
+              "url": "https://arxiv.org/abs/2610.33020",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "On Gradual Conformity in Large Language Models: Statistical Evidence from Answer Distributions",
+              "url": "https://arxiv.org/abs/2610.36668",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Attention as Lattice Gauge Theory: Relations Interact Only Through Wilson Loops",
+              "url": "https://arxiv.org/abs/2610.37656",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Traffic-VL: Reinforced Vision-Language Models for Generalizable End-to-End Traffic Signal Control",
+              "url": "https://arxiv.org/abs/2611.06353",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Piccolo-1.5: Multimodal Decision Models through Data-Driven Recursive Self-Improvement",
+              "url": "https://arxiv.org/abs/2611.24651",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "EgoX: Egocentric Cross-Embodiment Manipulation with Embodiment Dreaming",
+              "url": "https://arxiv.org/abs/2611.16728",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Pretrain the Editor: Towards Generalizable Action Editing for Robot Foundation Models",
+              "url": "https://arxiv.org/abs/2611.38517",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "QASparse: Query-Adaptive Sparse Attention with Tailored Budgets and Tokens",
+              "url": "https://arxiv.org/abs/2611.29280",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "HiUni: Harmonizing Understanding and Generation in Shared Visual Space",
+              "url": "https://arxiv.org/abs/2611.26107",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Thor2: Force-Aware Humanoid Whole-Body Control from Aligned Motion-Force Priors",
+              "url": "https://arxiv.org/abs/2612.05666",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "GaNsZO: Gauss-Newton Step-sized Zeroth-Order Optimization for Memory-Efficient LLM Fine-Tuning",
+              "url": "https://arxiv.org/abs/2612.07143",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Lifted Bellman Linear Programming for Offline RL over Action Chunks: Steering and Policy Extraction for VLA Models",
+              "url": "https://arxiv.org/abs/2611.39337",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "A BIT-TOKEN Theory of Artificial Intelligence",
+              "url": "https://arxiv.org/abs/2612.19100",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "EvaMM: Relational Evidence Access in Multimodal Memory for Long-Video Reasoning",
+              "url": "https://arxiv.org/abs/2612.18196",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Automated Space Mission Design via Agentic Loops",
+              "url": "https://arxiv.org/abs/2612.25639",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Parallax: Simulating Organizational AI Adoption Across Many Worlds",
+              "url": "https://arxiv.org/abs/2612.30254",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling",
+              "url": "https://arxiv.org/abs/2612.27713",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Finite Life as the Ground of AI Ethics: Technical Success and the Evacuation of Human Agency",
+              "url": "https://arxiv.org/abs/2612.27270",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Compositional Diffusion with Maximal-Noise Transitions for Long-Horizon Planning",
+              "url": "https://arxiv.org/abs/2612.34797",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Trusting What Agents Do, Not What They Score: Behavior-based Audit in Offline RL",
+              "url": "https://arxiv.org/abs/2612.32753",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "DiffAR: Intra-Block Autoregressive Decoding for Efficient Diffusion Language Models",
+              "url": "https://arxiv.org/abs/2612.30417",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "MV-JEPA: A World Model for Planning across Observation Conditions",
+              "url": "https://arxiv.org/abs/2612.39254",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "DSCE-Net: Dual Spatial Contrast Encoding for Camera-LiDAR Off-Road Segmentation",
+              "url": "https://arxiv.org/abs/2612.36250",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Confirming a Known Fact Can Cost Language Models Correct Answers Elsewhere",
+              "url": "https://arxiv.org/abs/2612.34841",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Rethinking Inference Acceleration for Instruction-Based Image Editing: Disentangling Quality, Fidelity, and Computational Cost",
+              "url": "https://arxiv.org/abs/2612.39266",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Domo: Scaffolding Routine Management for Children with ADHD through AI-mediated Child-Parent Collaboration on Planning, Tracking, and Reflection",
+              "url": "https://arxiv.org/abs/2612.40436",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Deslopper",
+              "url": "https://arxiv.org/abs/2612.41139",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "MeshPrior: Training-Time 3D Supervision for Photorealistic Generation",
+              "url": "https://arxiv.org/abs/2612.41529",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Measuring the calibration of non-binary ratings",
+              "url": "https://arxiv.org/abs/2612.41565",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Counted as Human: How Agent Pull Requests from Personal Accounts Inflate Estimated Effects of Coding-Agent Adoption",
+              "url": "https://arxiv.org/abs/2612.41889",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Teaching Coding Agents Engineering Judgment",
+              "url": "https://arxiv.org/abs/2612.42393",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "AInur: Planetary-Scale Societal Simulation Without Per-Agent LLMs",
+              "url": "https://arxiv.org/abs/2612.42560",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Overview of the FinReason Cup 2026 Task 3: Financial Audit Verification",
+              "url": "https://arxiv.org/abs/2612.44260",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Unifying Fingertip Motion and Joint Posture for Dexterous Hand Retargeting",
+              "url": "https://arxiv.org/abs/2612.44305",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "XMan-VLA: Training and Execution Recipes for Everyday Humanoid Manipulation",
+              "url": "https://arxiv.org/abs/2612.44350",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+              "url": "https://arxiv.org/abs/2612.44721",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Generative AI and Customer Service Performance: Field Evidence from Automation and Augmentation at Scale",
+              "url": "https://arxiv.org/abs/2612.45694",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "Universal law of double descent from a single eigenvalue",
+              "url": "https://arxiv.org/abs/2612.47897",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "DuoRUA: Full-Duplex Human-Robot Interaction While Acting",
+              "url": "https://arxiv.org/abs/2612.46803",
+              "tier": 1,
+              "seen_count": 1
+            },
+            {
+              "title": "LaGym: Optimizing Autonomous Driving through Closed-Loop Interaction with Latent World Models",
+              "url": "https://arxiv.org/abs/2612.48061",
+              "tier": 1,
+              "seen_count": 1
+            }
+          ],
+          "no_signal": true,
+          "deep_count": 0,
+          "watch_count": 334
+        },
+        {
+          "name": "Finance",
+          "anchor": "Finance",
+          "archive_url": "./history/2027-01-01_06-18/index.html#Finance",
+          "stories": [],
+          "watchlist": [
+            {
+              "title": "South Korea trade surplus hits record high in Dec on strong exports",
+              "url": "https://www.investing.com/news/economic-indicators/south-korea-trade-surplus-hits-record-high-in-dec-on-strong-exports-5109581",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "South Korea exports post best year in more than half a century on AI boom",
+              "url": "https://www.investing.com/news/economic-indicators/south-korea-exports-post-best-year-in-more-than-half-a-century-on-ai-boom-5109595",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "US weekly jobless claims edge up from cyber-attack induced lows",
+              "url": "https://www.investing.com/news/economic-indicators/us-weekly-jobless-claims-edged-up-last-week-5108778",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "Natural gas storage data reveals smaller-than-expected drawdown",
+              "url": "https://www.investing.com/news/economic-indicators/natural-gas-storage-data-reveals-smallerthanexpected-drawdown-93CH-5108886",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "Oil surges 7% as Trump weighs resuming Iran strikes",
+              "url": "https://www.investing.com/news/commodities-news/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh-5108417",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "Gold prices see worst year since 2013, with spot prices down 36% from record high",
+              "url": "https://www.investing.com/news/commodities-news/gold-heads-for-4th-monthly-loss-on-hawkish-fed-outlook-set-for-annual-drops-5108418",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "Trump says ‘nothing imminent’ on Iran",
+              "url": "https://www.ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "Trump vetoes amendment to infrastructure bill as Democrats ready to control Congress",
+              "url": "https://www.investing.com/news/commodities-news/trump-vetoes-amendment-to-infrastructure-bill-as-democrats-ready-to-control-congress-5108401",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "US sugar consumers worry about higher prices from proposed tariff increase",
+              "url": "https://www.investing.com/news/commodities-news/us-sugar-consumers-worry-about-higher-prices-from-proposed-tariff-increase-5109001",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "Copper surges after Trump imposes new tariff",
+              "url": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
+              "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "US stocks post slim gains in worst year since 2022",
+              "url": "https://www.ft.com/content/7c30454e-41ca-47d1-a855-e5093e6a6459?syn-25a6b1a6=1",
+              "tier": 2,
+              "seen_count": 1
+            }
+          ],
+          "no_signal": true,
+          "deep_count": 0,
+          "watch_count": 12
+        },
+        {
+          "name": "Global",
+          "anchor": "Global",
+          "archive_url": "./history/2027-01-01_06-18/index.html#Global",
+          "stories": [],
+          "watchlist": [
+            {
+              "title": "At least 60 dead after avalanche buries Kashmir village",
+              "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "'The toughest year for Cubans' - BBC reports from Havana",
+              "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+              "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+              "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+              "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "Trump says US working to get stranded Americans out of Cuba",
+              "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+              "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "California's Rose Parade postponed for first time ever over relentless storm",
+              "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+              "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "'This is no way to live': Cubans call for change after US strikes",
+              "url": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
+              "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "South Africans turn to drones to help tackle sky-high crime rate",
+              "url": "https://www.bbc.co.uk/news/articles/cwj33n44y14zo?at_medium=RSS&at_campaign=rss",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+              "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+              "tier": 2,
+              "seen_count": 1
+            }
+          ],
+          "no_signal": true,
+          "deep_count": 0,
+          "watch_count": 13
+        },
+        {
+          "name": "Investments",
+          "anchor": "Investments",
+          "archive_url": "./history/2027-01-01_06-18/index.html#Investments",
+          "stories": [],
+          "watchlist": [
+            {
+              "title": "How Warren Buffett Learned to Face Death in His Final Years - WSJ",
+              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYnFQMUNFTTZQWkx1cEhZaWJqZ1I5M3hkX05ZbDNaLTdLdlZsUWdRbmxZQklGaVg0SVBqQU5Vd2RRY0dlTTk1RGN2dWdoSThyZ2N1M3RHNWo3czAyVFZDS2ZMVXh4bS1WVzc1aVRqRHhOakhVaHAyVkxVM1hiMkdQc3hHS1ZRdWxHdDNOcEhveWExQmZtY1JiNkJQYkdUdw?oc=5",
+              "tier": 4,
+              "seen_count": 1
+            },
+            {
+              "title": "Warren Buffett’s final wish leaves Berkshire facing a major risk - TheStreet",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBmYy1PajAySnMxSTJTQ2NQa3QwSXpxbFppQmNDdEdtUXVMWGxuNTRTbHM3OHlhNENGc2dvZEcwNE90cnVRUHQ2WGk2emRidXhZdng0WG5HYjZLWGNWTDZLNnFTcXZXVkxheDdtUUFHWDVpQ18zMmdKWlVIMGdVZw?oc=5",
+              "tier": 4,
+              "seen_count": 1
+            },
+            {
+              "title": "Warren Buffett Dumped Airline Stocks in 2020 but Berkshire Now Owns $5.4 Billion of Delta - The Globe and Mail",
+              "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPR2pNQ2Q2R3NubzNSVkVyQ21OYmVrWTc1NE1MR0l5XzVyVTlNYXJwZXBlWmxTN0F4bFlKYUJYcy14Qm1wMUI2WG1XNS1KRWk2UFp2c2ZCTFN3eEVOYXpOSVBkbF9DLV9KcVFCc1FucGRORjlzVi0xT2lmTE90dEJCNzNlbUhZNmI5WDdUVWVNbGZSV3pPSVVxTDR2dXpmWVNENVR5U1hzM1NiQ1FLV2lCY01WR0QwZ1dOb09XVHdtRVg0SVZxWEYtQ2JxRUJsMlFzOXM5SHJpWUVudHQzZ0pESHF4TGxMTlE3Wl9vNDFGMWlZT05FbTliekhWQjdhNDJo?oc=5",
+              "tier": 4,
+              "seen_count": 1
+            },
+            {
+              "title": "Goldman Sachs Stock Plunged About 62% in 2 Months. Warren Buffett's $5 Billion Deal Kept Paying Berkshire $500 Million a Year - 24/7 Wall St.",
+              "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQN1Q2cmk1aURlU0RlYlNyNzJ5dFhQR2tCTWZzNmRqaXVhbUM4b3FHR283ODNUTElWeE11WTEwbC1vWkdZWkE3ZEhrbkZpdVdzZW94VFRwTGRMR2V6WkFMTWk2NHJraUFtNi1PSW5XZUlrQmVHQmh6S3k3MzdqU3lMVFM1Y21fWkFVU2xDY1BqQzFKZVVCWVFTMWxITENrd1lWMFA4X1pqbXhTVTRhdlZ4U0RZdXVxTncxckFleUptc3Nqa0xCcjdndVRzWlZfS2I1ZFhUYnhFak9NX0lJTTVncVVoLS04ZExIYmJzT0E1bGN1Tl9IUkFB?oc=5",
+              "tier": 4,
+              "seen_count": 1
+            },
+            {
+              "title": "Warren Buffett Dumped Airline Stocks in 2020 but Berkshire Now Owns $5.4 Billion of Delta - 24/7 Wall St.",
+              "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORkpTcERBQ3R5cmNDZ19WU2lETndvMWMyZHZlaDZyWGhwZ2lsY2NVdnd6S0kwVG1fOTJtZlNXVzh2N3lvOHFNWUl4eDd3UTNmSUh0eUtSaU9pZWliYXZZZWJENHd5XzQ0elVQV2VSczBRY0RzZ05HX1R5d0w3c1dRaUI0SnBRazlhWXpuckI4QVlWaVljT1Fvb1hndDd1clQzcHhOUlp3S1ZVR1l1RmN4a3V2ZGpyVGt3SkpFY3BnTWRLRHk1NldnRWdXdkc?oc=5",
+              "tier": 4,
+              "seen_count": 1
+            },
+            {
+              "title": "Greg Abel Beats S&P 500 in First Year Leading Berkshire Hathaway: How Top Stock Picks Performed - TradingView",
+              "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNd0RnRGltYXRYbkhUaVR5Z3F5WXV6YWVsYy1KTXYzRFFpWGFnLXJHQnpyeUNRS2kwa09GMlNIaHZxY0h2LUNmWVNpYnl1dmZmYTBGNzlUWkFPa2g2Sm9XVTh1bUwtb05RenZSUW5KSUpEa0c1dEl0YXZleE54OUljX3lYdVIwS1JJclozazl3R1RLUGlKX09YSHRvUTAxZVFOYk92YVROZHJ5Zlg2VXRyUlpCS2NGUC1LS2dvM3FLRVdvSUN0S0ViMVhRY2FNa29lcDJVaEVHQjNwb2REbUJFRHFUNUtRZWdJ?oc=5",
+              "tier": 4,
+              "seen_count": 1
+            },
+            {
+              "title": "Warren Buffett Dumped Airline Stocks in 2020 but Berkshire Now Owns $5.4 Billion of Delta - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTGw3SFBidVp0UzZybjVUYUdzMTdBbXA4OVFSekQxby16TXZoWlQwcXVjVkpWMnJNQ29HcGp1QVhEZGFVNkhrdjA0SzhXM25mVHU1bHZQbEJjNmVjM1VfckZ2WnktdlA5Y0pSaHI0elE3bDVXekVYTDlrR0VPaFBpQXlUZTFLYkw3RG9DblZzcVgyTnF4Z3hjTzB2VnUtV2l2TDRv?oc=5",
+              "tier": 4,
+              "seen_count": 1
+            },
+            {
+              "title": "Berkshire Is Beating the S&P 500 by 23 Points Since September - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUjVyN2s2WVJMa2hlempXdUE4SU9BMExtWVpfVmVSczRiZGlMVzBJb0Q4WDRnQkl6X0VaczlWaDg2QUQxV2hubnd1Y2lXbUlfOHZHTHhKQWFKVzdBNHNsYXNkRnJCVzJrU2swSXpfdExka3N0eHBPN3JJNDJZVElldGZ5aHI3OFVzQU16X0tXaDhfYTJ4bnc?oc=5",
+              "tier": 4,
+              "seen_count": 1
+            },
+            {
+              "title": "Berkshire Is Beating the S&P 500 by 23 Points Since September - 24/7 Wall St.",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQb3FnV2FKd3MzNTVvazhSTFRRZU8wZHQyT2JnTEtXVmRjOXJNdllDX0dveDF2cVR5MGVWVkd3cEdpRHRfY1pSVTRJb01OY1N6Yi10a0dWOXB0MmdaRzlLZnlJOVpqaVRkandYYTdHM0ZHTHQxQkJTTFJNeFotakF6eE5fbjYyblFWVlh6R3gxaWFTeGNKV2IxWm4yZVhzaEF3eU1rSks0NA?oc=5",
+              "tier": 4,
+              "seen_count": 1
+            },
+            {
+              "title": "Warren Buffett's \"Down Escalator\" Warning Is Back at 3.8% Inflation - The Motley Fool",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdnJUd1B5NjhrU3BoRF9xOURDNmpoUElubTUtZVk3QXktenc0T29HQTZOdlZjaDBCUnlSaFVPNWUyTTZNczRMNnBTTGZncEZhZEY3NHpQNlhGM2FuLXlFQ1NHY2Zzdk5OeFNjelE5TTEwRGVvOTZzZTFFcEJMdmk3SUgwV0pITEZoT1M3ZEZzTDZuMkpHUnFESUZ3M3p3dUgxUk85TUo0M1RNeXc?oc=5",
+              "tier": 4,
+              "seen_count": 1
+            },
+            {
+              "title": "Warren Buffett's \"Down Escalator\" Warning Is Back at 3.8% Inflation - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYXJWSHdycldDZTRfXzMyajlxc2xaZXJVTnp5RnZHSGRKalZ5Z3R2TWJSVGJnNGJ0N2twSlRYbXNGRE92dWRydTBUQlRuRzNSQWFyci1waEYzY0dHME81OEh2LWFPa0xXdU5HX2xkNmR5QzJWWWlpWW41UEQtSzNfbVFtbnc3TGF6YkxBNzdyV0ZIMV9VbXJxR2ZjeHU?oc=5",
+              "tier": 4,
+              "seen_count": 1
+            },
+            {
+              "title": "Goldman Sachs Stock Plunged About 62% in 2 Months. Warren Buffett’s $5 Billion Deal Kept Paying Berkshire $500 Million a Year - AOL.com",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NNmg1TkUzaUlzeXM5WGtVSVdwMnEyemo3azN1T0txRWNxRUxPOXRyWE1mcVcyWXhKUFRxNjRSVGtpSEpHZ1FNN0xCb2EtZVFNaUR5RkgyZjk4ZWVoZVRQQURZblVJNkd6SkdjNW9JTlVQYWJFVUNWOGsxbmRMTU0?oc=5",
+              "tier": 4,
+              "seen_count": 1
+            },
+            {
+              "title": "Warren Buffett's \"Down Escalator\" Warning Is Back at 3.8% Inflation - The Globe and Mail",
+              "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOWjlfS2lVVEhsT2p6V0liWVRMV19UMk83UmVOeGpDdWg3OUtqbWNicFF1M1I5ZlctdjJMZkxYeWRMa3Y4WWRkWVRLV29rTjNEcmpmZkhQZFFhQ1NsYml1dWp5clN0X1kyTV8zUDF0cjRweWhzNVRTSm9LTFFlSWJDLXVZVDNGZ1dQdGpLQmJVSlNlODhUaXNyR3ZoclNFcTZ6bDJSWEZQcUQ0d1BILXA4VTFZRlJ0cHlUcFVJcVBfZDRFUzRqcl9Wcjc5Y1MzWWlwS2ZvclR6WmpoQkh6ajVhaVVvMUtIN2s?oc=5",
+              "tier": 4,
+              "seen_count": 1
+            },
+            {
+              "title": "Bruce Cheng, founder of Delta Electronics, dies - Taipei Times",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4wOTRCa3RHdW1ma05RbVU0TElCQXFiMU9mVWZkaE95Vjg0QTFHd2gtZUpCNEdnNW1ranZCMS0zN0lITlN3aExwZ3BxdWRVVEJhZXZpTkdtQVNnRlFsX21pOV9jc2d4ZVlnSS16WVNmM0NqOTEwT3c?oc=5",
+              "tier": 4,
+              "seen_count": 1
+            }
+          ],
+          "no_signal": true,
+          "deep_count": 0,
+          "watch_count": 14
+        },
+        {
+          "name": "Social Sentiment",
+          "anchor": "Social-Sentiment",
+          "archive_url": "./history/2027-01-01_06-18/index.html#Social-Sentiment",
+          "stories": [],
+          "watchlist": [
+            {
+              "title": "Year In Review: In 2026, unprecedented investment in AI intensified the global race for tech supremacy, computing power & advanced semiconductors. arab.news/pbtg2 - Facebook",
+              "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVWo2WVBTelNMdDFEV3o1MXNZQktBMFNlNmc0dHpmVHlINGR3azN6ZnZ0X25CclI3QkpLdGhONER4NnFmcUh4V0pNMXVHWW95cmc0RkR0S0p4LTFDY1pYQm9VQ25oZFNvam1kT0RiRWZQQWIwVEpQM3R0QWFYMUkwUm9BS0d1YUVKbFhiaEg2VFJoZWhsYkpwZ2RWRHhCS1FsSXFqZlQwNTdGeHB3SGdfR1FiQWJoUkE5aDZ4cEpEejhlRjBuT3lSdng1dnh5bWJWTV9Qcg?oc=5",
+              "tier": 4,
+              "seen_count": 1
+            }
+          ],
+          "no_signal": true,
+          "deep_count": 0,
+          "watch_count": 1
+        },
+        {
+          "name": "TW News",
+          "anchor": "TW-News",
+          "archive_url": "./history/2027-01-01_06-18/index.html#TW-News",
+          "stories": [],
+          "watchlist": [
+            {
+              "title": "苗栗大千醫院喜迎6名元旦寶寶 有媽媽生第4胎",
+              "url": "https://health.ltn.com.tw/article/breakingnews/5689757",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "「混血89」棄保潛逃！滯中國突高調拍片 網酸爆：被通還能挑時間執行喔",
+              "url": "https://news.ltn.com.tw/news/society/breakingnews/5689738",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "川普簽署NASA授權法案 外交部歡迎台美深化太空合作",
+              "url": "https://news.ltn.com.tw/news/politics/breakingnews/5689769",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "「背傷疤是劍士恥辱」 緬甸青年跨海來台接受膝關節微創手術順利出院",
+              "url": "https://health.ltn.com.tw/article/breakingnews/5689768",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "元旦最狂路跑！中榮醫護跑11公里吃台中肉圓 他狂吞15顆",
+              "url": "https://health.ltn.com.tw/article/breakingnews/5689763",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "《航海王》神曲原唱來了！北谷洋宣布來台開唱 售票資訊一次看",
+              "url": "https://ent.ltn.com.tw/news/breakingnews/5689762",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "新北元旦升旗 副市長張麗善首亮相",
+              "url": "https://news.ltn.com.tw/news/politics/breakingnews/5689750",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "台達電創辦人鄭崇華辭世 清大細數對清大及教育的貢獻與付出",
+              "url": "https://ec.ltn.com.tw/article/breakingnews/5689760",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "台北101煙火口白太逼真！A-Lin遭誤認現場喊話 本人親揭真相",
+              "url": "https://ent.ltn.com.tw/news/breakingnews/5689766",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "腹痛從肚臍移至右下腹  恐是急性闌尾炎",
+              "url": "https://health.ltn.com.tw/article/breakingnews/5689767",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "彰化立委補選》魏平政民調領先黃正盛 縣黨部交國民黨中央定奪",
+              "url": "https://news.ltn.com.tw/news/politics/breakingnews/5689746",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "北市熱水器遷移最高補助6000元 老舊集合住宅修繕最高20萬",
+              "url": "https://news.ltn.com.tw/news/life/breakingnews/5689753",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "劉德華紅館跨年！超大咖天王來了 霸氣放話：不再做任何人嘉賓",
+              "url": "https://ent.ltn.com.tw/news/breakingnews/5689751",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "金曲歌后助陣杜汶澤！曹雅雯翻唱鄧麗君《千言萬語》被逼出恨意",
+              "url": "https://ent.ltn.com.tw/news/breakingnews/5689748",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "離婚10天前夫結新歡！前妻網路公審「知三當三不得好死」遭判刑",
+              "url": "https://news.ltn.com.tw/news/society/breakingnews/5689758",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "民眾黨又喊要上街！律師一看地點開轟黃國昌：法律人最壞示範",
+              "url": "https://news.ltn.com.tw/news/politics/breakingnews/5689724",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "點火燻黑木床板 法官判無罪：美觀受損不算燒燬",
+              "url": "https://news.ltn.com.tw/news/society/breakingnews/5689744",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "元旦連假首日國5、蘇花順暢 1/2估續湧出遊車潮",
+              "url": "https://news.ltn.com.tw/news/life/breakingnews/5689745",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "元旦連假首日南下墾丁、台東車潮湧現 看完曙光北返車也不少",
+              "url": "https://news.ltn.com.tw/news/life/breakingnews/5689741",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "沈榮欽國際視野》政黨不能幫派化",
+              "url": "https://talk.ltn.com.tw/article/breakingnews/5685618",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "Suzuki 大改款 Swift Sport 最新造型曝光！升級更強動力預計今年登場",
+              "url": "https://auto.ltn.com.tw/news/33852",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "彰基4元旦寶寶「全自然產」報到 另有5孕婦待產",
+              "url": "https://news.ltn.com.tw/news/life/breakingnews/5689739",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "日職》徐若熙也面臨考驗！城島健司談軟銀洋聯4連霸：沒有球員位置是穩固的",
+              "url": "https://sports.ltn.com.tw/news/breakingnews/5689740",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "內湖碧山露營跨年 元旦手植「烏來杜鵑」迎新",
+              "url": "https://news.ltn.com.tw/news/life/breakingnews/5689737",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "母留2730萬存款竟只剩420萬！3兄弟查遺產 64歲長子1句話揭真相",
+              "url": "https://ec.ltn.com.tw/article/breakingnews/5689711",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "台股2027開盤不妙？台指期夜盤重摔 網看下週走勢好兩極",
+              "url": "https://ec.ltn.com.tw/article/breakingnews/5689687",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "川普混談台灣與中國 余茂春：要讓全世界猜測他真實意圖是什麼",
+              "url": "https://news.ltn.com.tw/news/politics/breakingnews/5689734",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "中科院首公開「動能攔截」無人機！硬殺防禦網一口氣延伸到50公里",
+              "url": "https://news.ltn.com.tw/news/def/breakingnews/5689736",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "一段將近失傳的部落旋律  耗時30年重新響起",
+              "url": "https://news.ltn.com.tw/news/life/breakingnews/5689732",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "清大校長高為元騎驢找馬風波未歇 半導體之父林本堅千字文籲他去職",
+              "url": "https://news.ltn.com.tw/news/life/breakingnews/5689733",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "元旦喜訊！苗栗為恭醫院2名女寶寶自然產報到",
+              "url": "https://news.ltn.com.tw/news/life/breakingnews/5689730",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "川普打古巴就是打中國？吳嘉隆：為了台灣",
+              "url": "https://news.ltn.com.tw/news/world/breakingnews/5689548",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "基隆新科里長許家睿毒駕肇事6萬交保 檢方曝未聲押原因",
+              "url": "https://news.ltn.com.tw/news/society/breakingnews/5689731",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "元旦連假首日下午恐出現長時段、路段塞車！國5南向建議17時後再出發",
+              "url": "https://news.ltn.com.tw/news/life/breakingnews/5689726",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "跨年喝到失控  北市男大生中華路攔車鬧事遭保護管束",
+              "url": "https://news.ltn.com.tw/news/society/breakingnews/5689727",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "酒精路跑趁女友人喝到斷片 精蟲衝腦色男硬上...賠80萬換緩刑",
+              "url": "https://news.ltn.com.tw/news/society/breakingnews/5689713",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "海砂屋翻身機會來了！淡水這處千坪社區「同意逾8成」 政府出手幫找建商",
+              "url": "https://estate.ltn.com.tw/article/29842",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "海鯤號已進入深水潛航 賴清德看國防產業展率全場鼓掌：台船辛苦了！",
+              "url": "https://news.ltn.com.tw/news/def/breakingnews/5689725",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "跨年聚餐大魚大肉 醫：別忘多喝水、補充纖維！遠離便祕困擾",
+              "url": "https://health.ltn.com.tw/article/breakingnews/5689702",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "太妍元旦宣布加場！4月大巨蛋連唱兩天 兩階段售票一次看",
+              "url": "https://ent.ltn.com.tw/news/breakingnews/5689721",
+              "tier": 2,
+              "seen_count": 1
+            }
+          ],
+          "no_signal": true,
+          "deep_count": 0,
+          "watch_count": 40
+        },
+        {
+          "name": "Technology",
+          "anchor": "Technology",
+          "archive_url": "./history/2027-01-01_06-18/index.html#Technology",
+          "stories": [],
+          "watchlist": [
+            {
+              "title": "Zettabyte 推出用於 LLM 訓練與推論的自助式 AI 雲端服務",
+              "url": "https://technews.tw/2027/01/01/zettabyte-self-service-ai-cloud-llm-training-inference/",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "AI 眼鏡的那顆小燈，讓隱私權亮起了紅色警示？",
+              "url": "https://infosecu.technews.tw/2027/01/01/ai-glasses-small-light-privacy-red-flag/",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "川普簽署法案禁售中國汽車至 2042 年，五大關鍵重點一次看",
+              "url": "https://finance.technews.tw/2027/01/01/trump-bans-chinese-cars-2042-key-takeaways/",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "台積電傳調漲先進製程價格，手機晶片廠壓力恐加劇",
+              "url": "https://finance.technews.tw/2027/01/01/tsmc-raising-advanced-process-prices-mobile-chip-pressure/",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "每天滑手機 4 小時以上，背痛、關節痛與頭痛風險增加",
+              "url": "https://technews.tw/2027/01/01/smartphone-use-and-risk-of-musculoskeletal-pain-and-headache/",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "傳賣家提議燒毀韓國資料中心掩護輝達伺服器走私中國，轉手加價 50%",
+              "url": "https://technews.tw/2027/01/01/nvidia-server-smuggling-and-export-controls/",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "FCC 核准 Starcloud 8.8 萬顆衛星星系，打造太陽能軌道資料中心",
+              "url": "https://technews.tw/2027/01/01/fcc-approves-starclouds-88000-satellite-constellation-for-orbital-data-centers/",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "Google、Meta、TikTok 聲請暫停加州青少年社群新法遭駁，2027 年如期上路",
+              "url": "https://infosecu.technews.tw/2027/01/01/judge-rejects-move-by-google-meta-and-tiktok-to-block-california-restrictions/",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "量子訊號改在中途放大，澳洲團隊突破直接傳輸極限",
+              "url": "https://technews.tw/2027/01/01/a-simple-trick-could-overcome-one-of-the-biggest-barriers-to-the-quantum-internet/",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "個資外洩頻傳，金管會：聯徵擬增註記民眾可要求金融機構加強查核",
+              "url": "https://infosecu.technews.tw/2027/01/01/frequent-data-leaks-fsc-jcic-flagging-financial-verification/",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "AI 網攻席捲美國 17 州，企業如何守住下一道資安防線？",
+              "url": "https://infosecu.technews.tw/2027/01/01/ai-cyberattacks-hit-17-us-states-as-businesses-face-security-challenges/",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "川普簽署 NASA 授權法案，擴大美台太空與先進製造合作",
+              "url": "https://technews.tw/2027/01/01/nasa-authorization-act-of-2026/",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "法國身分證處理網站遭駭下線，駭客稱竊餘億筆資料",
+              "url": "https://infosecu.technews.tw/2027/01/01/french-id-website-hacked-data-breach-100-million/",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "無邊框 iPhone 是障眼法？蘋果傳以光學折射隱藏黑邊",
+              "url": "https://technews.tw/2027/01/01/iphone-20-pro-cover-glass/",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "美國「人口時鐘」新年 1 月倒著走，估每 154 秒減少一人",
+              "url": "https://finance.technews.tw/2027/01/01/usa-population-clock/",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "哈伯首度觀測「磁虹吸」現象，系外行星逸散氫氣反常衝向母恆星",
+              "url": "https://technews.tw/2027/01/01/hubble-observes-magnetic-siphon-young-star-strips-planet-atmosphere/",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "美股 2026 年漲幅不如歐股，AI 熱潮與地緣風險成市場焦點",
+              "url": "https://finance.technews.tw/2027/01/01/us-stocks-underperform-europe-2026-ai-geopolitical-risks/",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "川普對進口精煉銅課徵 15% 關稅，全球銅價飆漲供應恐更吃緊",
+              "url": "https://finance.technews.tw/2027/01/01/trump-15-percent-tariff-imported-refined-copper-global-prices-surge/",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "AI 影像愈來愈強為何還是有「假感」？關鍵在缺乏物理經驗",
+              "url": "https://technews.tw/2027/01/01/why-ai-images-look-fake/",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "英特爾背景程式忙什麼？一天寫入 SSD 達 11.5GB",
+              "url": "https://technews.tw/2027/01/01/intel-cip/",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "AI 會瓦解 NVIDIA 的 CUDA 護城河嗎？",
+              "url": "https://technews.tw/2027/01/01/ai-destroy-nvidia-cuda-moat/",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "239 款舊筆電不用丟了，華碩兩度改口調整資安漏洞處理建議",
+              "url": "https://infosecu.technews.tw/2027/01/01/asus-asgcoinstaller/",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "腹部脂肪較多與肺癌風險較高有關聯，BMI 卻看不出差異",
+              "url": "https://technews.tw/2027/01/01/hidden-belly-fat-may-weaken-the-lungs-natural-defenses-against-cancer/",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "華強北記憶體報價跳水，南亞科、華邦電、威剛等後市承壓",
+              "url": "https://finance.technews.tw/2027/01/01/huaqiangbei-memory-prices-plunge-nanya-winbond-adata-pressure/",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "全球 31 家設備商恐失血 284 億美元！美新法逼歐日 150 天內站隊，堵死中國先進封裝與記憶體生路",
+              "url": "https://technews.tw/2027/01/01/accton-technology-among-victims-of-us-chip-export-controls/",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "AI代理人被破防，從抗拒到遵從指令攻擊有漏洞的Microsoft Exchange伺服器",
+              "url": "https://www.ithome.com.tw/news/181860",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "新理論模型指早期宇宙重力塌縮曾短暫形成「天然時光機」，最終穩定為宇宙弦",
+              "url": "https://technews.tw/2027/01/01/early-universe-time-machine/",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "ChatGPT桌面版被爆違反隱私設定，擅自上傳本機程式碼",
+              "url": "https://www.ithome.com.tw/news/181859",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "【2027 趨勢觀察報告】全球 AI 支出估達 4 兆美元，僅 37% 受訪者稱有助獲利：27 項關鍵趨勢一次看",
+              "url": "https://techorange.com/2027/01/01/techorange-2027-trends-report-highlight/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+              "tier": 2,
+              "seen_count": 1
+            },
+            {
+              "title": "SpaceX發布Grok 5，於SpaceX及Tesla實際工程任務評測中超越其他AI模型",
+              "url": "https://www.ithome.com.tw/news/181858",
+              "tier": 2,
+              "seen_count": 1
+            }
+          ],
+          "no_signal": true,
+          "deep_count": 0,
+          "watch_count": 30
+        }
+      ]
+    }
+  ]
+}

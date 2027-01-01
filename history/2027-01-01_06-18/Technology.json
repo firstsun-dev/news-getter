@@ -1,0 +1,188 @@
+{
+  "category": "Technology",
+  "timestamp": "2027-01-01_06-18",
+  "stories": [],
+  "watchlist": [
+    {
+      "title": "Zettabyte 推出用於 LLM 訓練與推論的自助式 AI 雲端服務",
+      "url": "https://technews.tw/2027/01/01/zettabyte-self-service-ai-cloud-llm-training-inference/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "AI 眼鏡的那顆小燈，讓隱私權亮起了紅色警示？",
+      "url": "https://infosecu.technews.tw/2027/01/01/ai-glasses-small-light-privacy-red-flag/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "川普簽署法案禁售中國汽車至 2042 年，五大關鍵重點一次看",
+      "url": "https://finance.technews.tw/2027/01/01/trump-bans-chinese-cars-2042-key-takeaways/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "台積電傳調漲先進製程價格，手機晶片廠壓力恐加劇",
+      "url": "https://finance.technews.tw/2027/01/01/tsmc-raising-advanced-process-prices-mobile-chip-pressure/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "每天滑手機 4 小時以上，背痛、關節痛與頭痛風險增加",
+      "url": "https://technews.tw/2027/01/01/smartphone-use-and-risk-of-musculoskeletal-pain-and-headache/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "傳賣家提議燒毀韓國資料中心掩護輝達伺服器走私中國，轉手加價 50%",
+      "url": "https://technews.tw/2027/01/01/nvidia-server-smuggling-and-export-controls/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "FCC 核准 Starcloud 8.8 萬顆衛星星系，打造太陽能軌道資料中心",
+      "url": "https://technews.tw/2027/01/01/fcc-approves-starclouds-88000-satellite-constellation-for-orbital-data-centers/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "Google、Meta、TikTok 聲請暫停加州青少年社群新法遭駁，2027 年如期上路",
+      "url": "https://infosecu.technews.tw/2027/01/01/judge-rejects-move-by-google-meta-and-tiktok-to-block-california-restrictions/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "量子訊號改在中途放大，澳洲團隊突破直接傳輸極限",
+      "url": "https://technews.tw/2027/01/01/a-simple-trick-could-overcome-one-of-the-biggest-barriers-to-the-quantum-internet/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "個資外洩頻傳，金管會：聯徵擬增註記民眾可要求金融機構加強查核",
+      "url": "https://infosecu.technews.tw/2027/01/01/frequent-data-leaks-fsc-jcic-flagging-financial-verification/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "AI 網攻席捲美國 17 州，企業如何守住下一道資安防線？",
+      "url": "https://infosecu.technews.tw/2027/01/01/ai-cyberattacks-hit-17-us-states-as-businesses-face-security-challenges/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "川普簽署 NASA 授權法案，擴大美台太空與先進製造合作",
+      "url": "https://technews.tw/2027/01/01/nasa-authorization-act-of-2026/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "法國身分證處理網站遭駭下線，駭客稱竊餘億筆資料",
+      "url": "https://infosecu.technews.tw/2027/01/01/french-id-website-hacked-data-breach-100-million/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "無邊框 iPhone 是障眼法？蘋果傳以光學折射隱藏黑邊",
+      "url": "https://technews.tw/2027/01/01/iphone-20-pro-cover-glass/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "美國「人口時鐘」新年 1 月倒著走，估每 154 秒減少一人",
+      "url": "https://finance.technews.tw/2027/01/01/usa-population-clock/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "哈伯首度觀測「磁虹吸」現象，系外行星逸散氫氣反常衝向母恆星",
+      "url": "https://technews.tw/2027/01/01/hubble-observes-magnetic-siphon-young-star-strips-planet-atmosphere/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "美股 2026 年漲幅不如歐股，AI 熱潮與地緣風險成市場焦點",
+      "url": "https://finance.technews.tw/2027/01/01/us-stocks-underperform-europe-2026-ai-geopolitical-risks/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "川普對進口精煉銅課徵 15% 關稅，全球銅價飆漲供應恐更吃緊",
+      "url": "https://finance.technews.tw/2027/01/01/trump-15-percent-tariff-imported-refined-copper-global-prices-surge/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "AI 影像愈來愈強為何還是有「假感」？關鍵在缺乏物理經驗",
+      "url": "https://technews.tw/2027/01/01/why-ai-images-look-fake/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "英特爾背景程式忙什麼？一天寫入 SSD 達 11.5GB",
+      "url": "https://technews.tw/2027/01/01/intel-cip/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "AI 會瓦解 NVIDIA 的 CUDA 護城河嗎？",
+      "url": "https://technews.tw/2027/01/01/ai-destroy-nvidia-cuda-moat/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "239 款舊筆電不用丟了，華碩兩度改口調整資安漏洞處理建議",
+      "url": "https://infosecu.technews.tw/2027/01/01/asus-asgcoinstaller/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "腹部脂肪較多與肺癌風險較高有關聯，BMI 卻看不出差異",
+      "url": "https://technews.tw/2027/01/01/hidden-belly-fat-may-weaken-the-lungs-natural-defenses-against-cancer/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "華強北記憶體報價跳水，南亞科、華邦電、威剛等後市承壓",
+      "url": "https://finance.technews.tw/2027/01/01/huaqiangbei-memory-prices-plunge-nanya-winbond-adata-pressure/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "全球 31 家設備商恐失血 284 億美元！美新法逼歐日 150 天內站隊，堵死中國先進封裝與記憶體生路",
+      "url": "https://technews.tw/2027/01/01/accton-technology-among-victims-of-us-chip-export-controls/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "AI代理人被破防，從抗拒到遵從指令攻擊有漏洞的Microsoft Exchange伺服器",
+      "url": "https://www.ithome.com.tw/news/181860",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "新理論模型指早期宇宙重力塌縮曾短暫形成「天然時光機」，最終穩定為宇宙弦",
+      "url": "https://technews.tw/2027/01/01/early-universe-time-machine/",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "ChatGPT桌面版被爆違反隱私設定，擅自上傳本機程式碼",
+      "url": "https://www.ithome.com.tw/news/181859",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "【2027 趨勢觀察報告】全球 AI 支出估達 4 兆美元，僅 37% 受訪者稱有助獲利：27 項關鍵趨勢一次看",
+      "url": "https://techorange.com/2027/01/01/techorange-2027-trends-report-highlight/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+      "tier": 2,
+      "seen_count": 1
+    },
+    {
+      "title": "SpaceX發布Grok 5，於SpaceX及Tesla實際工程任務評測中超越其他AI模型",
+      "url": "https://www.ithome.com.tw/news/181858",
+      "tier": 2,
+      "seen_count": 1
+    }
+  ],
+  "no_signal": true
+}

@@ -1,4 +1,4 @@
-# 📅 每日情報精選 (2026-12-25 05-32)
+# 📅 每日情報精選 (2027-01-01 06-18)
 
 > 💡 首頁顯示通過收斂門禁的深度分析（事實/判斷雙區塊 + confidence/heat）。如需完整清單，請點擊各分類下方的『完整深度報告』連結。
 
@@ -8,21 +8,20 @@
 
 #### 觀察中（未達深度分析門檻）
 
-- [Pope prays for &#x27;peace of Christmas&#x27; as Ukraine and Russia truce holds](https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss) (tier 2, seen_count=1) — 觀察中
-- [&#x27;We&#x27;re on constant combat alert&#x27;: Uneasy Christmas near Ukraine front line as ceasefire begins](https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss) (tier 2, seen_count=1) — 觀察中
-- [Christmas Eve storms bring flight chaos and flood warnings to US](https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss) (tier 2, seen_count=1) — 觀察中
-- [Demand for cash jumps in Canada after cyber-attack warning](https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss) (tier 2, seen_count=1) — 觀察中
-- [At least 19 people killed in suicide bombing at Pakistan funeral](https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss) (tier 2, seen_count=1) — 觀察中
-- [Belgium&#x27;s king uses Christmas message to call for end to political crisis](https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss) (tier 2, seen_count=1) — 觀察中
-- [Christmas Eve spacewalk disrupted by &#x27;finicky&#x27; connector on International Space Station](https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss) (tier 2, seen_count=1) — 觀察中
-- [Sale of Meta smart glasses banned in Netherlands](https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss) (tier 2, seen_count=1) — 觀察中
-- [As Bangladesh&#x27;s ousted leader says she&#x27;ll return any minute, people fear violence](https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss) (tier 2, seen_count=1) — 觀察中
-- [Australian mainland set for first white Christmas in 20 years](https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss) (tier 2, seen_count=1) — 觀察中
-- [Where&#x27;s Santa? Trump answers kids&#x27; calls to Norad tracker](https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss) (tier 2, seen_count=1) — 觀察中
-- [&#x27;The silence frightens us&#x27;: Ceasefire brings uneasy Christmas calm for Ukrainians](https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss) (tier 2, seen_count=1) — 觀察中
-- [Why talk of US military action against Cuba is growing](https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss) (tier 2, seen_count=1) — 觀察中
-- [&#x27;Absolutely dumping&#x27;: Australians revel in rare Christmas snowfall](https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss) (tier 2, seen_count=1) — 觀察中
-[查看此分類的獨立存檔頁面](./history/2026-12-25_05-32/index.html#Global)
+- [At least 60 dead after avalanche buries Kashmir village](https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss) (tier 2, seen_count=1) — 觀察中
+- [&#x27;The toughest year for Cubans&#x27; - BBC reports from Havana](https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss) (tier 2, seen_count=1) — 觀察中
+- [Trump raises US auto tariffs on Canada in trade war escalation](https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss) (tier 2, seen_count=1) — 觀察中
+- [Actor Kiefer Sutherland facing charges in alleged assault on Uber driver](https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss) (tier 2, seen_count=1) — 觀察中
+- [Tornado hits LA as powerful storm upends California New Year celebrations](https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss) (tier 2, seen_count=1) — 觀察中
+- [Trump says US working to get stranded Americans out of Cuba](https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss) (tier 2, seen_count=1) — 觀察中
+- [Actor sues over Grand Theft Auto 6 character&#x27;s resemblance to him](https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss) (tier 2, seen_count=1) — 觀察中
+- [California&#x27;s Rose Parade postponed for first time ever over relentless storm](https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss) (tier 2, seen_count=1) — 觀察中
+- [Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations](https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss) (tier 2, seen_count=1) — 觀察中
+- [&#x27;This is no way to live&#x27;: Cubans call for change after US strikes](https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss) (tier 2, seen_count=1) — 觀察中
+- [Fireworks, drones and bell tolling at new year celebrations across the world](https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss) (tier 2, seen_count=1) — 觀察中
+- [South Africans turn to drones to help tackle sky-high crime rate](https://www.bbc.co.uk/news/articles/cwj33n44y14zo?at_medium=RSS&at_campaign=rss) (tier 2, seen_count=1) — 觀察中
+- [Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help](https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss) (tier 2, seen_count=1) — 觀察中
+[查看此分類的獨立存檔頁面](./history/2027-01-01_06-18/index.html#Global)
 
 ## 🔍 Finance
 > 本次無達標深度分析
@@ -30,14 +29,19 @@
 
 #### 觀察中（未達深度分析門檻）
 
-- [Gold prices rise as dollar retreats, investors assess U.S. inflation outlook](https://www.investing.com/news/commodities-news/gold-prices-mixed-as-us-spending-data-fed-rate-outlook-keep-investors-cautious-5103650) (tier 2, seen_count=1) — 觀察中
-- [Oil steady as Iran fears ease; crude set for 40% annual gain](https://www.investing.com/news/commodities-news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action-5103601) (tier 2, seen_count=1) — 觀察中
-- [Tokyo CPI inflation hits 18-mth high in Dec after BOJ hikes rates](https://www.investing.com/news/economic-indicators/tokyo-cpi-inflation-hits-18mth-high-in-dec-after-boj-hikes-rates-5104054) (tier 2, seen_count=1) — 觀察中
-- [US Senators press EPA to reallocate biofuel volumes lost to refinery waivers](https://www.investing.com/news/commodities-news/us-senators-press-epa-to-reallocate-biofuel-volumes-lost-to-refinery-waivers-5103979) (tier 2, seen_count=1) — 觀察中
-- [US Energy Department proposes rule to restrict foreign equipment on power grid](https://www.investing.com/news/commodities-news/us-energy-department-proposes-rule-to-restrict-foreign-equipment-on-power-grid-5103082) (tier 2, seen_count=1) — 觀察中
-- [Oil extends losses as resilient Hormuz flows offset shipping risks](https://www.investing.com/news/commodities-news/oil-holds-losses-as-traders-weigh-middle-east-risks-against-resilient-supply-5103605) (tier 2, seen_count=1) — 觀察中
-- [Former BP boss lined up as chair of trading house Mercuria](https://www.ft.com/content/8c38d7f5-a25e-48e8-bc9b-d7db1e73fbb1?syn-25a6b1a6=1) (tier 2, seen_count=1) — 觀察中
-[查看此分類的獨立存檔頁面](./history/2026-12-25_05-32/index.html#Finance)
+- [South Korea trade surplus hits record high in Dec on strong exports](https://www.investing.com/news/economic-indicators/south-korea-trade-surplus-hits-record-high-in-dec-on-strong-exports-5109581) (tier 2, seen_count=1) — 觀察中
+- [South Korea exports post best year in more than half a century on AI boom](https://www.investing.com/news/economic-indicators/south-korea-exports-post-best-year-in-more-than-half-a-century-on-ai-boom-5109595) (tier 2, seen_count=1) — 觀察中
+- [US weekly jobless claims edge up from cyber-attack induced lows](https://www.investing.com/news/economic-indicators/us-weekly-jobless-claims-edged-up-last-week-5108778) (tier 2, seen_count=1) — 觀察中
+- [Natural gas storage data reveals smaller-than-expected drawdown](https://www.investing.com/news/economic-indicators/natural-gas-storage-data-reveals-smallerthanexpected-drawdown-93CH-5108886) (tier 2, seen_count=1) — 觀察中
+- [Oil surges 7% as Trump weighs resuming Iran strikes](https://www.investing.com/news/commodities-news/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh-5108417) (tier 2, seen_count=1) — 觀察中
+- [Gold prices see worst year since 2013, with spot prices down 36% from record high](https://www.investing.com/news/commodities-news/gold-heads-for-4th-monthly-loss-on-hawkish-fed-outlook-set-for-annual-drops-5108418) (tier 2, seen_count=1) — 觀察中
+- [Trump says ‘nothing imminent’ on Iran](https://www.ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800) (tier 2, seen_count=1) — 觀察中
+- [Trump vetoes amendment to infrastructure bill as Democrats ready to control Congress](https://www.investing.com/news/commodities-news/trump-vetoes-amendment-to-infrastructure-bill-as-democrats-ready-to-control-congress-5108401) (tier 2, seen_count=1) — 觀察中
+- [US sugar consumers worry about higher prices from proposed tariff increase](https://www.investing.com/news/commodities-news/us-sugar-consumers-worry-about-higher-prices-from-proposed-tariff-increase-5109001) (tier 2, seen_count=1) — 觀察中
+- [Copper surges after Trump imposes new tariff](https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1) (tier 2, seen_count=1) — 觀察中
+- [Oil and Treasury yields jump as Trump weighs new strikes on Iran](https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1) (tier 2, seen_count=1) — 觀察中
+- [US stocks post slim gains in worst year since 2022](https://www.ft.com/content/7c30454e-41ca-47d1-a855-e5093e6a6459?syn-25a6b1a6=1) (tier 2, seen_count=1) — 觀察中
+[查看此分類的獨立存檔頁面](./history/2027-01-01_06-18/index.html#Finance)
 
 ## 🔍 Investments
 > 本次無達標深度分析
@@ -45,21 +49,21 @@
 
 #### 觀察中（未達深度分析門檻）
 
-- [Warren Buffett Compared Interest Rates to Gravity. Berkshire Hathaway Stock Still Rose in 2022 as the Fed Hiked 7 Times. - The Motley Fool](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOS2ZPTFNPeHVnSDlyVk51cWkyYmFGSWpscldhYUhvbGRxUnFCWlZkSTUzcHdCcjBUQUZyOGFhUzlhOXdnVmJMLWZoY1V5U0xQbjd2eGhmSmdpQ3hhNy1mX1ZpWWJ4cE5LdVBKRXAzTEJCaUNWNUtQNzJhQ3A0T1p2Z0xVSzkyU0Jxd3U3TWlPWlBfaGlQUUdYYmo3QnM5NWhWWUlNdTBtX2IzM3dWRGUySWJ3a2E0eWZjQTgxaFJHR2prZVdsaEZDMlExVkNJelNlOUhCWnA0NGxtTVQtY3pTTkk0WGhCVkVoNl9QVXNjRWEzcW8?oc=5) (tier 4, seen_count=1) — 觀察中
-- [Why English Capital’s $682,689 Berkshire Hathaway Class B Stake Tells Only Part of the Story - Yahoo Finance](https://news.google.com/rss/articles/CBMilwFBVV95cUxNMjd5VWo2X2NNQkFIYlk4TkVNY3lhZlN3R3cyUHB3eEZ5Y1BWQ0ZBYUpzQU9GOVRaN1RSTUlqay1qandTTGQwN1BQMy1jeDlXaWJXa1JWdkhJZnpQNnYwaEtyeFNXMDMtYTZCMEFzY2tKTHRvRk5hMWtyRU5GU0dCQ0hZZlQwRjVFVWtLazZBb19QWmRReFRz?oc=5) (tier 4, seen_count=1) — 觀察中
-- [Warren Buffett Wanted 90% of His Wife&#x27;s Inheritance in an S&amp;P 500 Index Fund. Here&#x27;s Why. - The Motley Fool](https://news.google.com/rss/articles/CBMiywFBVV95cUxPVWhndkhGOTdvUkw2RWJ2NFkzcHNXV1N3bmRGNkhXRks2Y3ZDMkEyWnlPanNnTFZRNTJJY0hYSWFRZ0RnN0l1MXdXRDBfaE5hWkQ1YS0ybWd5dmNQQzdSYU1PUFUyWkNLV2hLazYyV0hKZTNFVFNOVDEzdUFyMFZ5ZmQ0NWh2bElaWVRmTDIwRDlZVG9QellwQUZSWWcyQkVYTkM3cEdDbjU3dGRyQVZDVndXT2MySFVoa3lKdkZfd2lPcEFqcUp4dkpBSQ?oc=5) (tier 4, seen_count=1) — 觀察中
-- [Warren Buffett Said Big Market Declines &quot;Offer Extraordinary Opportunities.&quot; Berkshire Hathaway Stock Has Recovered From All 5 of Its 30% Drops Since 1980. - The Motley Fool](https://news.google.com/rss/articles/CBMingJBVV95cUxQUV9aX0FZMkNoNmFPVzdHdTNHa0VMZ1lDMW56MlpVODlpVGRXamJna1RfMlJDT1VaVk5mYXcwX0lCdDl0dmZkSDhEZ1pYUTU1NG1KYW10THBlc0lRTTVBWFp5VTVYUWU5NVlOMzhmTlJ6TERBbExtTkdlWmN3Yy00Q20tQmJRbEhHcjhPUXJrbmRzTkF5cVBmMHp4eGhpQ3FJLThwcWhOR2ZIQV9zNkVoRnhkSE5mUXpLM0x1OHRBZXJib0puQjhSY3BNUW9OcE00MDNFM2sxdVJhaHZIQlF1UTNybkVVM1NOY2NmdWNVZWJSdUlpUl9GbnhEbzRvUXJzb2xPVm43R0RWQXNjeE4yUUFfM0xxQUI0Q1Z4NzNn?oc=5) (tier 4, seen_count=1) — 觀察中
-- [Warren Buffett Said Big Market Declines &quot;Offer Extraordinary Opportunities.&quot; Berkshire Hathaway Stock Has Recovered From All 5 of Its 30% Drops Since 1980. - AOL.com](https://news.google.com/rss/articles/CBMif0FVX3lxTFBRNnNpakY5SG92c0dWV1lCdDJmMnVnYlo2eURYWmp6Zl9CZGFDS09wa1pueHNENlZhWnNQZXFBWWpzMVI2b2RDWnlTbXpPSUJuQmZiNDBKMVpkeERyNE8zSExDRVplLXJYdjFoZGlELW1RUXFtZHVtcjUyRlVxWjA?oc=5) (tier 4, seen_count=1) — 觀察中
-- [Should You Buy Berkshire Hathaway Stock While Bank Stocks Are in a Bear Market? - The Motley Fool](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVFlneUpmWDV6MS0tLUZ1b01OWnVHc0pPemNncTR1dV8yMzRmTXdpaEVmT0dkcjBFa2phQVZzRFlVXzdJSGY4aW13dmVhSDliWlpmcFIwS2FHYWhBZWg3NTI4ay1EUUR2ZUdZb01JbGVvejBnWjBabkhBbVVnREh3dnNyU05RZEtKNHNpMjRkeDkwNWRuc2RYN1JYSEJpSVVpa19wVFZVUUVkUQ?oc=5) (tier 4, seen_count=1) — 觀察中
-- [Should You Buy Berkshire Hathaway Stock While Bank Stocks Are in a Bear Market? - AOL.com](https://news.google.com/rss/articles/CBMihAFBVV95cUxQYTdpZC11NkZ4TmxtRUR0Y1BjSUZqSzUtLXZKaEVlN2YzN0JYYmNyWEZua0h5MXB4R04tZnpvaUFLU3M0NEpPR1FyWUtXak5ia21iS21ITE1vbUo5LVN6RGQwV25uWFZTd19Hdlkyb3Ewd1dTOWwyM1ozTk5kelFuSUxJQ3Q?oc=5) (tier 4, seen_count=1) — 觀察中
-- [Billionaire Warren Buffett&#x27;s CEO Era Comes to an End - Yahoo Finance](https://news.google.com/rss/articles/CBMiigFBVV95cUxNMHdGMjZFU2RyNE1zOVdLNUF6Y0Rndl9Qa0k0RHUyMFFqcmdzcUozc1I4YW83X1pwZkRTalhBSy14MjYzSDE2clNtZ2lWNmdVRmx6NWx1bFJtdjVLY3A0VTB4c3JUN3dxQ0ZPakVPZWpTb1V5MTZXenBrM0FxNzFvYmlXWHNVQVZ3WVE?oc=5) (tier 4, seen_count=1) — 觀察中
-- [biBerk Review – Low-Cost Liability Insurance From Berkshire Hathaway, but Skip Its Commercial Auto - Money Crashers](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBnZmRiSU5PWVRkWDN2aVRsMEl2Y1pBMERnc3lDa21OTjZSVUdKbmp4aWxwRG54S01YMnRYbzItdExxVGdmRVJfcHA2cDVSOW5tOUIwU25HOA?oc=5) (tier 4, seen_count=1) — 觀察中
-- [Berkshire Hathaway (BRK-A) Stock Price, Chart &amp; Analysis - www.debelegger.nl](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PMk9HU2N6c0syUXlVeEZHZmpZU1o2cEwtYWpQaEVYTTNyaUF0SVV0QWZYZDd0YmVUNHdsanRkQTRjalRzVXN6LUhtRk5TMWZfSWdLMFRR?oc=5) (tier 4, seen_count=1) — 觀察中
-- [Opinion: Why people liked Warren Buffett - The Era-Leader](https://news.google.com/rss/articles/CBMihwFBVV95cUxObjZNeUZvSlVESVd5WW42aEhKZURoWE9Mb25IaklqRGdkOFFka1NZdy1qV0w4MTk5YjVLOXNZUXZJWGFVd2p0MVN6VUF6TUI5cFB4Y2VfcmFsYWZJNXk1MVFreG1qX0xNQnZWXzB1eGlsQ0IzdWRGX1VwQmh0ZzhFNWlqcEJ5bHM?oc=5) (tier 4, seen_count=1) — 觀察中
-- [Buffett&#x27;s Estate Plan Keeps 90% in an S&amp;P 500 Fund, With a $100 Million Bequest to His Wife - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTFBTWTZsS1QtQU5vVGhHVTVZSE12dFdsU1pkSjFoYmVib0FJbHBQYVBmRlNMYlY0cEkwWWFzX2Z5S2xBamhJcllCRm03XzkyWFlMVkVVQjg3blJEQnpNZzBVLUNnZmdvazFRYkFDcWN4emdiLUNlTHc?oc=5) (tier 4, seen_count=1) — 觀察中
-- [Warren Buffett Wanted 90% of His Wife&#x27;s Inheritance in an S&amp;P 500 Index Fund. Here&#x27;s Why. - AOL.com](https://news.google.com/rss/articles/CBMif0FVX3lxTE9WRzB4bGEzdVp6UWZIWk9GQzB6YmpiTnFvODlGeWxLNjRIQWo2YVhQUzdmX0EzeWFCY0dZdF9mZzNZTmtndXZpeVZzckRXQWJQYlVTbUIzM3E5MnJqVzdWQ1U5TUtKS2NxMW1QVjVMRURSLWR2eUdjUHJqTnFEMFU?oc=5) (tier 4, seen_count=1) — 觀察中
-- [New Berkshire buys push its Delta stake above 10%](https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html) (tier 2, seen_count=1) — 觀察中
-[查看此分類的獨立存檔頁面](./history/2026-12-25_05-32/index.html#Investments)
+- [How Warren Buffett Learned to Face Death in His Final Years - WSJ](https://news.google.com/rss/articles/CBMingFBVV95cUxQYnFQMUNFTTZQWkx1cEhZaWJqZ1I5M3hkX05ZbDNaLTdLdlZsUWdRbmxZQklGaVg0SVBqQU5Vd2RRY0dlTTk1RGN2dWdoSThyZ2N1M3RHNWo3czAyVFZDS2ZMVXh4bS1WVzc1aVRqRHhOakhVaHAyVkxVM1hiMkdQc3hHS1ZRdWxHdDNOcEhveWExQmZtY1JiNkJQYkdUdw?oc=5) (tier 4, seen_count=1) — 觀察中
+- [Warren Buffett’s final wish leaves Berkshire facing a major risk - TheStreet](https://news.google.com/rss/articles/CBMifkFVX3lxTFBmYy1PajAySnMxSTJTQ2NQa3QwSXpxbFppQmNDdEdtUXVMWGxuNTRTbHM3OHlhNENGc2dvZEcwNE90cnVRUHQ2WGk2emRidXhZdng0WG5HYjZLWGNWTDZLNnFTcXZXVkxheDdtUUFHWDVpQ18zMmdKWlVIMGdVZw?oc=5) (tier 4, seen_count=1) — 觀察中
+- [Warren Buffett Dumped Airline Stocks in 2020 but Berkshire Now Owns $5.4 Billion of Delta - The Globe and Mail](https://news.google.com/rss/articles/CBMigAJBVV95cUxPR2pNQ2Q2R3NubzNSVkVyQ21OYmVrWTc1NE1MR0l5XzVyVTlNYXJwZXBlWmxTN0F4bFlKYUJYcy14Qm1wMUI2WG1XNS1KRWk2UFp2c2ZCTFN3eEVOYXpOSVBkbF9DLV9KcVFCc1FucGRORjlzVi0xT2lmTE90dEJCNzNlbUhZNmI5WDdUVWVNbGZSV3pPSVVxTDR2dXpmWVNENVR5U1hzM1NiQ1FLV2lCY01WR0QwZ1dOb09XVHdtRVg0SVZxWEYtQ2JxRUJsMlFzOXM5SHJpWUVudHQzZ0pESHF4TGxMTlE3Wl9vNDFGMWlZT05FbTliekhWQjdhNDJo?oc=5) (tier 4, seen_count=1) — 觀察中
+- [Goldman Sachs Stock Plunged About 62% in 2 Months. Warren Buffett&#x27;s $5 Billion Deal Kept Paying Berkshire $500 Million a Year - 24/7 Wall St.](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQN1Q2cmk1aURlU0RlYlNyNzJ5dFhQR2tCTWZzNmRqaXVhbUM4b3FHR283ODNUTElWeE11WTEwbC1vWkdZWkE3ZEhrbkZpdVdzZW94VFRwTGRMR2V6WkFMTWk2NHJraUFtNi1PSW5XZUlrQmVHQmh6S3k3MzdqU3lMVFM1Y21fWkFVU2xDY1BqQzFKZVVCWVFTMWxITENrd1lWMFA4X1pqbXhTVTRhdlZ4U0RZdXVxTncxckFleUptc3Nqa0xCcjdndVRzWlZfS2I1ZFhUYnhFak9NX0lJTTVncVVoLS04ZExIYmJzT0E1bGN1Tl9IUkFB?oc=5) (tier 4, seen_count=1) — 觀察中
+- [Warren Buffett Dumped Airline Stocks in 2020 but Berkshire Now Owns $5.4 Billion of Delta - 24/7 Wall St.](https://news.google.com/rss/articles/CBMizAFBVV95cUxORkpTcERBQ3R5cmNDZ19WU2lETndvMWMyZHZlaDZyWGhwZ2lsY2NVdnd6S0kwVG1fOTJtZlNXVzh2N3lvOHFNWUl4eDd3UTNmSUh0eUtSaU9pZWliYXZZZWJENHd5XzQ0elVQV2VSczBRY0RzZ05HX1R5d0w3c1dRaUI0SnBRazlhWXpuckI4QVlWaVljT1Fvb1hndDd1clQzcHhOUlp3S1ZVR1l1RmN4a3V2ZGpyVGt3SkpFY3BnTWRLRHk1NldnRWdXdkc?oc=5) (tier 4, seen_count=1) — 觀察中
+- [Greg Abel Beats S&amp;P 500 in First Year Leading Berkshire Hathaway: How Top Stock Picks Performed - TradingView](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNd0RnRGltYXRYbkhUaVR5Z3F5WXV6YWVsYy1KTXYzRFFpWGFnLXJHQnpyeUNRS2kwa09GMlNIaHZxY0h2LUNmWVNpYnl1dmZmYTBGNzlUWkFPa2g2Sm9XVTh1bUwtb05RenZSUW5KSUpEa0c1dEl0YXZleE54OUljX3lYdVIwS1JJclozazl3R1RLUGlKX09YSHRvUTAxZVFOYk92YVROZHJ5Zlg2VXRyUlpCS2NGUC1LS2dvM3FLRVdvSUN0S0ViMVhRY2FNa29lcDJVaEVHQjNwb2REbUJFRHFUNUtRZWdJ?oc=5) (tier 4, seen_count=1) — 觀察中
+- [Warren Buffett Dumped Airline Stocks in 2020 but Berkshire Now Owns $5.4 Billion of Delta - Yahoo Finance](https://news.google.com/rss/articles/CBMiowFBVV95cUxNTGw3SFBidVp0UzZybjVUYUdzMTdBbXA4OVFSekQxby16TXZoWlQwcXVjVkpWMnJNQ29HcGp1QVhEZGFVNkhrdjA0SzhXM25mVHU1bHZQbEJjNmVjM1VfckZ2WnktdlA5Y0pSaHI0elE3bDVXekVYTDlrR0VPaFBpQXlUZTFLYkw3RG9DblZzcVgyTnF4Z3hjTzB2VnUtV2l2TDRv?oc=5) (tier 4, seen_count=1) — 觀察中
+- [Berkshire Is Beating the S&amp;P 500 by 23 Points Since September - Yahoo Finance](https://news.google.com/rss/articles/CBMilgFBVV95cUxNUjVyN2s2WVJMa2hlempXdUE4SU9BMExtWVpfVmVSczRiZGlMVzBJb0Q4WDRnQkl6X0VaczlWaDg2QUQxV2hubnd1Y2lXbUlfOHZHTHhKQWFKVzdBNHNsYXNkRnJCVzJrU2swSXpfdExka3N0eHBPN3JJNDJZVElldGZ5aHI3OFVzQU16X0tXaDhfYTJ4bnc?oc=5) (tier 4, seen_count=1) — 觀察中
+- [Berkshire Is Beating the S&amp;P 500 by 23 Points Since September - 24/7 Wall St.](https://news.google.com/rss/articles/CBMipwFBVV95cUxQb3FnV2FKd3MzNTVvazhSTFRRZU8wZHQyT2JnTEtXVmRjOXJNdllDX0dveDF2cVR5MGVWVkd3cEdpRHRfY1pSVTRJb01OY1N6Yi10a0dWOXB0MmdaRzlLZnlJOVpqaVRkandYYTdHM0ZHTHQxQkJTTFJNeFotakF6eE5fbjYyblFWVlh6R3gxaWFTeGNKV2IxWm4yZVhzaEF3eU1rSks0NA?oc=5) (tier 4, seen_count=1) — 觀察中
+- [Warren Buffett&#x27;s &quot;Down Escalator&quot; Warning Is Back at 3.8% Inflation - The Motley Fool](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdnJUd1B5NjhrU3BoRF9xOURDNmpoUElubTUtZVk3QXktenc0T29HQTZOdlZjaDBCUnlSaFVPNWUyTTZNczRMNnBTTGZncEZhZEY3NHpQNlhGM2FuLXlFQ1NHY2Zzdk5OeFNjelE5TTEwRGVvOTZzZTFFcEJMdmk3SUgwV0pITEZoT1M3ZEZzTDZuMkpHUnFESUZ3M3p3dUgxUk85TUo0M1RNeXc?oc=5) (tier 4, seen_count=1) — 觀察中
+- [Warren Buffett&#x27;s &quot;Down Escalator&quot; Warning Is Back at 3.8% Inflation - Yahoo Finance](https://news.google.com/rss/articles/CBMinAFBVV95cUxNYXJWSHdycldDZTRfXzMyajlxc2xaZXJVTnp5RnZHSGRKalZ5Z3R2TWJSVGJnNGJ0N2twSlRYbXNGRE92dWRydTBUQlRuRzNSQWFyci1waEYzY0dHME81OEh2LWFPa0xXdU5HX2xkNmR5QzJWWWlpWW41UEQtSzNfbVFtbnc3TGF6YkxBNzdyV0ZIMV9VbXJxR2ZjeHU?oc=5) (tier 4, seen_count=1) — 觀察中
+- [Goldman Sachs Stock Plunged About 62% in 2 Months. Warren Buffett’s $5 Billion Deal Kept Paying Berkshire $500 Million a Year - AOL.com](https://news.google.com/rss/articles/CBMif0FVX3lxTE9NNmg1TkUzaUlzeXM5WGtVSVdwMnEyemo3azN1T0txRWNxRUxPOXRyWE1mcVcyWXhKUFRxNjRSVGtpSEpHZ1FNN0xCb2EtZVFNaUR5RkgyZjk4ZWVoZVRQQURZblVJNkd6SkdjNW9JTlVQYWJFVUNWOGsxbmRMTU0?oc=5) (tier 4, seen_count=1) — 觀察中
+- [Warren Buffett&#x27;s &quot;Down Escalator&quot; Warning Is Back at 3.8% Inflation - The Globe and Mail](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOWjlfS2lVVEhsT2p6V0liWVRMV19UMk83UmVOeGpDdWg3OUtqbWNicFF1M1I5ZlctdjJMZkxYeWRMa3Y4WWRkWVRLV29rTjNEcmpmZkhQZFFhQ1NsYml1dWp5clN0X1kyTV8zUDF0cjRweWhzNVRTSm9LTFFlSWJDLXVZVDNGZ1dQdGpLQmJVSlNlODhUaXNyR3ZoclNFcTZ6bDJSWEZQcUQ0d1BILXA4VTFZRlJ0cHlUcFVJcVBfZDRFUzRqcl9Wcjc5Y1MzWWlwS2ZvclR6WmpoQkh6ajVhaVVvMUtIN2s?oc=5) (tier 4, seen_count=1) — 觀察中
+- [Bruce Cheng, founder of Delta Electronics, dies - Taipei Times](https://news.google.com/rss/articles/CBMidkFVX3lxTE4wOTRCa3RHdW1ma05RbVU0TElCQXFiMU9mVWZkaE95Vjg0QTFHd2gtZUpCNEdnNW1ranZCMS0zN0lITlN3aExwZ3BxdWRVVEJhZXZpTkdtQVNnRlFsX21pOV9jc2d4ZVlnSS16WVNmM0NqOTEwT3c?oc=5) (tier 4, seen_count=1) — 觀察中
+[查看此分類的獨立存檔頁面](./history/2027-01-01_06-18/index.html#Investments)
 
 ## 🔍 AI
 > 本次無達標深度分析
@@ -67,408 +71,341 @@
 
 #### 觀察中（未達深度分析門檻）
 
-- [Safe Automated Research](https://arxiv.org/abs/2612.39815) (tier 1, seen_count=1) — 觀察中
-- [What Language Model Agents Can Infer from the Weights of DNA and Protein Models](https://arxiv.org/abs/2612.39780) (tier 1, seen_count=1) — 觀察中
-- [Design and Analysis of Nano Medical Foundation Models](https://arxiv.org/abs/2612.39824) (tier 1, seen_count=1) — 觀察中
-- [MateriAl: A virtual characterization engineer for short fiber-reinforced composites](https://arxiv.org/abs/2612.39837) (tier 1, seen_count=1) — 觀察中
-- [Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels](https://arxiv.org/abs/2612.39826) (tier 1, seen_count=1) — 觀察中
-- [Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves](https://arxiv.org/abs/2612.39836) (tier 1, seen_count=1) — 觀察中
-- [BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856) (tier 1, seen_count=1) — 觀察中
-- [GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation](https://arxiv.org/abs/2612.39857) (tier 1, seen_count=1) — 觀察中
-- [GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning](https://arxiv.org/abs/2612.39907) (tier 1, seen_count=1) — 觀察中
-- [A Policy-Driven Automated Red-Teaming Framework for Large Language Models](https://arxiv.org/abs/2612.39937) (tier 1, seen_count=1) — 觀察中
-- [Inference-Time Attention Manipulation](https://arxiv.org/abs/2612.39943) (tier 1, seen_count=1) — 觀察中
-- [OOCO: Objective-Oriented Content Optimization on Discrete Symbolic Manifolds](https://arxiv.org/abs/2612.39938) (tier 1, seen_count=1) — 觀察中
-- [Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait](https://arxiv.org/abs/2612.40074) (tier 1, seen_count=1) — 觀察中
-- [Iris Safety Evaluations: Benchmarking Refusal Behavior Across Content Harms](https://arxiv.org/abs/2612.40053) (tier 1, seen_count=1) — 觀察中
-- [QuickGameBench: Benchmarking AI Systems That See, Think, and Act in Realtime](https://arxiv.org/abs/2612.40075) (tier 1, seen_count=1) — 觀察中
-- [Agentic AI in Project Management](https://arxiv.org/abs/2612.40131) (tier 1, seen_count=1) — 觀察中
-- [Guiding the Blind: Planning with Non-deterministic Actions without State Observability](https://arxiv.org/abs/2612.40123) (tier 1, seen_count=1) — 觀察中
-- [Chain-of-Thought Helps Multimodal LLMs See Through Degraded Images](https://arxiv.org/abs/2612.40152) (tier 1, seen_count=1) — 觀察中
-- [Exact Information States for Bounded-Budget Multi-Agent Recovery and Fault-Support Attribution](https://arxiv.org/abs/2612.40230) (tier 1, seen_count=1) — 觀察中
-- [AAC-BENCH: Benchmarking Audio as Context for Proactive Voice Agents](https://arxiv.org/abs/2612.40235) (tier 1, seen_count=1) — 觀察中
-- [Recorded scores allow activation-based safety monitors to be maintained across language model updates](https://arxiv.org/abs/2612.40172) (tier 1, seen_count=1) — 觀察中
-- [Closing the Quantization Gap at Runtime: Online Error Compensation and Dynamic Precision for MoE Speculative Decoding](https://arxiv.org/abs/2612.40254) (tier 1, seen_count=1) — 觀察中
-- [From Netlist to Schematic: A CDK with AI Reasoning and AI-Native Tools](https://arxiv.org/abs/2612.40264) (tier 1, seen_count=1) — 觀察中
-- [InteractionGym: Closed-Loop Simulation for Real-Time Omni Agents](https://arxiv.org/abs/2612.40251) (tier 1, seen_count=1) — 觀察中
-- [SQCAD: Lifecycle-Aware Authorization for Scope-Qualified Persistent Memory in Long-Term Agents](https://arxiv.org/abs/2612.40302) (tier 1, seen_count=1) — 觀察中
-- [Improving Attacks on Agents with Adversarial Decision Support](https://arxiv.org/abs/2612.40277) (tier 1, seen_count=1) — 觀察中
-- [TraceCraft: Synthesizing and Verifying Agent Trajectories in Executable Environments](https://arxiv.org/abs/2612.40269) (tier 1, seen_count=1) — 觀察中
-- [Continuous Compliance and Automated Assurance for Agentic AI Systems](https://arxiv.org/abs/2612.40308) (tier 1, seen_count=1) — 觀察中
-- [The additive illusion of artificial intelligence in scientific discovery](https://arxiv.org/abs/2612.40334) (tier 1, seen_count=1) — 觀察中
-- [Feedback in International AI Research: Blow-up, Coexistence and Exclusion in Two Models of AI Capacity](https://arxiv.org/abs/2612.40335) (tier 1, seen_count=1) — 觀察中
-- [Semantically aligned fault diagnosis from PFMEA to sensor observations](https://arxiv.org/abs/2612.40341) (tier 1, seen_count=1) — 觀察中
-- [Recursive Self-Improvement of Agentic Systems for Spacecraft Rendezvous Trajectory Design](https://arxiv.org/abs/2612.40340) (tier 1, seen_count=1) — 觀察中
-- [A Multi-Agent Method for Detecting and Verifying Technical Flaws and Departures from Codal Intent in Building Codes](https://arxiv.org/abs/2612.40338) (tier 1, seen_count=1) — 觀察中
-- [MOSAIC: Multi-task Orchestration via Sparse Atomic Interpolated Control](https://arxiv.org/abs/2612.40343) (tier 1, seen_count=1) — 觀察中
-- [Fast Touch Processing via Tactile Token Pruning](https://arxiv.org/abs/2612.40345) (tier 1, seen_count=1) — 觀察中
-- [Risk Bounds for Physical AI: Decision Ambiguity and Model Incompleteness](https://arxiv.org/abs/2612.40347) (tier 1, seen_count=1) — 觀察中
-- [Deterministic by Design: Building and Evaluating a Production Conversational Travel Agent](https://arxiv.org/abs/2612.40356) (tier 1, seen_count=1) — 觀察中
-- [Do What You Say: Towards Verifiable Reasoning for Scientific Editing](https://arxiv.org/abs/2612.40379) (tier 1, seen_count=1) — 觀察中
-- [Deriving Actionable Insights from Hybrid Enterprise Data: An LLM-Augmented Analytics Framework at Production Scale](https://arxiv.org/abs/2612.40372) (tier 1, seen_count=1) — 觀察中
-- [From Model Performance to Clinical Value in Medical Artificial Intelligence](https://arxiv.org/abs/2612.40391) (tier 1, seen_count=1) — 觀察中
-- [Robust LLM Unlearning against Multi-Turn Attacks via Test-Time Adaptation](https://arxiv.org/abs/2612.40435) (tier 1, seen_count=1) — 觀察中
-- [DECANT What You Distill: Trait-Agnostic Removal of Subliminal Traits via Drift-Guided Adapter Pruning](https://arxiv.org/abs/2612.40394) (tier 1, seen_count=1) — 觀察中
-- [Titrate: Evaluating LLM agents with fewer executions](https://arxiv.org/abs/2612.40453) (tier 1, seen_count=1) — 觀察中
-- [KVSteer: Configuration-Aware Mixed-Precision KV Cache Allocation for Sparse MoE Models](https://arxiv.org/abs/2612.40477) (tier 1, seen_count=1) — 觀察中
-- [InstructCD: A Unified Instruction-Following Frameworkfor Remote Sensing Change Detection](https://arxiv.org/abs/2612.40454) (tier 1, seen_count=1) — 觀察中
-- [Does the Denoising Trajectory Reveal the Source of Uncertainty in Diffusion Language Models?](https://arxiv.org/abs/2612.40478) (tier 1, seen_count=1) — 觀察中
-- [The Xu-TGR Criteria for Artificial General Intelligence: From the Concept of Generality to a Minimal Benchmark Design for Quasi-AGI](https://arxiv.org/abs/2612.40545) (tier 1, seen_count=1) — 觀察中
-- [Same Trace, Opposite Outcomes: Auditing Successful Agent Trajectories with Counterfactual Tools](https://arxiv.org/abs/2612.40487) (tier 1, seen_count=1) — 觀察中
-- [MAC-Nav: Multi-Agent Collaborative Navigation via Text-Based Reasoning Trace Sharing](https://arxiv.org/abs/2612.40565) (tier 1, seen_count=1) — 觀察中
-- [Evidence-Driven AI Decision-Making Under Uncertainty](https://arxiv.org/abs/2612.40569) (tier 1, seen_count=1) — 觀察中
-- [An Agentic Framework with Band-Targeted Conditional Diffusion Augmentation for Predicting Episodic Peak Aquifer Recharge Events Critical for Groundwater Sustainability](https://arxiv.org/abs/2612.40568) (tier 1, seen_count=1) — 觀察中
-- [Coding Agents as Task Compilers: From Specifications to State-Centric Visual Control Specialists](https://arxiv.org/abs/2612.40577) (tier 1, seen_count=1) — 觀察中
-- [SuperSycophantic: Stress-Testing Frontier Models from Single- to Multi-Turn Sycophancy](https://arxiv.org/abs/2612.40612) (tier 1, seen_count=1) — 觀察中
-- [MMedVLM-GR: A Task-Aware Group-Relative Optimization Framework for Medical Visual Question Answering and Radiology Report Generation](https://arxiv.org/abs/2612.40579) (tier 1, seen_count=1) — 觀察中
-- [NetScribe: Learning to Write Robot Policy Networks from Expert Networks](https://arxiv.org/abs/2612.40615) (tier 1, seen_count=1) — 觀察中
-- [Can a Discovery Improve the Next Improver?](https://arxiv.org/abs/2612.40618) (tier 1, seen_count=1) — 觀察中
-- [From Security to Safety: Towards Non-Adversarial Risks of AI Agents](https://arxiv.org/abs/2612.40619) (tier 1, seen_count=1) — 觀察中
-- [Taming Topological Hallucinations in Text-to-SQL via Structural Risk Preference Optimization](https://arxiv.org/abs/2612.40621) (tier 1, seen_count=1) — 觀察中
-- [Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory](https://arxiv.org/abs/2612.40629) (tier 1, seen_count=1) — 觀察中
-- [Text-to-SQL, Chain-of-Thought, graph-based reasoning, semantic parsing](https://arxiv.org/abs/2612.40646) (tier 1, seen_count=1) — 觀察中
-- [Experimental design and scoring shape model rankings across biological AI benchmarks](https://arxiv.org/abs/2612.40659) (tier 1, seen_count=1) — 觀察中
-- [Do LLMs Transfer Structural Knowledge? Probing Structural Inference as a Cognitive Capability in LLMs](https://arxiv.org/abs/2612.40670) (tier 1, seen_count=1) — 觀察中
-- [Lambda Meta Genesis: A Self-Programming Agent Framework with Scoped Procedural Memory](https://arxiv.org/abs/2612.40671) (tier 1, seen_count=1) — 觀察中
-- [A Comparison of Human and AI-Generated Formalisations of Hochster&#x27;s Theorem](https://arxiv.org/abs/2612.40714) (tier 1, seen_count=1) — 觀察中
-- [How Visual Encoder Features Shape Interpretations of Ambiguous Figures](https://arxiv.org/abs/2612.40730) (tier 1, seen_count=1) — 觀察中
-- [Authorization-Preserving Context for AI Agents](https://arxiv.org/abs/2612.40743) (tier 1, seen_count=1) — 觀察中
-- [What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast](https://arxiv.org/abs/2612.40749) (tier 1, seen_count=1) — 觀察中
-- [A$^{4}$: Tree-Based Adaptive Action Anticipation and Allocation for LLM Agent Evolution](https://arxiv.org/abs/2612.40763) (tier 1, seen_count=1) — 觀察中
-- [Loop or Ask? Where Decision Models Should Spend Extra Compute](https://arxiv.org/abs/2612.40766) (tier 1, seen_count=1) — 觀察中
-- [All Gates Green: What Automated Checks Catch and Miss in an LLM Engine for Early-Stage Product Innovation](https://arxiv.org/abs/2612.40769) (tier 1, seen_count=1) — 觀察中
-- [The Ontology Bound: Measuring What Evaluations of Enterprise LLM Agents Can Detect](https://arxiv.org/abs/2612.40776) (tier 1, seen_count=1) — 觀察中
-- [Ask It Differently, Get a Different Verdict: How Rewording Steers the Business Judgments of Large Language Models](https://arxiv.org/abs/2612.40778) (tier 1, seen_count=1) — 觀察中
-- [PlayForge: Test-Time Training of Multimodal Agents for End-to-End Game Creation](https://arxiv.org/abs/2612.40781) (tier 1, seen_count=1) — 觀察中
-- [AHR-MBConv-UNet: Multi-Task Breast Lesion Segmentation and Classification via Adaptive Preprocessing and HRM-GAN Synthesis](https://arxiv.org/abs/2612.40784) (tier 1, seen_count=1) — 觀察中
-- [Large Language Models](https://arxiv.org/abs/2612.40786) (tier 1, seen_count=1) — 觀察中
-- [Rewriting the Attack Surface: How Query Rewriting Amplifies Knowledge Extraction in Retrieval-Augmented Agents](https://arxiv.org/abs/2612.40789) (tier 1, seen_count=1) — 觀察中
-- [ORIGIN-0: Embracing Action-Centric Physical AI Pretraining](https://arxiv.org/abs/2612.40796) (tier 1, seen_count=1) — 觀察中
-- [Manushya-7B: Full-Duplex Spoken Dialogue in Hindi](https://arxiv.org/abs/2612.40799) (tier 1, seen_count=1) — 觀察中
-- [Thinking with Metacognition: Rebalanced Exploration-Exploitation in LLMs](https://arxiv.org/abs/2612.40806) (tier 1, seen_count=1) — 觀察中
-- [Do LLMs Open Negotiations Like Humans? Opening Behavior, Anchoring, and Debiasing](https://arxiv.org/abs/2612.40817) (tier 1, seen_count=1) — 觀察中
-- [Are Images Necessary for Visual Safety Alignment?](https://arxiv.org/abs/2612.40825) (tier 1, seen_count=1) — 觀察中
-- [A Spectral Theory of Explanations: Connecting SHAP Values with Formal Explanations](https://arxiv.org/abs/2612.40833) (tier 1, seen_count=1) — 觀察中
-- [Information-Preserving Subgraph Learning with Mamba for Scalable Traffic Speed Prediction](https://arxiv.org/abs/2612.40837) (tier 1, seen_count=1) — 觀察中
-- [When Multi-Institutional Dataset Aggregation Masks Shortcut-like Behavior in Foundation Models for Medical Imaging](https://arxiv.org/abs/2612.40841) (tier 1, seen_count=1) — 觀察中
-- [OphENV: Do VLM Agents Selectively Rely on Real, Imperfect Ophthalmic Diagnostic Tools?](https://arxiv.org/abs/2612.40861) (tier 1, seen_count=1) — 觀察中
-- [DuplexOne: Real-Time Tool and Computer Use with a Single Full-Duplex Policy](https://arxiv.org/abs/2612.40869) (tier 1, seen_count=1) — 觀察中
-- [How Can Existing Lab Instruments Become Self-Driving? A First Look at KVM-Based Computer-Use Agents](https://arxiv.org/abs/2612.40874) (tier 1, seen_count=1) — 觀察中
-- [Digital Tycho: Benchmarking scientific discovery by AI through active telescope observations](https://arxiv.org/abs/2612.40894) (tier 1, seen_count=1) — 觀察中
-- [Coordinated Denoising Stabilizes Cooperation in Diffusion Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2612.40912) (tier 1, seen_count=1) — 觀察中
-- [Aircraft Conceptual Design Chat (ACDC): An Agentic GraphRAG Framework Bridging Requirements and Design](https://arxiv.org/abs/2612.40937) (tier 1, seen_count=1) — 觀察中
-- [CCV: Compositional Consensus Verification for Multimodal Geometry Reasoning](https://arxiv.org/abs/2612.40941) (tier 1, seen_count=1) — 觀察中
-- [ReTBiLa: A Novel Resting-to-Task EEG Signals Prediction Framework with Bidirectional Decoupling and Latent Guiding for Early Detection of Subclinical Depression](https://arxiv.org/abs/2612.40970) (tier 1, seen_count=1) — 觀察中
-- [SURCO: Survivor Compensation for Recurrent State Pruning of State Space Models](https://arxiv.org/abs/2612.40980) (tier 1, seen_count=1) — 觀察中
-- [OneCritic: Unified Video Generation Evaluation via Self-Evolving Harnesses and Verifiable RL](https://arxiv.org/abs/2612.40984) (tier 1, seen_count=1) — 觀察中
-- [GCL-MAD: Graph-Guided Conflict Localization for LLM Multi-Agent Debate](https://arxiv.org/abs/2612.41017) (tier 1, seen_count=1) — 觀察中
-- [Surface, Pairwise, or Joint: When to Escalate Context Selection under Reducible Uncertainty](https://arxiv.org/abs/2612.41020) (tier 1, seen_count=1) — 觀察中
-- [Self Decision Distillation: From Token Prediction to Jev-Like Typed Decision Making](https://arxiv.org/abs/2612.41022) (tier 1, seen_count=1) — 觀察中
-- [Explaining Large Entities in Entity Matching](https://arxiv.org/abs/2612.41038) (tier 1, seen_count=1) — 觀察中
-- [A Favorable Regime Between ODE and SDE for Few-Step Diffusion Sampling](https://arxiv.org/abs/2612.41046) (tier 1, seen_count=1) — 觀察中
-- [Turning Sampling Uncertainty into Risk Guarantees for MLLM-Based Video Temporal Grounding](https://arxiv.org/abs/2612.41065) (tier 1, seen_count=1) — 觀察中
-- [Exploring Argumentative Knowledge in LLMs through Large-Scale Materialization](https://arxiv.org/abs/2612.41160) (tier 1, seen_count=1) — 觀察中
-- [Parrot: Pareto-Guided Search for Compositional Perturbation Testing of Deep Learning Systems](https://arxiv.org/abs/2612.41227) (tier 1, seen_count=1) — 觀察中
-- [DuetQ: Jointly Optimizing Codebooks and Assignments for Low-Bit Post-Training Quantization](https://arxiv.org/abs/2612.41241) (tier 1, seen_count=1) — 觀察中
-- [Reversing the Matthew Split in KV Retention](https://arxiv.org/abs/2612.41245) (tier 1, seen_count=1) — 觀察中
-- [Dual-Contrastive Sparse Autoencoders Reveal Features of Musical Interpretation](https://arxiv.org/abs/2612.41246) (tier 1, seen_count=1) — 觀察中
-- [Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It](https://arxiv.org/abs/2612.41276) (tier 1, seen_count=1) — 觀察中
-- [RL4BEM: a Reinforcement Learning Framework for Building Energy Management](https://arxiv.org/abs/2612.41278) (tier 1, seen_count=1) — 觀察中
-- [HyLin: Modality-Aware Hybrid Attention for Efficient Long-Context Vision-Language Models](https://arxiv.org/abs/2612.41283) (tier 1, seen_count=1) — 觀察中
-- [Beyond target-score optimization: safety-gated recursive self-improvement of clinical AI agents](https://arxiv.org/abs/2612.41292) (tier 1, seen_count=1) — 觀察中
-- [MurdokuBench: Interactive Multimodal Reasoning with Verifiable Solutions](https://arxiv.org/abs/2612.41301) (tier 1, seen_count=1) — 觀察中
-- [Fisher-Informed Neural Operators for PDE-Constrained Inversion](https://arxiv.org/abs/2612.41307) (tier 1, seen_count=1) — 觀察中
-- [When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstention Under Stale State](https://arxiv.org/abs/2612.41317) (tier 1, seen_count=1) — 觀察中
-- [A Progressively Compensated Linear Indexer for Sparse Attention](https://arxiv.org/abs/2612.41318) (tier 1, seen_count=1) — 觀察中
-- [NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale](https://arxiv.org/abs/2612.41334) (tier 1, seen_count=1) — 觀察中
-- [RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents](https://arxiv.org/abs/2612.41368) (tier 1, seen_count=1) — 觀察中
-- [Waterproof River: An AI Tutor for Waterproof](https://arxiv.org/abs/2612.41392) (tier 1, seen_count=1) — 觀察中
-- [Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss](https://arxiv.org/abs/2612.41406) (tier 1, seen_count=1) — 觀察中
-- [MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution](https://arxiv.org/abs/2612.41428) (tier 1, seen_count=1) — 觀察中
-- [Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure](https://arxiv.org/abs/2612.41435) (tier 1, seen_count=1) — 觀察中
-- [FatwaCritic: Supporting Critical Engagement with Online Fatwas](https://arxiv.org/abs/2612.39778) (tier 1, seen_count=1) — 觀察中
-- [Scout-and-Probe: Online Label-Free Monitor for Multi-Agent Systems](https://arxiv.org/abs/2612.39801) (tier 1, seen_count=1) — 觀察中
-- [DynaPreserve: Temporally Aligned Dynamic Preservation for Text-Guided Multi-Human Motion Editing](https://arxiv.org/abs/2612.39810) (tier 1, seen_count=1) — 觀察中
-- [RSE: Reasoning-Snapshot Multi-Embedding for E-Commerce Ad Video Representation](https://arxiv.org/abs/2612.39830) (tier 1, seen_count=1) — 觀察中
-- [RIO: Recursively Self-Improving Cloud Operations Agent via Evolving Its Ontology](https://arxiv.org/abs/2612.39831) (tier 1, seen_count=1) — 觀察中
-- [Is Multimodal Robustness Really Multimodal? Auditing and Matching Modality Utility under Text Degradation](https://arxiv.org/abs/2612.39838) (tier 1, seen_count=1) — 觀察中
-- [DiffScope: Differential Testing of Overeager Behavior in Coding-Agent Harnesses](https://arxiv.org/abs/2612.39844) (tier 1, seen_count=1) — 觀察中
-- [Trustworthy Agentic AI for High-fidelity Multidisciplinary Design Optimization of Aircraft](https://arxiv.org/abs/2612.39850) (tier 1, seen_count=1) — 觀察中
-- [AI Alignment and Governance as Normative Institutional Design](https://arxiv.org/abs/2612.39861) (tier 1, seen_count=1) — 觀察中
-- [SwiftRTC: Accelerating Real-Time Chunking in World Action Models Without Retraining](https://arxiv.org/abs/2612.39884) (tier 1, seen_count=1) — 觀察中
-- [Scalable Decentralized Training on Heterogeneous GPU Clusters](https://arxiv.org/abs/2612.39911) (tier 1, seen_count=1) — 觀察中
-- [Learning Instance-Specific Neural Decision Trees with Hypernetworks](https://arxiv.org/abs/2612.39928) (tier 1, seen_count=1) — 觀察中
-- [What Makes an LLM Swarm Police Itself?](https://arxiv.org/abs/2612.39946) (tier 1, seen_count=1) — 觀察中
-- [SpeechReader: Text LLMs Understand, Edit, and Generate Speech without Ever Hearing It](https://arxiv.org/abs/2612.39974) (tier 1, seen_count=1) — 觀察中
-- [O2RFlow: Object-to-Robot Flow for Embodiment-Agnostic One-Shot Imitation from Human Video](https://arxiv.org/abs/2612.39984) (tier 1, seen_count=1) — 觀察中
-- [&quot;Draw Me the Moon that Looks Like a Boat&quot;: Evaluating Visual Simile Canonicity in Text-to-Image Models](https://arxiv.org/abs/2612.39991) (tier 1, seen_count=1) — 觀察中
-- [The Price of Control: An Empirical Study of Programming Representations and Profiling for LLM-Driven GPU Kernel Optimization](https://arxiv.org/abs/2612.39995) (tier 1, seen_count=1) — 觀察中
-- [Bringing Expert Judgment into AI Grading: Meta-Rubrics for Evaluating and Hill-Climbing Spreadsheet Agents](https://arxiv.org/abs/2612.40017) (tier 1, seen_count=1) — 觀察中
-- [Close Enough to Be Dangerous: Structural Shortcuts Behind Large Language Models&#x27; Knowledge of ICD Codes](https://arxiv.org/abs/2612.40022) (tier 1, seen_count=1) — 觀察中
-- [Mixing Beats Cross-Fitting: Multiview Ensembles for Multimodal Tabular Learning](https://arxiv.org/abs/2612.40043) (tier 1, seen_count=1) — 觀察中
-- [Surrogate-Guided Measured Search for Cost-Efficient LLM Serving Configurations](https://arxiv.org/abs/2612.40066) (tier 1, seen_count=1) — 觀察中
-- [Keys Before Queries: Predicting Key Importance for Long-Context LLM Inference](https://arxiv.org/abs/2612.40067) (tier 1, seen_count=1) — 觀察中
-- [What Matters Under a Token Budget? An Empirical Study of Conversational Memory Retrieval](https://arxiv.org/abs/2612.40094) (tier 1, seen_count=1) — 觀察中
-- [State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs](https://arxiv.org/abs/2612.40097) (tier 1, seen_count=1) — 觀察中
-- [VegBench: Evaluating the Ecological Resolution of Geospatial Models with Expert Field Surveys](https://arxiv.org/abs/2612.40122) (tier 1, seen_count=1) — 觀察中
-- [Controllable Biophysical Human Faces](https://arxiv.org/abs/2612.40133) (tier 1, seen_count=1) — 觀察中
-- [Rethinking Conversational Child-Agent Interaction Through the Lens of Conversational Agency](https://arxiv.org/abs/2612.40137) (tier 1, seen_count=1) — 觀察中
-- [When Value Differences Lose Precision in Continuous-Time Reinforcement Learning](https://arxiv.org/abs/2612.40149) (tier 1, seen_count=1) — 觀察中
-- [MemAnchor: Memory-Anchored Denoising for Video World Models](https://arxiv.org/abs/2612.40151) (tier 1, seen_count=1) — 觀察中
-- [LiveDraft: Speculative Revision for Streaming Vision-Language Inference](https://arxiv.org/abs/2612.40183) (tier 1, seen_count=1) — 觀察中
-- [FinDecide: Evaluating Decision Models for Korean Financial AI Services](https://arxiv.org/abs/2612.40210) (tier 1, seen_count=1) — 觀察中
-- [Beyond Consensus: Anchoring Self-Evolving Reasoning in Code Execution](https://arxiv.org/abs/2612.40227) (tier 1, seen_count=1) — 觀察中
-- [Dual-Interaction Wave Dynamics: Phase-Coherent Interference and Dissipative Integration in Computational Wave Systems](https://arxiv.org/abs/2612.40287) (tier 1, seen_count=1) — 觀察中
-- [Digital Watermarking vs. Image Fingerprinting for Game-Asset Identification: Exact-Version and Family Retrieval](https://arxiv.org/abs/2612.40312) (tier 1, seen_count=1) — 觀察中
-- [Data-Centric Reward Model Debiasing via Annotation Auditing](https://arxiv.org/abs/2612.40318) (tier 1, seen_count=1) — 觀察中
-- [ERA-Rail: Training-Free Rail-Surface Defect Segmentation with Independent Region Decoding and Conservative Selection](https://arxiv.org/abs/2612.40333) (tier 1, seen_count=1) — 觀察中
-- [Do Embeddings Know the Physical States? A Benchmark for Representations of Environmental Ecosystems](https://arxiv.org/abs/2612.40380) (tier 1, seen_count=1) — 觀察中
-- [DogmaBench: Evaluating AI Agents on Cross-Modal Biomolecular Research Across the Central Dogma](https://arxiv.org/abs/2612.40388) (tier 1, seen_count=1) — 觀察中
-- [Smooth Joint Importance Weight Clipping for Off-Policy Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2612.40390) (tier 1, seen_count=1) — 觀察中
-- [Compare the Effects, Not the Run: Typed-Effect Metamorphic Testing for LLM-Agent Prompt Injection](https://arxiv.org/abs/2612.40396) (tier 1, seen_count=1) — 觀察中
-- [TriageGuard: Evidence-Cited Memory Forensics and Cryptographic Malware Triage with an Injection-Resistant LLM Report](https://arxiv.org/abs/2612.40402) (tier 1, seen_count=1) — 觀察中
-- [Domo: Scaffolding Routine Management for Children with ADHD through AI-mediated Child-Parent Collaboration on Planning, Tracking, and Reflection](https://arxiv.org/abs/2612.40436) (tier 1, seen_count=1) — 觀察中
-- [The Impact of the MIT + NO CLAUDE License](https://arxiv.org/abs/2612.40448) (tier 1, seen_count=1) — 觀察中
-- [The LLM as Social Actor: Toward a Dyadic Psychology of Conversational AI](https://arxiv.org/abs/2612.40457) (tier 1, seen_count=1) — 觀察中
-- [Auth2State: Benchmarking Personalized Privacy in LLM Agent Memory](https://arxiv.org/abs/2612.40465) (tier 1, seen_count=1) — 觀察中
-- [Credit-Risk Screening Under Fixed Review Capacity: An Uncertainty-Aware Comparison of Random Forest and Logistic Regression](https://arxiv.org/abs/2612.40481) (tier 1, seen_count=1) — 觀察中
-- [SkydivetoLab: From Screen Actions to Robot Motion and Scientific Measurements](https://arxiv.org/abs/2612.40507) (tier 1, seen_count=1) — 觀察中
-- [When Wrong Answers Sound Coherent: Evaluating Answer-Conditioned Explanatory Generation in LLMs](https://arxiv.org/abs/2612.40512) (tier 1, seen_count=1) — 觀察中
-- [From Flags to Fixes: What Should Verifiers Tell LLM Writing Agents?](https://arxiv.org/abs/2612.40515) (tier 1, seen_count=1) — 觀察中
-- [Research Agents Feed Doubts, Not Beliefs: Auditing Belief Framing in Live-Web Search](https://arxiv.org/abs/2612.40519) (tier 1, seen_count=1) — 觀察中
-- [Semantic-Channel Decoding Interaction with Adaptive Multimodal Fusion for Task-Oriented Token Communications](https://arxiv.org/abs/2612.40522) (tier 1, seen_count=1) — 觀察中
-- [Constrained Chunking: Online Policy Optimization for Contact-Rich Manipulation via Inference-Time Refinement](https://arxiv.org/abs/2612.40531) (tier 1, seen_count=1) — 觀察中
-- [WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?](https://arxiv.org/abs/2612.40532) (tier 1, seen_count=1) — 觀察中
-- [A Self-versus-Peer Test of Pre-generation Probes in the AIMO Interpretability Challenge](https://arxiv.org/abs/2612.40550) (tier 1, seen_count=1) — 觀察中
-- [Ask2Attack: Manipulating LLM Tool Selection through Self-Reported Preferences](https://arxiv.org/abs/2612.40575) (tier 1, seen_count=1) — 觀察中
-- [Sweat and Subjectivity Copyright Impulses](https://arxiv.org/abs/2612.40607) (tier 1, seen_count=1) — 觀察中
-- [Scalable Benchmarking of Large Language Model Errors of Omission in Longitudinal Electronic Health Records](https://arxiv.org/abs/2612.40628) (tier 1, seen_count=1) — 觀察中
-- [Structure-Aware Evolution for Controllable Scientific Hypothesis Generation](https://arxiv.org/abs/2612.40631) (tier 1, seen_count=1) — 觀察中
-- [A Wikidata-based Workflow for Entity Reconciliation Strategies Evaluation: A Study on Early Modern Polish Personal Names](https://arxiv.org/abs/2612.40633) (tier 1, seen_count=1) — 觀察中
-- [Bud WaaV Interaction Mode: an Open, Self-Hosted Runtime for Voice Agents That Keep Talking While They Work](https://arxiv.org/abs/2612.40634) (tier 1, seen_count=1) — 觀察中
-- [Language Models Mishear Their Own Accents: Stable, Situational and Contagious Writing Habits in Frontier Models](https://arxiv.org/abs/2612.40636) (tier 1, seen_count=1) — 觀察中
-- [When Forced to Choose, Language Models Condemn Spanking and the Death Penalty More Than Major Demographic Groups in the United States](https://arxiv.org/abs/2612.40638) (tier 1, seen_count=1) — 觀察中
-- [FOCAL: Decoupling Conflicting Objectives in LLM Domain Adaptation via Temporal Orthogonalization](https://arxiv.org/abs/2612.40641) (tier 1, seen_count=1) — 觀察中
-- [Security of Mobile AI Agents: Threat Models, Attack Scenarios, and Defense-in-Depth](https://arxiv.org/abs/2612.40648) (tier 1, seen_count=1) — 觀察中
-- [QSPrompt: Quotient-Spectral Soft Prompt for Jailbreak Defense in Vision-Language Models](https://arxiv.org/abs/2612.40649) (tier 1, seen_count=1) — 觀察中
-- [Scout: Knowledge-Grounded, Telemetry-Gated Multi-Agent Bug Finding for a Production DBMS](https://arxiv.org/abs/2612.40654) (tier 1, seen_count=1) — 觀察中
-- [RiceNet: An Ensemble-Based Deep Learning Framework with Grad-CAM for Explainable Rice Variant Identification](https://arxiv.org/abs/2612.40656) (tier 1, seen_count=1) — 觀察中
-- [DeRTL: Decoupling Design Reasoning from Implementation for Agentic RTL Generation](https://arxiv.org/abs/2612.40697) (tier 1, seen_count=1) — 觀察中
-- [Fail or Foul: Evaluating Unsafe Goal-Seeking in LLM Agents When Legitimate Reward Acquisition Is Blocked](https://arxiv.org/abs/2612.40708) (tier 1, seen_count=1) — 觀察中
-- [LS-JEPA: Learning Long Short-Term Dynamics for Fast Latent Planning](https://arxiv.org/abs/2612.40732) (tier 1, seen_count=1) — 觀察中
-- [Ideomimicry: Language Models Adopt the Political Stance of What They Read and Whom They Talk To](https://arxiv.org/abs/2612.40735) (tier 1, seen_count=1) — 觀察中
-- [Calibrated Refusal Optimization for Multimodal Tool-Use Agents](https://arxiv.org/abs/2612.40753) (tier 1, seen_count=1) — 觀察中
-- [Can Data Flows Be Tracked and Governed Across Systems? Towards an Interoperable Data Flow Protocol for Digital Public Infrastructures, Distributed Systems and AI Agents](https://arxiv.org/abs/2612.40764) (tier 1, seen_count=1) — 觀察中
-- [PlantTaxa: An Intelligent Context-Aware Plant Disease Diagnosis and Agricultural Advisory Framework Using Deep Learning and Environmental Intelligence](https://arxiv.org/abs/2612.40773) (tier 1, seen_count=1) — 觀察中
-- [WorldPACE: Physically Aligned Post-Training for Reliable World Modeling](https://arxiv.org/abs/2612.40834) (tier 1, seen_count=1) — 觀察中
-- [TailNLG: A Multilingual Benchmark Addressing Verbalization of Long-Tail Entities](https://arxiv.org/abs/2612.40836) (tier 1, seen_count=1) — 觀察中
-- [Predicting Anomaly Scores, Not Signals: Anomaly Future Score for Multivariate Time Series Anomaly Prediction](https://arxiv.org/abs/2612.40842) (tier 1, seen_count=1) — 觀察中
-- [Handling Numeric Attribute Noise in Tables with a Corruption Prior](https://arxiv.org/abs/2612.40854) (tier 1, seen_count=1) — 觀察中
-- [Reinforcement Learning from Outcomes Underpays Checking Evidence and Withholding Rare Forbidden Actions in Tool-Using Agents](https://arxiv.org/abs/2612.40924) (tier 1, seen_count=1) — 觀察中
-- [SAN: Style-Adaptive Zero-Shot Coordination via Dynamic Partner Inference](https://arxiv.org/abs/2612.40925) (tier 1, seen_count=1) — 觀察中
-- [Proportional Cake Cutting in Linear Expected Queries](https://arxiv.org/abs/2612.40953) (tier 1, seen_count=1) — 觀察中
-- [CoLES: A Continual Learning Evaluation Suite for Forgetting and Plasticity in LLM Post-Training](https://arxiv.org/abs/2612.40958) (tier 1, seen_count=1) — 觀察中
-- [A Cost Audit of Model Calls, Consensus and Review in an Open-Source Agent System](https://arxiv.org/abs/2612.40969) (tier 1, seen_count=1) — 觀察中
-- [Efficient Filtering and Selection of Text-to-Image Diffusion Outputs with Conformal Guarantees](https://arxiv.org/abs/2612.41004) (tier 1, seen_count=1) — 觀察中
-- [Information-based Invariance, Equivariance, and Expressivity for Graph Neural Networks](https://arxiv.org/abs/2612.41026) (tier 1, seen_count=1) — 觀察中
-- [Human vs. AI: Do Automated Audio Aesthetic Scores By Meta Audiobox Overlap with Human Perceived Music Complexity? A Study of Popular Drum Patterns](https://arxiv.org/abs/2612.41032) (tier 1, seen_count=1) — 觀察中
-- [WSP4VLA: Cross-Task Generalization in Weight Space Programming for Vision-Language-Action Models](https://arxiv.org/abs/2612.41035) (tier 1, seen_count=1) — 觀察中
-- [Signal or Spurious? The Diagnostic Trade-off of Debiasing Medical Vision Foundation Models](https://arxiv.org/abs/2612.41059) (tier 1, seen_count=1) — 觀察中
-- [DiffraCSP: Asynchronous Dual-Stream Flows for Crystal Generation and Diffraction Inversion](https://arxiv.org/abs/2612.41067) (tier 1, seen_count=1) — 觀察中
-- [ASD: Auditing Source Dependence in LLM Judges For Scientific Benchmarking](https://arxiv.org/abs/2612.41116) (tier 1, seen_count=1) — 觀察中
-- [Clinical Journey Crew: An Agentic Framework for Evidence-Grounded Longitudinal Summarization of Pediatric ASD Therapy Notes](https://arxiv.org/abs/2612.41118) (tier 1, seen_count=1) — 觀察中
-- [Post-hoc Pareto selection of trees for fairness-aware random forests](https://arxiv.org/abs/2612.41119) (tier 1, seen_count=1) — 觀察中
-- [Shared Sparse Semantic IDs for Autoregressive and Parallel Generative Recommendation](https://arxiv.org/abs/2612.41137) (tier 1, seen_count=1) — 觀察中
-- [Deslopper](https://arxiv.org/abs/2612.41139) (tier 1, seen_count=1) — 觀察中
-- [Good Readers Can Be Poor Writers: KV Cache Reuse in Looped Language Models](https://arxiv.org/abs/2612.41143) (tier 1, seen_count=1) — 觀察中
-- [I, ERICA: Intelligent Embodied Real-time Interactive Codec Agents](https://arxiv.org/abs/2612.41148) (tier 1, seen_count=1) — 觀察中
-- [Spatial World Model: Spatially Structured Latent Dynamics and Planning](https://arxiv.org/abs/2612.41156) (tier 1, seen_count=1) — 觀察中
-- [When Should Robot-Use Agents Forget?](https://arxiv.org/abs/2612.41181) (tier 1, seen_count=1) — 觀察中
-- [Safely Optimal: Pure Exploration in Bandits with Unknown Linear Constraints](https://arxiv.org/abs/2612.41198) (tier 1, seen_count=1) — 觀察中
-- [AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation](https://arxiv.org/abs/2612.41209) (tier 1, seen_count=1) — 觀察中
-- [MIF-Diag: LLM-based metric-log fusion for metrics-insufficient fault diagnosis in big-data platforms](https://arxiv.org/abs/2612.41219) (tier 1, seen_count=1) — 觀察中
-- [Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites](https://arxiv.org/abs/2612.41229) (tier 1, seen_count=1) — 觀察中
-- [Drift Is Easy, Parsing Is Hard: Diagnosing and Fixing Instruction Following Under Code-Switching](https://arxiv.org/abs/2612.41238) (tier 1, seen_count=1) — 觀察中
-- [SocietyFold: Adaptive Multi-Scale Simulation with a Social World Model](https://arxiv.org/abs/2612.41259) (tier 1, seen_count=1) — 觀察中
-- [Self-Evolving Agentic Verification of Driving VLAs via Action-Level Prior Corrections](https://arxiv.org/abs/2612.41273) (tier 1, seen_count=1) — 觀察中
-- [3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements](https://arxiv.org/abs/2612.41291) (tier 1, seen_count=1) — 觀察中
-- [A Polynomial-Time Proportional and Committee-Monotone Rule for Ranked Ballots with Ties and General Constraints](https://arxiv.org/abs/2612.41297) (tier 1, seen_count=1) — 觀察中
-- [Leveraging Generative Uncertainty Modeling for Distributionally Robust Offline Reinforcement Learning](https://arxiv.org/abs/2612.41298) (tier 1, seen_count=1) — 觀察中
-- [Scalable Deterministic and Agentic Investigation of FAERS Pharmacovigilance Safety Signals in Hematologic Cancers](https://arxiv.org/abs/2612.41316) (tier 1, seen_count=1) — 觀察中
-- [CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows](https://arxiv.org/abs/2612.41332) (tier 1, seen_count=1) — 觀察中
-- [CDLM-Solver: Continuous Diffusion Language Models Can Generate One Thousand Tokens in 16 Steps](https://arxiv.org/abs/2612.41338) (tier 1, seen_count=1) — 觀察中
-- [DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support](https://arxiv.org/abs/2612.41344) (tier 1, seen_count=1) — 觀察中
-- [CoreCalc: A Core Sequent Calculus Tool](https://arxiv.org/abs/2612.41391) (tier 1, seen_count=1) — 觀察中
-- [Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses](https://arxiv.org/abs/2612.41397) (tier 1, seen_count=1) — 觀察中
-- [Finite Groups have no Nontrivial Periodic Automorphism Towers](https://arxiv.org/abs/2612.41408) (tier 1, seen_count=1) — 觀察中
-- [At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases](https://arxiv.org/abs/2612.41423) (tier 1, seen_count=1) — 觀察中
-- [Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning](https://arxiv.org/abs/2612.41432) (tier 1, seen_count=1) — 觀察中
-- [RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](https://arxiv.org/abs/2612.41437) (tier 1, seen_count=1) — 觀察中
-- [Strongly Language-Centric Causal World Models](https://arxiv.org/abs/2612.41447) (tier 1, seen_count=1) — 觀察中
-- [WAM Beats VLA on Most Tasks in a Controlled Comparison](https://arxiv.org/abs/2612.41454) (tier 1, seen_count=1) — 觀察中
-- [WorldShop: Training-Free Scene Editing for Interactive World Models](https://arxiv.org/abs/2612.41455) (tier 1, seen_count=1) — 觀察中
-- [Attention Mechanisms Perspective: Exploring LLM Processing of Graph-Structured Data](https://arxiv.org/abs/2505.02130) (tier 1, seen_count=1) — 觀察中
-- [Do not Abstain! Identify and Solve the Uncertainty](https://arxiv.org/abs/2506.00780) (tier 1, seen_count=1) — 觀察中
-- [MMGraphRAG: When Words and Pictures Share a Node](https://arxiv.org/abs/2507.20804) (tier 1, seen_count=1) — 觀察中
-- [Networks of Causal Abstractions: A Sheaf-theoretic Framework](https://arxiv.org/abs/2509.25236) (tier 1, seen_count=1) — 觀察中
-- [From Accuracy to Impact: The Impact-Driven AI Framework (IDAIF) for Aligning Engineering Architecture with Theory of Change](https://arxiv.org/abs/2512.08449) (tier 1, seen_count=1) — 觀察中
-- [From Myopic to Foresighted: Long-Horizon Planning in LLM Agents](https://arxiv.org/abs/2601.22311) (tier 1, seen_count=1) — 觀察中
-- [AgentNoiseBench: Benchmarking Robustness of Tool-Using LLM Agents Under Noisy Condition](https://arxiv.org/abs/2602.11348) (tier 1, seen_count=1) — 觀察中
-- [AutoMOOSE: An Agentic AI for Autonomous Phase-Field Simulation](https://arxiv.org/abs/2603.20986) (tier 1, seen_count=1) — 觀察中
-- [Persona-conditioned reinforcement learning for knowledge graph path explanations in drug discovery](https://arxiv.org/abs/2603.21846) (tier 1, seen_count=1) — 觀察中
-- [STEPS: Selective On-Policy Self-Distillation for Reasoning](https://arxiv.org/abs/2605.10194) (tier 1, seen_count=1) — 觀察中
-- [From Static Context to Calibrated Interactive RL: Mitigating Distribution Shift in Multi-turn Dialogue with Aligned Simulator](https://arxiv.org/abs/2605.26403) (tier 1, seen_count=1) — 觀察中
-- [From Fact Overwriting to Causal Editing: Knowledge Evolution via On-Policy Self-Distillation](https://arxiv.org/abs/2605.28303) (tier 1, seen_count=1) — 觀察中
-- [Learning When Not to Act: Mitigating Tool Abuse in Agentic Reinforcement Learning](https://arxiv.org/abs/2606.02132) (tier 1, seen_count=1) — 觀察中
-- [Intent-Governed Tool Authorization for AI Agents](https://arxiv.org/abs/2606.22916) (tier 1, seen_count=1) — 觀察中
-- [Purified OPSD: On-Policy Self-Distillation Without Losing How to Think](https://arxiv.org/abs/2607.02234) (tier 1, seen_count=1) — 觀察中
-- [Group-Reflective Self-Distillation for Agentic Reinforcement Learning](https://arxiv.org/abs/2607.28076) (tier 1, seen_count=1) — 觀察中
-- [PLATO: Pointer Learner for Agent and Task Openness](https://arxiv.org/abs/2607.25082) (tier 1, seen_count=1) — 觀察中
-- [BAP-SQL: Budget-Aware Planning for Agentic Text-to-SQL](https://arxiv.org/abs/2608.02876) (tier 1, seen_count=1) — 觀察中
-- [TraceCAD: Trace-Guided Repair for Agentic CAD Generation](https://arxiv.org/abs/2608.03062) (tier 1, seen_count=1) — 觀察中
-- [Beyond Suspicious Steps: Delegation Trust in Long-Horizon Agents](https://arxiv.org/abs/2608.17718) (tier 1, seen_count=1) — 觀察中
-- [Learning from Hard Prompts: Difficulty-aware Advantage Amplification in Dynamic Sampling](https://arxiv.org/abs/2608.27982) (tier 1, seen_count=1) — 觀察中
-- [Constructing and Measuring Clinical Reasoning Trajectories for Medical Question Answering](https://arxiv.org/abs/2609.05090) (tier 1, seen_count=1) — 觀察中
-- [Sci-MMR: Benchmarking Multi-Step Evidence-Grounded Scientific Reasoning in Multimodal Agents](https://arxiv.org/abs/2609.11243) (tier 1, seen_count=1) — 觀察中
-- [RECLAIM: Can Agents Reproduce the Claims of Machine Learning Papers?](https://arxiv.org/abs/2609.28850) (tier 1, seen_count=1) — 觀察中
-- [Rethinking Probability-Based Reinforcement Learning From Posterior Concentration](https://arxiv.org/abs/2610.01458) (tier 1, seen_count=1) — 觀察中
-- [Mitigating Social Sycophancy via Pluralistic Preference Optimization](https://arxiv.org/abs/2610.02568) (tier 1, seen_count=1) — 觀察中
-- [MLCommons Jailbreak Benchmark v1.0](https://arxiv.org/abs/2610.02827) (tier 1, seen_count=1) — 觀察中
-- [FDE-Bench: Evaluating End-to-End Delivery from Underspecified Real-World Business Requests](https://arxiv.org/abs/2610.14539) (tier 1, seen_count=1) — 觀察中
-- [Map-Distribution Mixture-of-Experts for Multi-Agent Pathfinding](https://arxiv.org/abs/2610.25991) (tier 1, seen_count=1) — 觀察中
-- [Quantum-JEPA: Quantum Born Priors for Latent-Action JEPA World Models](https://arxiv.org/abs/2610.27921) (tier 1, seen_count=1) — 觀察中
-- [Who Is the Influencer? Consensus Dynamics in Multi-Agent Systems](https://arxiv.org/abs/2610.31105) (tier 1, seen_count=1) — 觀察中
-- [PreCoMem: Predictive Cognitive Memory for Self-Evolving Long-Term Dialogue Agents](https://arxiv.org/abs/2610.29467) (tier 1, seen_count=1) — 觀察中
-- [CONFIRM: Governing Scientific Reporting for Trustworthy Agentic Neuroimaging](https://arxiv.org/abs/2611.01449) (tier 1, seen_count=1) — 觀察中
-- [AceAction-5M: Hierarchical Goals for Generalist Action Learning Across 3D Game Worlds](https://arxiv.org/abs/2611.04241) (tier 1, seen_count=1) — 觀察中
-- [Structured Learning of Behaviorally Relevant Neural Dynamics in Multimodal Neural Time-series](https://arxiv.org/abs/2611.05167) (tier 1, seen_count=1) — 觀察中
-- [DyPSI: Dynamic Physics Sensing via Joint Field and Sensor-Trajectory Generation](https://arxiv.org/abs/2611.06280) (tier 1, seen_count=1) — 觀察中
-- [How Feedback-Free Self-Evolution Reshapes Agent Skills: A Systematic Study](https://arxiv.org/abs/2611.25534) (tier 1, seen_count=1) — 觀察中
+- [SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216) (tier 1, seen_count=1) — 觀察中
+- [Akili: Recognition of Prior Exposure Under Bounded Language Model Memory](https://arxiv.org/abs/2612.49257) (tier 1, seen_count=1) — 觀察中
+- [An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR](https://arxiv.org/abs/2612.49247) (tier 1, seen_count=1) — 觀察中
+- [Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns](https://arxiv.org/abs/2612.49295) (tier 1, seen_count=1) — 觀察中
+- [On the reliability of introspective self-reports in language models](https://arxiv.org/abs/2612.49305) (tier 1, seen_count=1) — 觀察中
+- [Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs](https://arxiv.org/abs/2612.49306) (tier 1, seen_count=1) — 觀察中
+- [Does a Benchmark Auditor Beat Flagging Everything? Pricing Defects in Evaluation Environments by Expected Loss](https://arxiv.org/abs/2612.49351) (tier 1, seen_count=1) — 觀察中
+- [Rigorous Knowledge and Efficient Queries for Trustworthy AI, Proceedings of the 5th Workshop on Logic and Practice of Programming (LPOP)](https://arxiv.org/abs/2612.49312) (tier 1, seen_count=1) — 觀察中
+- [Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices](https://arxiv.org/abs/2612.49335) (tier 1, seen_count=1) — 觀察中
+- [Discovering Covert Group-Conditional Behavior in LLMs](https://arxiv.org/abs/2612.49353) (tier 1, seen_count=1) — 觀察中
+- [Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction](https://arxiv.org/abs/2612.49363) (tier 1, seen_count=1) — 觀察中
+- [Imitating Human Mouse Movement with Diffusion Models, Action Chunking and Noise Control](https://arxiv.org/abs/2612.49391) (tier 1, seen_count=1) — 觀察中
+- [FullStackArena: Evaluating Browser Agents in Dynamic and Temporally Evolving Full-Stack Environments](https://arxiv.org/abs/2612.49404) (tier 1, seen_count=1) — 觀察中
+- [Qualified to audit: A multi-aspect human--agent framework for trustworthy artificial intelligence in engineering systems](https://arxiv.org/abs/2612.49412) (tier 1, seen_count=1) — 觀察中
+- [SAGEflex: A Platform for Scalable Agent-based Grid-Edge Flexibility](https://arxiv.org/abs/2612.49421) (tier 1, seen_count=1) — 觀察中
+- [Quantifying Prompt-Induced Structural Uncertainty in LLM Reasoning with Markov Models: A Case Study in Clinical Depression Detection](https://arxiv.org/abs/2612.49431) (tier 1, seen_count=1) — 觀察中
+- [Newtonometry: Benchmarking AI Agents on Applied Science](https://arxiv.org/abs/2612.49532) (tier 1, seen_count=1) — 觀察中
+- [How Faithful Is Environment Generation? Shared Drift in LLM-Built Benchmarks](https://arxiv.org/abs/2612.49496) (tier 1, seen_count=1) — 觀察中
+- [ReCast: Compressing Recurrent Checkpoints with Three Inputs](https://arxiv.org/abs/2612.49620) (tier 1, seen_count=1) — 觀察中
+- [The System--Specification Alignment Problem: Forming, Assessing, and Warranting Competence in Artificial Agents](https://arxiv.org/abs/2612.49639) (tier 1, seen_count=1) — 觀察中
+- [BPEByte: Reusing BPE Vocabulary Priors for Robust Patching in Hierarchical Byte-Level Language Models](https://arxiv.org/abs/2612.49633) (tier 1, seen_count=1) — 觀察中
+- [Cryomni: Cryo-EM Foundation Model Using Self-Supervised Learning](https://arxiv.org/abs/2612.49778) (tier 1, seen_count=1) — 觀察中
+- [Progress-Aware Action Generation and Selection for Web Agents](https://arxiv.org/abs/2612.49652) (tier 1, seen_count=1) — 觀察中
+- [Decision instability beyond retrieval metrics in consolidated agent memory](https://arxiv.org/abs/2612.49782) (tier 1, seen_count=1) — 觀察中
+- [Tikhonov Adapters: Backpropagation-Free Adaptation of Large Language Models via Self-Distillation](https://arxiv.org/abs/2612.49813) (tier 1, seen_count=1) — 觀察中
+- [What Expert Tasks Teach Inkling: Reinforcement Learning for Professional Work](https://arxiv.org/abs/2612.49801) (tier 1, seen_count=1) — 觀察中
+- [Learning Shared Continuous Dynamics from Unpaired Population Snapshots](https://arxiv.org/abs/2612.49838) (tier 1, seen_count=1) — 觀察中
+- [SingGuard-RSI: A Unified Policy-Adaptive Decision Guardrail with Co-Evolving Harness](https://arxiv.org/abs/2612.49854) (tier 1, seen_count=1) — 觀察中
+- [RegBench: Source-Grounded Benchmarks for Regulatory Cross-Reference Reasoning](https://arxiv.org/abs/2612.49873) (tier 1, seen_count=1) — 觀察中
+- [CellExam: Evaluating Large Language Models Across Five Single-Cell Tasks](https://arxiv.org/abs/2612.49864) (tier 1, seen_count=1) — 觀察中
+- [StrayKeys: Counterfactual Analysis of Policy-Grounded Credential Disclosure in Language Model Agents](https://arxiv.org/abs/2612.49931) (tier 1, seen_count=1) — 觀察中
+- [FUABench: Benchmarking LLM Agents for Direct Tokamak Plasma Control](https://arxiv.org/abs/2612.49909) (tier 1, seen_count=1) — 觀察中
+- [Across the Beam, Along the Path: Learning to Survive Beam Search in Generative Recommendation](https://arxiv.org/abs/2612.49878) (tier 1, seen_count=1) — 觀察中
+- [DChord: Schema-Aware Speculative Decoding for Structured Generation](https://arxiv.org/abs/2612.49951) (tier 1, seen_count=1) — 觀察中
+- [Language model personas express traits despite attenuated person-situation dynamics](https://arxiv.org/abs/2612.50055) (tier 1, seen_count=1) — 觀察中
+- [SCOPE: Answer-Space-Guided Information Acquisition for LLM Agents](https://arxiv.org/abs/2612.50002) (tier 1, seen_count=1) — 觀察中
+- [Act Fast, Stop Right: Benchmarking Adaptive Action Batching in GUI Agents](https://arxiv.org/abs/2612.50070) (tier 1, seen_count=1) — 觀察中
+- [GROVE: Guiding Diverse Exploration for Autonomous Scientific Problem Solving](https://arxiv.org/abs/2612.50156) (tier 1, seen_count=1) — 觀察中
+- [FD-ToolBench: Benchmarking Full-Duplex Voice Agents Across Live Tool Calling and Asynchronous Result Delivery](https://arxiv.org/abs/2612.50110) (tier 1, seen_count=1) — 觀察中
+- [SecondLook: Post-Hoc Self-Verification of Radiology Reports Generated by Vision-Language Models](https://arxiv.org/abs/2612.50182) (tier 1, seen_count=1) — 觀察中
+- [Ontology World Models](https://arxiv.org/abs/2612.50332) (tier 1, seen_count=1) — 觀察中
+- [Superhuman AI for real-world multiplayer poker](https://arxiv.org/abs/2612.50198) (tier 1, seen_count=1) — 觀察中
+- [PAREX: Gold-Free Answer-Preserving Early Exit for Reasoning Models](https://arxiv.org/abs/2612.50363) (tier 1, seen_count=1) — 觀察中
+- [DuplexBridge: Enabling Full-Duplex GUI Interaction with Turn-Based Large Multimodal Models](https://arxiv.org/abs/2612.50494) (tier 1, seen_count=1) — 觀察中
+- [Arena-OM: Agent Harness for Ontology Matching Evaluation](https://arxiv.org/abs/2612.50420) (tier 1, seen_count=1) — 觀察中
+- [FlemingBench: How Many Scientific Discoveries Are Our AI Agents Missing?](https://arxiv.org/abs/2612.50532) (tier 1, seen_count=1) — 觀察中
+- [General-purpose multimodal LLMs directly tackle diverse spatiotemporal transcriptomics tasks](https://arxiv.org/abs/2612.50643) (tier 1, seen_count=1) — 觀察中
+- [The Turandot Protocol for Self-Renewing Reasoning Benchmarks](https://arxiv.org/abs/2612.50506) (tier 1, seen_count=1) — 觀察中
+- [Supervise What You Certify: Stop-Harm Prediction for Early Stopping in Reasoning Models](https://arxiv.org/abs/2612.50663) (tier 1, seen_count=1) — 觀察中
+- [Graph-in-the-loop inference decouples graph fidelity from language-model scale at two model sizes](https://arxiv.org/abs/2612.50801) (tier 1, seen_count=1) — 觀察中
+- [Verifiable autonomous experimentation across virtual and physical laboratories](https://arxiv.org/abs/2612.50691) (tier 1, seen_count=1) — 觀察中
+- [CAPRE: Counterfactual-Augmented Path-Based Reasoning for Extrapolative Link Prediction on Temporal Knowledge Graphs](https://arxiv.org/abs/2612.50890) (tier 1, seen_count=1) — 觀察中
+- [Free a Few, Lock the Rest: Fast Rescheduling under Dense Plant Rules with LLM-Written Selectors](https://arxiv.org/abs/2612.50905) (tier 1, seen_count=1) — 觀察中
+- [More Than Meets the Eye: Measuring Logical Reasoning Beyond a Single Accuracy](https://arxiv.org/abs/2612.50908) (tier 1, seen_count=1) — 觀察中
+- [Verifying the Verifiers: A Calibrated Audit of 15 Agent Benchmarks](https://arxiv.org/abs/2612.50941) (tier 1, seen_count=1) — 觀察中
+- [Robust-RSI: Fault Repair in Autonomous Model Training for Recursive Self-Improvement](https://arxiv.org/abs/2612.50976) (tier 1, seen_count=1) — 觀察中
+- [When Agents Make Sensitive Access Necessary: Credit Assignment for Least-Privilege Tool Use](https://arxiv.org/abs/2612.50914) (tier 1, seen_count=1) — 觀察中
+- [Before Declaring a Winner in LLM Evaluation: The Power Limits of Two Aggregate Scores](https://arxiv.org/abs/2612.50984) (tier 1, seen_count=1) — 觀察中
+- [Peacodec: Automatic Compressor Discovery with AI](https://arxiv.org/abs/2612.51042) (tier 1, seen_count=1) — 觀察中
+- [SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents](https://arxiv.org/abs/2612.51000) (tier 1, seen_count=1) — 觀察中
+- [Fighting Goodhart&#x27;s Law: Measuring Generalization Surprise in AI](https://arxiv.org/abs/2612.51058) (tier 1, seen_count=1) — 觀察中
+- [Retrieve, Expand, Decide: A Modular Design Framework for Long-Term Memory Access](https://arxiv.org/abs/2612.51072) (tier 1, seen_count=1) — 觀察中
+- [Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms](https://arxiv.org/abs/2612.51061) (tier 1, seen_count=1) — 觀察中
+- [Same Procedure, Different Rules: Continuous Error-Driven Adaptation Across Contexts](https://arxiv.org/abs/2612.51092) (tier 1, seen_count=1) — 觀察中
+- [Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior](https://arxiv.org/abs/2612.51184) (tier 1, seen_count=1) — 觀察中
+- [Artificial Scarcity](https://arxiv.org/abs/2612.47607) (tier 1, seen_count=1) — 觀察中
+- [Can an Embodied Agent Act Now? AuthActBench: A Diagnostic Benchmark for Authorization-Aware Action under Visual Uncertainty](https://arxiv.org/abs/2612.49213) (tier 1, seen_count=1) — 觀察中
+- [XLoom: Weaving One Shared Transformer Through Encoder and Decoder for 0.1M-Parameter Crack Segmentation](https://arxiv.org/abs/2612.49219) (tier 1, seen_count=1) — 觀察中
+- [Verifiable State-Machine Plans for Small Language Model Agents](https://arxiv.org/abs/2612.49260) (tier 1, seen_count=1) — 觀察中
+- [CIMA: Toolkit for Circuit Investigation and Model Analysis](https://arxiv.org/abs/2612.49266) (tier 1, seen_count=1) — 觀察中
+- [MatDuet: Agentic Procedural Material Extraction from Generative Video Models](https://arxiv.org/abs/2612.49288) (tier 1, seen_count=1) — 觀察中
+- [OpenLAM: A Latent Action Foundation Model for World Modeling and Robot Control](https://arxiv.org/abs/2612.49308) (tier 1, seen_count=1) — 觀察中
+- [Spatial-as-Refinement: Gated Graph Operators over Strong Temporal Predictors for Scalable Spatio-Temporal Forecasting](https://arxiv.org/abs/2612.49340) (tier 1, seen_count=1) — 觀察中
+- [Self-Critic Reinforcement Learning: Learning to Critique Transfers to Generation](https://arxiv.org/abs/2612.49345) (tier 1, seen_count=1) — 觀察中
+- [Spiking Encoder-Only Active Inference: Dynamic Control through Neuromorphic Joint-Embedding Learning](https://arxiv.org/abs/2612.49355) (tier 1, seen_count=1) — 觀察中
+- [Generalized Edit Flows Beyond Single-Token Edits](https://arxiv.org/abs/2612.49356) (tier 1, seen_count=1) — 觀察中
+- [Reasoning in Motion: A Hypothesis-Evidence-Decision Harness for LLM-Guided Recovery from Driving Disruptions](https://arxiv.org/abs/2612.49521) (tier 1, seen_count=1) — 觀察中
+- [Noemia: A Shared Thought Space for Asymmetric Multimodal Grounding in Human--AI Voice Dialogue](https://arxiv.org/abs/2612.49550) (tier 1, seen_count=1) — 觀察中
+- [Competitive Agentic Shopping May Hurt Consumers](https://arxiv.org/abs/2612.49572) (tier 1, seen_count=1) — 觀察中
+- [PanAgretti: A Panel-Scale Computing Substrate for Agentic AI Serving](https://arxiv.org/abs/2612.49614) (tier 1, seen_count=1) — 觀察中
+- [SMART: Verifiable LLM-Agent Calculations for Interacting Electrons in Low-Dimensional Materials](https://arxiv.org/abs/2612.49673) (tier 1, seen_count=1) — 觀察中
+- [SURF: Expressive Structural Adaptation for Billion-Scale Link Prediction with Graph Foundation Models](https://arxiv.org/abs/2612.49730) (tier 1, seen_count=1) — 觀察中
+- [Intermediate-Goal-Informed Scorer for Long-Horizon Goal-Conditioned RL](https://arxiv.org/abs/2612.49737) (tier 1, seen_count=1) — 觀察中
+- [Timetable: Serving LLM Agents with Efficiency Contexts](https://arxiv.org/abs/2612.49771) (tier 1, seen_count=1) — 觀察中
+- [Retrieval Is Not Enough: Rethinking Retrieval-Augmented Generation for Agentic High-Level Synthesis Optimization](https://arxiv.org/abs/2612.49805) (tier 1, seen_count=1) — 觀察中
+- [Success-Guided Activation Steering: Prompt-Level Prediction and Gating at Matched Safety](https://arxiv.org/abs/2612.49823) (tier 1, seen_count=1) — 觀察中
+- [DLeap: Scaling Parallel Speculative Decoding via Conditional Context Retrieval](https://arxiv.org/abs/2612.49871) (tier 1, seen_count=1) — 觀察中
+- [Awakening Verbalizer Forensics: Training-Free Readout Alignment for AI-Generated Image Detection in MLLMs](https://arxiv.org/abs/2612.49913) (tier 1, seen_count=1) — 觀察中
+- [Computer Vision for Education in the Era of Multimodal Foundation Models](https://arxiv.org/abs/2612.49915) (tier 1, seen_count=1) — 觀察中
+- [Frozen LLMs Meet Radio: Unifying Signal Cognition and Wireless Sensing](https://arxiv.org/abs/2612.49949) (tier 1, seen_count=1) — 觀察中
+- [InterReason: Sharing and Shaping Situated Reasoning with AR Agents](https://arxiv.org/abs/2612.49956) (tier 1, seen_count=1) — 觀察中
+- [RePT: Re-targeted Post-Training for Multi-Agent Traffic Simulation](https://arxiv.org/abs/2612.49958) (tier 1, seen_count=1) — 觀察中
+- [LDIS: Efficient Long-Context Training Data Synthesis via Interleaved Study](https://arxiv.org/abs/2612.49969) (tier 1, seen_count=1) — 觀察中
+- [Discovering Sequential Color Encodings for Machine Map Reading through Vision-Language Model Feedback](https://arxiv.org/abs/2612.49971) (tier 1, seen_count=1) — 觀察中
+- [Remember What Matters: On-Demand Memory for Long-Horizon Robotic Manipulation](https://arxiv.org/abs/2612.49986) (tier 1, seen_count=1) — 觀察中
+- [Curbing Reward Hacking in AI Agent Swarms Performing Knowledge Work: Evidence From Swarms of up to 100,000 Agents](https://arxiv.org/abs/2612.49975) (tier 1, seen_count=1) — 觀察中
+- [PassFlow: Serving Looped LMs One Pass at a Time](https://arxiv.org/abs/2612.49994) (tier 1, seen_count=1) — 觀察中
+- [ChainIT Agentic Complete Commerce: Runtime Provable Identity, Authority, Compliance, and Governed Execution for AI-Initiated Commerce](https://arxiv.org/abs/2612.50030) (tier 1, seen_count=1) — 觀察中
+- [Routing by Block Summaries Can Miss High-Scoring Keys in Compressed Sparse Attention](https://arxiv.org/abs/2612.50036) (tier 1, seen_count=1) — 觀察中
+- [Hidden Tokenization Tax in Masked Diffusion Language Models](https://arxiv.org/abs/2612.50054) (tier 1, seen_count=1) — 觀察中
+- [RoboLesson: Closing the Learning Loop for Robot-Use Agents via Adaptive Curricula](https://arxiv.org/abs/2612.50057) (tier 1, seen_count=1) — 觀察中
+- [ConCap: Constraint- and Capability-Aware Brain-Cerebellum Collaboration for Robotic Manipulation](https://arxiv.org/abs/2612.50045) (tier 1, seen_count=1) — 觀察中
+- [UniFlow-IAD: A Unified Multimodal Model for Industrial Anomaly Detection, Grounding, and Generation](https://arxiv.org/abs/2612.50087) (tier 1, seen_count=1) — 觀察中
+- [Prefill-Only Inference-Cost Attacks and Defenses in Reasoning RAG via Conflict-Induced Hesitation](https://arxiv.org/abs/2612.50090) (tier 1, seen_count=1) — 觀察中
+- [Balancing Accuracy and Efficiency in Time Series Foundation Model Selection](https://arxiv.org/abs/2612.50098) (tier 1, seen_count=1) — 觀察中
+- [Real-Time Video Super-Resolution on Smartphone GPUs: Mobile AI 2026 Challenge Report](https://arxiv.org/abs/2612.50103) (tier 1, seen_count=1) — 觀察中
+- [Suppressed LLM Behaviors Can Remain When Blind Audits Find Nothing](https://arxiv.org/abs/2612.50109) (tier 1, seen_count=1) — 觀察中
+- [ReThink: Hierarchical Recurrent Thinking for Autonomous Research](https://arxiv.org/abs/2612.50127) (tier 1, seen_count=1) — 觀察中
+- [X-CEED: eXplainable CAM-based Entropy framework for joint Estimation and Detection](https://arxiv.org/abs/2612.50161) (tier 1, seen_count=1) — 觀察中
+- [EvoCost: Cost-Effective Agents via Harness Self-Evolution](https://arxiv.org/abs/2612.50163) (tier 1, seen_count=1) — 觀察中
+- [E-CONAN Framework for Evaluating Textual Generative Models](https://arxiv.org/abs/2612.50213) (tier 1, seen_count=1) — 觀察中
+- [$\mu$AP: Feature Learning with Standard Attention in the Infinite-Width Limit](https://arxiv.org/abs/2612.50218) (tier 1, seen_count=1) — 觀察中
+- [When Memory Misleads: Learning Task-Conditioned Applicability for Reliable Conversational Memory](https://arxiv.org/abs/2612.50226) (tier 1, seen_count=1) — 觀察中
+- [Safety $\times$ Security: AgentS$^2$Range for Evaluating Long-Horizon Cyber Attacks on Agent-based Systems](https://arxiv.org/abs/2612.50228) (tier 1, seen_count=1) — 觀察中
+- [Procedo: Learning Process References from Passing Runs to Evaluate Computer-Use Agents](https://arxiv.org/abs/2612.50281) (tier 1, seen_count=1) — 觀察中
+- [EchoAlign: Learning Personalized Style from Parts to Whole](https://arxiv.org/abs/2612.50284) (tier 1, seen_count=1) — 觀察中
+- [AgentBridge: Efficient State Synchronization in Cloud-Edge Agent Systems](https://arxiv.org/abs/2612.50305) (tier 1, seen_count=1) — 觀察中
+- [The AI Co-Educator: A Framework and Guide for Verification in Machine Learning Higher Education](https://arxiv.org/abs/2612.50306) (tier 1, seen_count=1) — 觀察中
+- [Benchmarking vision-language models for coding iRAP road attributes from street imagery](https://arxiv.org/abs/2612.50339) (tier 1, seen_count=1) — 觀察中
+- [LLM Reasoning within Hierarchical Task Planning for UAV Teams under Unreliable Communication](https://arxiv.org/abs/2612.50345) (tier 1, seen_count=1) — 觀察中
+- [On the Hidden Geometry and Minimax Regret in Stochastic Bandit Convex Optimization](https://arxiv.org/abs/2612.50388) (tier 1, seen_count=1) — 觀察中
+- [ClawDojo: Safe, Programmable Defense Testing for Personal Agents](https://arxiv.org/abs/2612.50412) (tier 1, seen_count=1) — 觀察中
+- [More Steps Do Not Help: Overcoming Sampling Bias in Time-Series Diffusion Models](https://arxiv.org/abs/2612.50395) (tier 1, seen_count=1) — 觀察中
+- [Adapt, Then Certify: Stage-Decoupled Selective Prediction with Knowledge Graph Foundation Models on Unseen Graphs](https://arxiv.org/abs/2612.50418) (tier 1, seen_count=1) — 觀察中
+- [TARJMAN: An Algerian Dialect to Modern Standard Arabic Translation Corpus and Models](https://arxiv.org/abs/2612.50431) (tier 1, seen_count=1) — 觀察中
+- [The Materials Scientist Agent: Reinforcement Learning for Crystal Discovery](https://arxiv.org/abs/2612.50434) (tier 1, seen_count=1) — 觀察中
+- [Closing the Loop on Formal GPGPU Repair: From Failing Workloads to Bit-Exact Execution](https://arxiv.org/abs/2612.50579) (tier 1, seen_count=1) — 觀察中
+- [Enumerating the Maximal Reasons of Tree Ensembles: Complexity and an Anytime Tableau](https://arxiv.org/abs/2612.50564) (tier 1, seen_count=1) — 觀察中
+- [Checking Clinical Risk Models for Directional Reversals and Incompatible Nested Outcomes](https://arxiv.org/abs/2612.50454) (tier 1, seen_count=1) — 觀察中
+- [EasyMem: Making Long-Term Conversational Memory Easier for Smaller Language Models](https://arxiv.org/abs/2612.50633) (tier 1, seen_count=1) — 觀察中
+- [What Benchmarks Measure and What They Miss: LLM Evaluation as Technical and Governance Infrastructure](https://arxiv.org/abs/2612.50644) (tier 1, seen_count=1) — 觀察中
+- [Pareto Optimization with Agents: A Comparison of Reward Representations in Two Materials Design Tasks](https://arxiv.org/abs/2612.50677) (tier 1, seen_count=1) — 觀察中
+- [Beyond First-Success Stopping: Unbiased Estimation of Pass@k Curves](https://arxiv.org/abs/2612.50708) (tier 1, seen_count=1) — 觀察中
+- [PURGE: Extreme MoE Pruning via Joint Reconstruction with Functional Token Weighting](https://arxiv.org/abs/2612.50731) (tier 1, seen_count=1) — 觀察中
+- [LFO-BTG: A Symbolic Connection Approach for Decoupling Probabilistic VLM Planning and Execution via First-Principles Skills and Typed Behavior Trees](https://arxiv.org/abs/2612.50728) (tier 1, seen_count=1) — 觀察中
+- [FRAC: Global-Local Evidence Fusion With Relation-Aware Signed Residual Correction for Low-Altitude Referring Remote Sensing Image Segmentation](https://arxiv.org/abs/2612.50793) (tier 1, seen_count=1) — 觀察中
+- [Agreement Is Not Enough: Model-Refined Segmentation Benchmarks Can Favor the Refiner&#x27;s Family](https://arxiv.org/abs/2612.50800) (tier 1, seen_count=1) — 觀察中
+- [Robustness from Execution Structure in Learning-Augmented Non-Clairvoyant Scheduling](https://arxiv.org/abs/2612.50772) (tier 1, seen_count=1) — 觀察中
+- [Splice: Vision-Language Models Share Perception, Not Reasoning](https://arxiv.org/abs/2612.50862) (tier 1, seen_count=1) — 觀察中
+- [AMIS: Advanced Metadata Intelligent System](https://arxiv.org/abs/2612.50827) (tier 1, seen_count=1) — 觀察中
+- [The Language Model Proposes, the Swarm Refines: Automated Design of Optimization Algorithms](https://arxiv.org/abs/2612.50818) (tier 1, seen_count=1) — 觀察中
+- [Looking for Trouble: Review Suggestions Help People Catch AI-Generated Video, but Make Them Suspect Real Ones](https://arxiv.org/abs/2612.50865) (tier 1, seen_count=1) — 觀察中
+- [To Wait or Not to Wait: When Timely Replies Matter for Interactive Agents](https://arxiv.org/abs/2612.50894) (tier 1, seen_count=1) — 觀察中
+- [CulturalScenes: Do Image Generators Respect Local Cultural Norms?](https://arxiv.org/abs/2612.50873) (tier 1, seen_count=1) — 觀察中
+- [Forecasting Short-Budget Reasoning Accuracy: Grid Artifacts, Extrapolation Limits, and Readout Sensitivity](https://arxiv.org/abs/2612.50924) (tier 1, seen_count=1) — 觀察中
+- [Back from the Future: Simulation-Grounded Foresight for Consequential Decisions with LLM Agents](https://arxiv.org/abs/2612.50913) (tier 1, seen_count=1) — 觀察中
+- [Whose Line Is It Anyway? LLM-Mediated Interaction Design in Dramamancer](https://arxiv.org/abs/2612.50896) (tier 1, seen_count=1) — 觀察中
+- [Decision Boundaries and Selective Risk in Reasoning Verification](https://arxiv.org/abs/2612.50972) (tier 1, seen_count=1) — 觀察中
+- [Physical RSI Gym: An Evaluation Framework for Physical Recursive-Self-Improvement](https://arxiv.org/abs/2612.50975) (tier 1, seen_count=1) — 觀察中
+- [Tangra: Adaptive Bidirectional Activation Compression for Attention-FFN Disaggregated MoE Serving](https://arxiv.org/abs/2612.50965) (tier 1, seen_count=1) — 觀察中
+- [From Pixels to Features: Rethinking Visual Compression for Multimodal Embeddings](https://arxiv.org/abs/2612.50987) (tier 1, seen_count=1) — 觀察中
+- [OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning](https://arxiv.org/abs/2612.50992) (tier 1, seen_count=1) — 觀察中
+- [When Does Prediction Help Planning? A Survey of World Models for Language Agents](https://arxiv.org/abs/2612.51004) (tier 1, seen_count=1) — 觀察中
+- [Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict Reasoning Without CoT Grading](https://arxiv.org/abs/2612.51113) (tier 1, seen_count=1) — 觀察中
+- [Forgetting Is the Easy Part: What Continual Learning Actually Requires, from Corrections to Shared Memory](https://arxiv.org/abs/2612.51103) (tier 1, seen_count=1) — 觀察中
+- [Understanding the Principles and Techniques of Efficient LLM Inference](https://arxiv.org/abs/2612.51084) (tier 1, seen_count=1) — 觀察中
+- [Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning](https://arxiv.org/abs/2612.51117) (tier 1, seen_count=1) — 觀察中
+- [LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models](https://arxiv.org/abs/2612.51122) (tier 1, seen_count=1) — 觀察中
+- [Modeling Longitudinal Patient States with an EHR World Model](https://arxiv.org/abs/2612.51114) (tier 1, seen_count=1) — 觀察中
+- [Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning](https://arxiv.org/abs/2612.51130) (tier 1, seen_count=1) — 觀察中
+- [Isopignistic Canonical Decomposition via Belief Evolution Network](https://arxiv.org/abs/2405.02653) (tier 1, seen_count=1) — 觀察中
+- [Accelerated Gradient Temporal Difference Learning](https://arxiv.org/abs/1611.09328) (tier 1, seen_count=1) — 觀察中
+- [OneEdit: A Neural-Symbolic Collaboratively Knowledge Editing System](https://arxiv.org/abs/2409.07497) (tier 1, seen_count=1) — 觀察中
+- [JADS: A Framework for Self-supervised Joint Aspect Discovery and Summarization](https://arxiv.org/abs/2405.18642) (tier 1, seen_count=1) — 觀察中
+- [Traffic-R1: Reinforced LLMs Bring Human-Like Reasoning to Traffic Signal Control Systems](https://arxiv.org/abs/2508.02344) (tier 1, seen_count=1) — 觀察中
+- [LDBPNT: Learnable dominant belief-preserving negation transformation for heterogeneous frames open-world information fusion based on Dempster-Shafer theory of evidence](https://arxiv.org/abs/2508.08075) (tier 1, seen_count=1) — 觀察中
+- [PSG-Agent: Personalized Safety Guardrails for LLM-based Agents](https://arxiv.org/abs/2509.23614) (tier 1, seen_count=1) — 觀察中
+- [GPO: Learning from Critical Steps to Improve LLM Reasoning](https://arxiv.org/abs/2509.16456) (tier 1, seen_count=1) — 觀察中
+- [MissMAC-Bench: Building Solid Benchmark for Missing Modality Issue in Robust Multimodal Affective Computing](https://arxiv.org/abs/2602.00811) (tier 1, seen_count=1) — 觀察中
+- [Self-Guard: Defending Large Reasoning Models via enhanced self-reflection](https://arxiv.org/abs/2602.00707) (tier 1, seen_count=1) — 觀察中
+- [Risky-Bench: Evaluating Agentic Safety Risks in Real-World Life-Assist Deployments](https://arxiv.org/abs/2602.03100) (tier 1, seen_count=1) — 觀察中
+- [MeetBench-XL: Calibrated Multi-Dimensional Evaluation and Learned Dual-Policy Agents for Real-Time Meetings](https://arxiv.org/abs/2602.03285) (tier 1, seen_count=1) — 觀察中
+- [TFRBench: A Reasoning Benchmark for Evaluating Forecasting Systems](https://arxiv.org/abs/2604.05364) (tier 1, seen_count=1) — 觀察中
+- [LABSHIELD: A Multimodal Benchmark for Safety-Aware Reasoning and Planning in Chemical Laboratories](https://arxiv.org/abs/2603.11987) (tier 1, seen_count=1) — 觀察中
+- [A Progressive Training Strategy for Embodied Vision-Language Models to Mitigate Spatio-Temporal Hallucinations](https://arxiv.org/abs/2604.10506) (tier 1, seen_count=1) — 觀察中
+- [Ambig-DS: How Coding Agents Handle Evaluation Ambiguity in Data Science](https://arxiv.org/abs/2605.09698) (tier 1, seen_count=1) — 觀察中
+- [Locating Errors in Tables Whose Entries and Totals May Both Be Wrong](https://arxiv.org/abs/2604.23588) (tier 1, seen_count=1) — 觀察中
+- [The Many Faces of On-Policy Distillation: Pitfalls, Mechanisms, and Fixes](https://arxiv.org/abs/2605.11182) (tier 1, seen_count=1) — 觀察中
+- [Agent Personas Shift Allocation Decisions About People: A Detail Shared with One Candidate Can Outweigh Merit](https://arxiv.org/abs/2605.28114) (tier 1, seen_count=1) — 觀察中
+- [Sustaining AI safety: Control-theoretic external impossibility, intrinsic necessity, and structural requirements](https://arxiv.org/abs/2605.12963) (tier 1, seen_count=1) — 觀察中
+- [Think-Before-Speak: From Internal Evaluation to Public Expression in Multi-Agent Social Simulation](https://arxiv.org/abs/2606.03137) (tier 1, seen_count=1) — 觀察中
+- [Toward Fine-Grained Forgetting:Attribute Unlearning for Multimodal Large Language Models](https://arxiv.org/abs/2608.01008) (tier 1, seen_count=1) — 觀察中
+- [Matching Supervision to the Student&#x27;s Learning Capacity: A Unified Framework for On-Policy Self-Distillation](https://arxiv.org/abs/2608.08176) (tier 1, seen_count=1) — 觀察中
+- [Continual LLM-Driven Algorithm Design With Bounded Forgetting for Adaptive Bitrate Streaming](https://arxiv.org/abs/2608.15138) (tier 1, seen_count=1) — 觀察中
+- [Dual-Cache Latent Space Communication between Heterogeneous Language Models](https://arxiv.org/abs/2608.20617) (tier 1, seen_count=1) — 觀察中
+- [Reflection with Action-Induced Visual Differences for Desktop GUI Agents](https://arxiv.org/abs/2608.24015) (tier 1, seen_count=1) — 觀察中
+- [The Social Compression of Understanding: Prediction, Trust, and Transmission](https://arxiv.org/abs/2609.04962) (tier 1, seen_count=1) — 觀察中
+- [LifeFuse-Mem: Lifecycle-Aware Residual Fusion Against Temporary Instruction Overwriting for Long-Term Memory](https://arxiv.org/abs/2609.12436) (tier 1, seen_count=1) — 觀察中
+- [Adversarial Closed-Loop Curriculum for Evolving Role-Playing Agents](https://arxiv.org/abs/2609.28609) (tier 1, seen_count=1) — 觀察中
+- [MergeHEIR: Mitigating Multimodal Hallucinations as the Tax of Model Merging](https://arxiv.org/abs/2609.32422) (tier 1, seen_count=1) — 觀察中
+- [Missing Evidence Triggers No Error: How Open-World LLM Agents Answer User Needs](https://arxiv.org/abs/2609.33509) (tier 1, seen_count=1) — 觀察中
+- [Sapien: A Stateful Policy Engine for Autonomous AI Agents](https://arxiv.org/abs/2610.00797) (tier 1, seen_count=1) — 觀察中
+- [Network World Models as Environments for Algorithm Design on Complex Systems](https://arxiv.org/abs/2610.01048) (tier 1, seen_count=1) — 觀察中
+- [Auditing Escalation Reliability in Healthcare LLM Agents: A Perturbation-Controlled Benchmark of Workflow-State Failures](https://arxiv.org/abs/2610.21270) (tier 1, seen_count=1) — 觀察中
+- [ACE-Compression: Ability-Centric Evaluation for Large Language Model Compression](https://arxiv.org/abs/2610.27913) (tier 1, seen_count=1) — 觀察中
+- [Claims of emergence in AI should be grounded in information decomposition](https://arxiv.org/abs/2610.28479) (tier 1, seen_count=1) — 觀察中
+- [HyperSkill: Training-Free Omnimodal GRPO via Hypergraph-Indexed Skill-Library Evolution](https://arxiv.org/abs/2611.15178) (tier 1, seen_count=1) — 觀察中
+- [Ask2Decide: Benchmarking How Well LLM Agents Acquire Decision-Relevant Information from Humans](https://arxiv.org/abs/2611.13015) (tier 1, seen_count=1) — 觀察中
 - [Adding Tasks to Distilled LLM Workflows](https://arxiv.org/abs/2611.19299) (tier 1, seen_count=1) — 觀察中
-- [The FrontierOR Challenge: Agentic Algorithm Design for Operations Research](https://arxiv.org/abs/2611.26171) (tier 1, seen_count=1) — 觀察中
-- [Lazy Agents Answer Too Early: Reinforcement Learning with Verifiable Beliefs Teaches Them to Gather Evidence First](https://arxiv.org/abs/2611.32884) (tier 1, seen_count=1) — 觀察中
-- [CytoCoScientist: Drift-Resistant Autonomous Biological Discovery with Re$^2$Act](https://arxiv.org/abs/2611.37495) (tier 1, seen_count=1) — 觀察中
-- [AgentAssemble: Self-Improving Agents for Articulated 3D Asset Assembly](https://arxiv.org/abs/2611.40798) (tier 1, seen_count=1) — 觀察中
-- [DoctorGym: Beyond Complete-Chart Shortcuts---Auditing Clinical Agents from Autonomous Inquiry to Verified Order Execution](https://arxiv.org/abs/2612.03266) (tier 1, seen_count=1) — 觀察中
-- [An Adaptive Physics-Guided Framework for Lithium-Ion Battery Temperature Forecasting](https://arxiv.org/abs/2611.41213) (tier 1, seen_count=1) — 觀察中
-- [Clinically grounded large language models for personalized diabetes management with continuous glucose monitoring](https://arxiv.org/abs/2612.08854) (tier 1, seen_count=1) — 觀察中
-- [Uncertainty Quantification is a Means, Not an End: Evaluating and Enhancing Intervention Utility in Large Language Models](https://arxiv.org/abs/2612.12373) (tier 1, seen_count=1) — 觀察中
-- [SDGYM Benchmarking generative relational models for synthetic data generation](https://arxiv.org/abs/2612.13814) (tier 1, seen_count=1) — 觀察中
-- [AgentApp: Bridging Personalized and Collective Patterns for Mobile App Usage Prediction via Collaborative LLM Agents](https://arxiv.org/abs/2612.14827) (tier 1, seen_count=1) — 觀察中
-- [Observation-Rooted Digital Twins: A Formal Theory of Privacy and Decoupling](https://arxiv.org/abs/2612.16509) (tier 1, seen_count=1) — 觀察中
-- [KnitDraft: A Benchmark of Expert Revisions for Learning Industrial Knitting-Machine Programming](https://arxiv.org/abs/2612.17594) (tier 1, seen_count=1) — 觀察中
-- [SycoFarm: A Benchmark for LLM Sycophancy on Agricultural Knowledge](https://arxiv.org/abs/2612.18198) (tier 1, seen_count=1) — 觀察中
-- [The Information Cost of Finite-Alphabet Policy Evaluation](https://arxiv.org/abs/2612.27533) (tier 1, seen_count=1) — 觀察中
-- [VERGE-Mem: Counterfactual Policy Learning for Action-Conditioned Memory Intervention](https://arxiv.org/abs/2612.27839) (tier 1, seen_count=1) — 觀察中
-- [Losing Track of Sources: Measuring and Preventing Revocation Errors in Agent Memory Systems](https://arxiv.org/abs/2612.28144) (tier 1, seen_count=1) — 觀察中
-- [PACE-Bench: Evaluating Large Language Models on Exercise Science Reasoning and Safe Clinical Exercise Prescription](https://arxiv.org/abs/2612.28470) (tier 1, seen_count=1) — 觀察中
-- [DiffContext: Learning Adaptive Budgets for Risk-Controlled Context Compression](https://arxiv.org/abs/2612.28907) (tier 1, seen_count=1) — 觀察中
-- [Organizational AGI: From Autonomous Agents to Self-Evolving Organizations](https://arxiv.org/abs/2612.31967) (tier 1, seen_count=1) — 觀察中
-- [The Value of Training Data Is Not Static: Optimization-Aware Adaptive Selection for Multimodal Instruction Tuning](https://arxiv.org/abs/2612.34209) (tier 1, seen_count=1) — 觀察中
-- [Improving MiniCPM5-1B Reasoning with Dual-Track Distillation, Tiny Giant, and Mosaic Decode](https://arxiv.org/abs/2612.33985) (tier 1, seen_count=1) — 觀察中
-- [From Imagining Questions to Imagining Tools: Building Executable World Models for Simulation Question Answering](https://arxiv.org/abs/2612.35255) (tier 1, seen_count=1) — 觀察中
-- [VE-Coder: Harnessing Coding Agents for Video Editing](https://arxiv.org/abs/2612.36125) (tier 1, seen_count=1) — 觀察中
-- [CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents](https://arxiv.org/abs/2612.35695) (tier 1, seen_count=1) — 觀察中
-- [Feeling Better Is Not Relating Better: Dynamic Working-Alliance Evaluation for Multi-Turn Emotional Support](https://arxiv.org/abs/2612.36246) (tier 1, seen_count=1) — 觀察中
-- [Sound Follows Contact: Streaming Audio-Visual Generation with Contact-Aware State Grounding](https://arxiv.org/abs/2612.36346) (tier 1, seen_count=1) — 觀察中
-- [CoverKG: Coverage and Compactness Dual Rewards for Knowledge Graph Extraction](https://arxiv.org/abs/2612.36662) (tier 1, seen_count=1) — 觀察中
-- [Vivid Memories: Fine-Grained Trajectory Memory For On-Policy Agent Self-Distillation](https://arxiv.org/abs/2612.38171) (tier 1, seen_count=1) — 觀察中
-- [Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict](https://arxiv.org/abs/2612.39754) (tier 1, seen_count=1) — 觀察中
-- [Which Clauses Reduce Cheating? Decomposing an Anti-Scheming Specification on Impossible Coding Tasks](https://arxiv.org/abs/2612.38902) (tier 1, seen_count=1) — 觀察中
-- [Combinatorial Q-Learning for Dou Di Zhu](https://arxiv.org/abs/1901.08925) (tier 1, seen_count=1) — 觀察中
-- [Constraint-Conditioned Policy Optimization for Versatile Safe Reinforcement Learning](https://arxiv.org/abs/2310.03718) (tier 1, seen_count=1) — 觀察中
-- [Perfect Alignment May be Poisonous to Graph Contrastive Learning](https://arxiv.org/abs/2310.03977) (tier 1, seen_count=1) — 觀察中
-- [Multimodal Audio-based Disease Prediction with Transformer-based Hierarchical Fusion Network](https://arxiv.org/abs/2410.09289) (tier 1, seen_count=1) — 觀察中
-- [A Periodic Bayesian Flow for Material Generation](https://arxiv.org/abs/2502.02016) (tier 1, seen_count=1) — 觀察中
-- [The MASK Benchmark: Disentangling Honesty From Accuracy in AI Systems](https://arxiv.org/abs/2503.03750) (tier 1, seen_count=1) — 觀察中
-- [Conservation-informed Graph Learning for Spatiotemporal Dynamics Prediction](https://arxiv.org/abs/2412.20962) (tier 1, seen_count=1) — 觀察中
-- [AgentSUMO: An Agentic Framework for Interactive Simulation Scenario Generation in SUMO via Large Language Models](https://arxiv.org/abs/2511.06804) (tier 1, seen_count=1) — 觀察中
-- [Deep Learning-Based Breast Cancer Detection in Mammography: A Multi-Center Validation Study in Thai Population](https://arxiv.org/abs/2506.03177) (tier 1, seen_count=1) — 觀察中
-- [Stabilizing Off-Policy Training for Long-Horizon LLM Agents via Turn-Level Importance Sampling and Clipping-Triggered Normalization](https://arxiv.org/abs/2511.20718) (tier 1, seen_count=1) — 觀察中
-- [Flow Actor-Critic for Offline Reinforcement Learning](https://arxiv.org/abs/2602.18015) (tier 1, seen_count=1) — 觀察中
-- [Improve Large Language Model Systems with User Logs](https://arxiv.org/abs/2602.06470) (tier 1, seen_count=1) — 觀察中
-- [Continuous Telemonitoring of Heart Failure using Personalised Speech Dynamics](https://arxiv.org/abs/2602.19674) (tier 1, seen_count=1) — 觀察中
-- [Advancing Artificial Neuron Dynamics in Circuit-inspired High-order Neural Networks](https://arxiv.org/abs/2603.23977) (tier 1, seen_count=1) — 觀察中
-- [The Trace Is the State: Unbiased Credit Assignment for LLM Agent Teams](https://arxiv.org/abs/2603.06859) (tier 1, seen_count=1) — 觀察中
-- [Spectral Compact Training: Memory-Efficient Training via Permanent Truncated SVD and Stiefel QR Retraction, with Negative Results on Pretrained Models](https://arxiv.org/abs/2604.00733) (tier 1, seen_count=1) — 觀察中
-- [Fusion and Alignment Enhancement with Large Language Models for Tail-item Sequential Recommendation](https://arxiv.org/abs/2604.03688) (tier 1, seen_count=1) — 觀察中
-- [Model Merging: Foundations and Algorithms](https://arxiv.org/abs/2605.01580) (tier 1, seen_count=1) — 觀察中
-- [PaperRecon: Characterizing Scientific Writing Capabilities of AI Agents through Paper Reconstruction](https://arxiv.org/abs/2604.01128) (tier 1, seen_count=1) — 觀察中
-- [$\xi$-DPO: Direct Preference Optimization via Ratio Reward Margin](https://arxiv.org/abs/2605.10981) (tier 1, seen_count=1) — 觀察中
-- [A Qualitative Test-Risk Mechanism for Scaling Behavior in Normalized Residual Networks](https://arxiv.org/abs/2605.08297) (tier 1, seen_count=1) — 觀察中
-- [Continuous Latent Diffusion Language Model](https://arxiv.org/abs/2605.06548) (tier 1, seen_count=1) — 觀察中
-- [ProxyKV: Cross-Model Proxy Pruning for Efficient Long-Context LLM Inference](https://arxiv.org/abs/2605.16360) (tier 1, seen_count=1) — 觀察中
-- [TSFMAudit: Data Contamination Auditing in Forecasting Time Series Foundation Models](https://arxiv.org/abs/2605.26161) (tier 1, seen_count=1) — 觀察中
-- [Qumus: Realization of An Embodied AI Quantum Material Experimentalist](https://arxiv.org/abs/2605.18407) (tier 1, seen_count=1) — 觀察中
-- [XLGoBench: Detecting cross-lingual skill gaps with algorithmic tasks](https://arxiv.org/abs/2605.30788) (tier 1, seen_count=1) — 觀察中
-- [PaRSEN: A Panel-Based Representation Learning Framework for EEG-Based Mild Cognitive Impairment Detection](https://arxiv.org/abs/2606.25434) (tier 1, seen_count=1) — 觀察中
-- [Order within Chaos: Capturing Intrinsic Energy Anomalies for AI-Manipulated Image Forgery Localization](https://arxiv.org/abs/2606.02178) (tier 1, seen_count=1) — 觀察中
-- [BrainNext: A General-Purpose Self-Supervised Foundation Model for Brain MRI Analysis](https://arxiv.org/abs/2607.17782) (tier 1, seen_count=1) — 觀察中
-- [ACPO: Asymmetric Credit Policy Optimization via Mode-Local Entropy Surrogate](https://arxiv.org/abs/2607.03126) (tier 1, seen_count=1) — 觀察中
-- [The Depth of Neural Plasticity: When Must Neural Networks Change What They Have Learned?](https://arxiv.org/abs/2607.22748) (tier 1, seen_count=1) — 觀察中
-- [EchoBridge: Long-Tail-Aware ECG-Echocardiography Text Alignment for Echocardiography-Derived Cardiac Findings](https://arxiv.org/abs/2607.24553) (tier 1, seen_count=1) — 觀察中
-- [Sixteen models, fewer than two voices: measuring ensemble dispersion where no answer is uniquely correct](https://arxiv.org/abs/2608.00285) (tier 1, seen_count=1) — 觀察中
-- [DexMani: Human-Derived Manipulability Guidance for Dexterous Rotation](https://arxiv.org/abs/2608.00554) (tier 1, seen_count=1) — 觀察中
-- [From Synthesis to Removal: Physics-Grounded Reflection Simulation and Diffusion-Based Video Dereflection](https://arxiv.org/abs/2608.11562) (tier 1, seen_count=1) — 觀察中
-- [Putting Registers to Work: Task Registers for Token Pruning in Vision Transformers](https://arxiv.org/abs/2608.10989) (tier 1, seen_count=1) — 觀察中
-- [GraRe: Grasp Candidate Re-Ranking for Frozen 6-DoF Grasp Detectors](https://arxiv.org/abs/2608.00946) (tier 1, seen_count=1) — 觀察中
-- [CIBuzzBench: A Benchmark for Cross-Lingual Understanding of Chinese Internet Buzzwords](https://arxiv.org/abs/2609.21722) (tier 1, seen_count=1) — 觀察中
-- [Automatic bioinformatic software named entity recognition from literature](https://arxiv.org/abs/2608.19201) (tier 1, seen_count=1) — 觀察中
-- [Thinking Beyond Videos: Unifying Video Reasoning and Deep Research for Open-World Video Agents](https://arxiv.org/abs/2608.23329) (tier 1, seen_count=1) — 觀察中
-- [When Noise Meets Long-Tail: Feature-Threshold Dual Calibration for Robust Pseudo-Labeling](https://arxiv.org/abs/2609.33668) (tier 1, seen_count=1) — 觀察中
-- [Addressed as an AI: The Input Format Decides Whether Language Models Describe Themselves as AI](https://arxiv.org/abs/2609.25021) (tier 1, seen_count=1) — 觀察中
-- [AffordanceWAM: Affordance-Aware Joint World-Action Modeling for Robot Manipulation](https://arxiv.org/abs/2609.22332) (tier 1, seen_count=1) — 觀察中
-- [From Lexical Baselines to Agentic Retrieval-Augmented Generation: Structured Skill and Responsibility-Level Extraction with the SFIA Framework](https://arxiv.org/abs/2609.35806) (tier 1, seen_count=1) — 觀察中
-- [CineSubBench: Evaluating How LLMs Understand Films Across Tasks, Languages, and Cultures](https://arxiv.org/abs/2609.36218) (tier 1, seen_count=1) — 觀察中
-- [SEAD: State Awareness Matters for Attacking and Defending Tool-Using Agents](https://arxiv.org/abs/2609.34518) (tier 1, seen_count=1) — 觀察中
-- [Screw Attention: Rigid-Body Algebra Inside a Transformer](https://arxiv.org/abs/2610.00904) (tier 1, seen_count=1) — 觀察中
-- [Scoring Higher, Answering Worse: Mitigating Reward Hacking in Rubric-Based RL via Protocol-Level Rubrics](https://arxiv.org/abs/2609.38847) (tier 1, seen_count=1) — 觀察中
-- [EgoHumanoid-V2: Human-to-Humanoid Transfer of Coordinated Whole-Body Skills for Loco-Manipulation](https://arxiv.org/abs/2609.37181) (tier 1, seen_count=1) — 觀察中
-- [BraVista: A Visual Language Framework for Multi-Task EEG Decoding](https://arxiv.org/abs/2610.09355) (tier 1, seen_count=1) — 觀察中
-- [When Plans Change Answers: Formalizing Cost-Accuracy Optimization for Semantic Queries](https://arxiv.org/abs/2610.08089) (tier 1, seen_count=1) — 觀察中
-- [Pythia: Toward Foundation World Models for Multimodal Time Series](https://arxiv.org/abs/2610.05240) (tier 1, seen_count=1) — 觀察中
-- [Reliable Knowledge Acquisition for Continual Learning Agents](https://arxiv.org/abs/2610.21739) (tier 1, seen_count=1) — 觀察中
-- [How Well Do LLMs Perform in Peer Review? Evidence from Accounting and Finance](https://arxiv.org/abs/2610.18435) (tier 1, seen_count=1) — 觀察中
-- [KairosFM: Toward a Byte-Level Foundation Model for Every Modality](https://arxiv.org/abs/2610.12495) (tier 1, seen_count=1) — 觀察中
-- [ReVi: Recursive Recap Video Generation](https://arxiv.org/abs/2611.03674) (tier 1, seen_count=1) — 觀察中
-- [SWIFT: Self-guided Weak-to-strong dIFfusion models via Target extrapolation](https://arxiv.org/abs/2610.25844) (tier 1, seen_count=1) — 觀察中
-- [How Finely Can Vision-Language Models See Biology? Bio-VQA: A Benchmark for Taxonomic, Morphological, Spatial and Individual Reasoning](https://arxiv.org/abs/2611.05559) (tier 1, seen_count=1) — 觀察中
-- [Acting by Intent, Reacting by Sight: Visual Conditioned Reflexes for Real-Time VLM Agents](https://arxiv.org/abs/2611.18723) (tier 1, seen_count=1) — 觀察中
-- [State of Mind: Learning and Evaluating World Models of Naturalistic Brain Dynamics](https://arxiv.org/abs/2611.28508) (tier 1, seen_count=1) — 觀察中
-- [Blind Spots Travel, Knowledge Stays Home: How LLM Judges Teach Different Models to Withhold the Same Facts](https://arxiv.org/abs/2611.25191) (tier 1, seen_count=1) — 觀察中
-- [SheetCraft: Fine-Tuning Code Agents for Execution-Guided Spreadsheet Reasoning and Construction](https://arxiv.org/abs/2611.40353) (tier 1, seen_count=1) — 觀察中
-- [ScamWeb: A Multimodal Benchmark for Grounded Understanding of Cyber-enabled Fraud Webpages](https://arxiv.org/abs/2612.01254) (tier 1, seen_count=1) — 觀察中
-- [ReQOR: Operator-Discrepancy Subspace Repair for Quantization-Conditioned Backdoors in Large Language Models](https://arxiv.org/abs/2611.32755) (tier 1, seen_count=1) — 觀察中
-- [Taught Alike, Graded Alike: Why Better Models Make the Same Mistakes](https://arxiv.org/abs/2612.02380) (tier 1, seen_count=1) — 觀察中
-- [FoveaFocus: Foveated Width-and-Depth Visual Test-Time Scaling for GUI Grounding](https://arxiv.org/abs/2612.05094) (tier 1, seen_count=1) — 觀察中
-- [ProtoFlowTS: Retrieval-Grounded Residual Flow for Text-Conditioned Time-Series Generation](https://arxiv.org/abs/2612.07725) (tier 1, seen_count=1) — 觀察中
-- [Stream-STVSR: Real-Time Streaming Space-Time Video Super-Resolution with Diffusion Models](https://arxiv.org/abs/2612.14373) (tier 1, seen_count=1) — 觀察中
-- [Forensic Localization in Multi-Agent Systems](https://arxiv.org/abs/2612.09438) (tier 1, seen_count=1) — 觀察中
-- [CoordAE: Representing Images as Coordinates for $E^4$fficient Reconstruction and Generation](https://arxiv.org/abs/2612.10521) (tier 1, seen_count=1) — 觀察中
-- [EmbodiChain: Generative Simulation and Model Learning for Physical AI](https://arxiv.org/abs/2612.18550) (tier 1, seen_count=1) — 觀察中
-- [SoK: Shadow IT, Shadow AI, and the Shift from Artefact-Centred to Execution-Path Assurance](https://arxiv.org/abs/2612.16546) (tier 1, seen_count=1) — 觀察中
-- [Delta-Softmax Attention: Unbounded Recall with Key-Selective Erasure and Constant-Memory Scaling](https://arxiv.org/abs/2612.20844) (tier 1, seen_count=1) — 觀察中
-- [360{\deg}-JEPA: Latent Prediction Is All You Need](https://arxiv.org/abs/2612.22573) (tier 1, seen_count=1) — 觀察中
-- [From Squeezing to Grounding: Visual Guided DPO for Multimodal Hallucination Mitigation](https://arxiv.org/abs/2612.24442) (tier 1, seen_count=1) — 觀察中
-- [H2MTP: Hierarchical Hyperbolic Learning with Predictive Route Contrast for Trajectory Prediction](https://arxiv.org/abs/2612.23073) (tier 1, seen_count=1) — 觀察中
-- [Model-agnostic calibration of deep reconstruction models for valid event-related potential inference from corrupted EEG](https://arxiv.org/abs/2612.25230) (tier 1, seen_count=1) — 觀察中
-- [Agent-Driven Optimization for Semantic Query Plans](https://arxiv.org/abs/2612.26961) (tier 1, seen_count=1) — 觀察中
-- [Amortizing Both Levels of Hierarchical JEPA Planning with Learned Macro-Action Proposals and Action Decoders](https://arxiv.org/abs/2612.27272) (tier 1, seen_count=1) — 觀察中
-- [To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges](https://arxiv.org/abs/2612.29341) (tier 1, seen_count=1) — 觀察中
-- [General Intelligence versus Market Data in Agentic Commerce: Evidence from Bargaining on eBay](https://arxiv.org/abs/2612.31168) (tier 1, seen_count=1) — 觀察中
-- [Generative Co-Evolution: Rethinking Weakly-Supervised Video Highlight Detection in the MLLM Era](https://arxiv.org/abs/2612.33287) (tier 1, seen_count=1) — 觀察中
-- [EquiCert: Certifying Rank Reversals After Grading Revisions via Equality Archives](https://arxiv.org/abs/2612.33486) (tier 1, seen_count=1) — 觀察中
-- [BeliefGraph: Query-Independent Conflict Detection and Resolution for Long-Term Agent Memory](https://arxiv.org/abs/2612.36217) (tier 1, seen_count=1) — 觀察中
-- [HingeTrace: Learning Transferable 3D Motion Guidance for Articulated Object Manipulation](https://arxiv.org/abs/2612.36514) (tier 1, seen_count=1) — 觀察中
-- [When World Models Stall: Execution-Conditioned Planning in Latent Space](https://arxiv.org/abs/2612.37206) (tier 1, seen_count=1) — 觀察中
-- [AI-generated text in published peer review reports in rheumatology](https://arxiv.org/abs/2612.37923) (tier 1, seen_count=1) — 觀察中
-- [Exploiting Long-Horizon Temporal Redundancy in Video Streams to Build Compact Visual Memory for Intelligent Assistants](https://arxiv.org/abs/2612.38416) (tier 1, seen_count=1) — 觀察中
-- [Agentic Performance Analysis of Heterogeneous and Large-Scale Parallel Applications](https://arxiv.org/abs/2612.38436) (tier 1, seen_count=1) — 觀察中
-- [The Bitter Lesson in Retrosynthesis: Minimal Agent Shells vs. Specialized LLM Harnesses](https://arxiv.org/abs/2612.38860) (tier 1, seen_count=1) — 觀察中
-- [ShiKuang: Autoregressive in Time, Parallel in Polyphony](https://arxiv.org/abs/2612.39052) (tier 1, seen_count=1) — 觀察中
-- [With Secret Steps, Thou Walkest: Privacy-Aware Continual Gait Recognition with Task-Specific Modulation and Wavelet Replay](https://arxiv.org/abs/2612.39364) (tier 1, seen_count=1) — 觀察中
-- [DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts](https://arxiv.org/abs/2612.39741) (tier 1, seen_count=1) — 觀察中
-[查看此分類的獨立存檔頁面](./history/2026-12-25_05-32/index.html#AI)
+- [KnowledgeClaw: Towards Agentic Knowledge Engineering via Omnimodal Hypergraphs](https://arxiv.org/abs/2611.24294) (tier 1, seen_count=1) — 觀察中
+- [Compiling Agent Traces into Typed Workflows for Cheaper and Faster Execution of Recurring Tasks](https://arxiv.org/abs/2611.36322) (tier 1, seen_count=1) — 觀察中
+- [WorldOcc: Real-Time Counterfactual Simulation in 3D Occupancy for Autonomous Driving](https://arxiv.org/abs/2611.36881) (tier 1, seen_count=1) — 觀察中
+- [BRAPO: Alternating Belief Refinement and Program Optimization for Autonomous Research Agents](https://arxiv.org/abs/2611.39790) (tier 1, seen_count=1) — 觀察中
+- [Evolution of Residual Populations in nGPT](https://arxiv.org/abs/2612.14983) (tier 1, seen_count=1) — 觀察中
+- [Image2MUA: Generative Modeling of Trial-Level Macaque MUA with Area-Structured Visual Expert Routing](https://arxiv.org/abs/2612.30364) (tier 1, seen_count=1) — 觀察中
+- [Incoherent Feedback: Eliminating Massive Activations at Softmax Boundaries](https://arxiv.org/abs/2612.31016) (tier 1, seen_count=1) — 觀察中
+- [Benchmarking Frontier Models as Post-Training Researchers](https://arxiv.org/abs/2612.32598) (tier 1, seen_count=1) — 觀察中
+- [Homotopy-Class Enumeration with Multi-Solution Jump Point Search](https://arxiv.org/abs/2612.36028) (tier 1, seen_count=1) — 觀察中
+- [Intuit-WAM: A World Action Model with Intuition as the First Step of Imagination](https://arxiv.org/abs/2612.39582) (tier 1, seen_count=1) — 觀察中
+- [The Xu-TGR Criteria for Artificial General Intelligence: Stages of Industrial Development and a Minimal Benchmark Design](https://arxiv.org/abs/2612.40545) (tier 1, seen_count=1) — 觀察中
+- [Kanon: Infrastructure-Level Recursive Self-Improvement for LLM Accelerator Kernels](https://arxiv.org/abs/2612.41831) (tier 1, seen_count=1) — 觀察中
+- [Digital Tycho: Benchmarking scientific discovery by AI through active telescope observations](https://arxiv.org/abs/2612.40894) (tier 1, seen_count=1) — 觀察中
+- [Auto-Chroma: Automating the Design of Test-Time Time-Series Model Portfolios with Memory-Augmented LLM Agents](https://arxiv.org/abs/2612.44281) (tier 1, seen_count=1) — 觀察中
+- [ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design](https://arxiv.org/abs/2612.45519) (tier 1, seen_count=1) — 觀察中
+- [Real Returns, Misleading Lessons: Experience Mirage in Financial LLM Agents](https://arxiv.org/abs/2612.45911) (tier 1, seen_count=1) — 觀察中
+- [ModuleFit: Preserving Module Composition in Model Merge](https://arxiv.org/abs/2612.44671) (tier 1, seen_count=1) — 觀察中
+- [Statistical guarantees for Robust deep learning under heavy-tailed noise and covariates](https://arxiv.org/abs/2009.06202) (tier 1, seen_count=1) — 觀察中
+- [Vibe Trading Agent OS: A Dual-Engine Harness Enabling Traditional Investors to Build Trustworthy and Usable Quantitative Strategies](https://arxiv.org/abs/2612.48039) (tier 1, seen_count=1) — 觀察中
+- [Survivors: Coalitions, Brokers, and Double Agents in LLM Gameplay](https://arxiv.org/abs/2612.48259) (tier 1, seen_count=1) — 觀察中
+- [Soft Preference Optimization: Aligning Language Models to Expert Distributions](https://arxiv.org/abs/2405.00747) (tier 1, seen_count=1) — 觀察中
+- [A Case for Dataset Specific Profiling](https://arxiv.org/abs/2208.03315) (tier 1, seen_count=1) — 觀察中
+- [TimeXer: Empowering Transformers for Time Series Forecasting with Exogenous Variables](https://arxiv.org/abs/2402.19072) (tier 1, seen_count=1) — 觀察中
+- [M5: A Whole Genome Bacterial Encoder at Single Nucleotide Resolution](https://arxiv.org/abs/2407.03392) (tier 1, seen_count=1) — 觀察中
+- [LOLAMEME: Logic, Language, Memory, Mechanistic Framework](https://arxiv.org/abs/2406.02592) (tier 1, seen_count=1) — 觀察中
+- [HLM-Cite: Hybrid Language Model Workflow for Text-based Scientific Citation Prediction](https://arxiv.org/abs/2410.09112) (tier 1, seen_count=1) — 觀察中
+- [Diffusion Self-Distillation for Zero-Shot Customized Image Generation](https://arxiv.org/abs/2411.18616) (tier 1, seen_count=1) — 觀察中
+- [LOGO -- Long cOntext aliGnment via efficient preference Optimization](https://arxiv.org/abs/2410.18533) (tier 1, seen_count=1) — 觀察中
+- [Privacy-Preserving Dynamic Assortment Selection](https://arxiv.org/abs/2410.22488) (tier 1, seen_count=1) — 觀察中
+- [VideoGen-of-Thought: Step-by-step generating multi-shot video with minimal manual intervention](https://arxiv.org/abs/2412.02259) (tier 1, seen_count=1) — 觀察中
+- [Adaptive Unimodal Regulation for Balanced Multimodal Information Acquisition](https://arxiv.org/abs/2503.18595) (tier 1, seen_count=1) — 觀察中
+- [Grams: Gradient Descent with Adaptive Momentum Scaling](https://arxiv.org/abs/2412.17107) (tier 1, seen_count=1) — 觀察中
+- [StableToolBench-MirrorAPI: Modeling Tool Environments as Mirrors of 7,000+ Real-World APIs](https://arxiv.org/abs/2503.20527) (tier 1, seen_count=1) — 觀察中
+- [EthosGPT: Whose Values Guide Technological Change? Cultural Representation, Language-Model Updates, and Creative Destruction](https://arxiv.org/abs/2504.09861) (tier 1, seen_count=1) — 觀察中
+- [Inference-Time Scaling for Generalist Reward Modeling](https://arxiv.org/abs/2504.02495) (tier 1, seen_count=1) — 觀察中
+- [COCA: Cross-Model Collaboration for Test-Time Adaptation via Corrective Complementarity](https://arxiv.org/abs/2506.23724) (tier 1, seen_count=1) — 觀察中
+- [PGT-I: Scaling Spatiotemporal GNNs with Memory-Efficient Distributed Training](https://arxiv.org/abs/2507.11683) (tier 1, seen_count=1) — 觀察中
+- [LENS: Choosing Among Language Models with Intermediate-Layer Answer Probabilities](https://arxiv.org/abs/2507.23167) (tier 1, seen_count=1) — 觀察中
+- [AutiHero: Engaging Parents in Creating Personalized, Multi-path Social Narratives for Autistic Children](https://arxiv.org/abs/2509.17608) (tier 1, seen_count=1) — 觀察中
+- [Physics-informed Neural-operator Predictive Control for Drag Reduction in Turbulent Flows](https://arxiv.org/abs/2510.03360) (tier 1, seen_count=1) — 觀察中
+- [Mixture of Contexts for Long Video Generation](https://arxiv.org/abs/2508.21058) (tier 1, seen_count=1) — 觀察中
+- [RA-Gen: A Controllable Code Generation Framework Using ReAct for Multi-Agent Task Execution](https://arxiv.org/abs/2510.08665) (tier 1, seen_count=1) — 觀察中
+- [Randomized HyperSteiner: A Stochastic Delaunay Triangulation Heuristic for the Hyperbolic Steiner Minimal Tree](https://arxiv.org/abs/2510.09328) (tier 1, seen_count=1) — 觀察中
+- [Revisiting Long-context Modeling from Context Denoising Perspective](https://arxiv.org/abs/2510.05862) (tier 1, seen_count=1) — 觀察中
+- [DeepCode: Open Agentic Coding](https://arxiv.org/abs/2512.07921) (tier 1, seen_count=1) — 觀察中
+- [Hold Onto That Thought: Assessing KV Cache Compression On Reasoning](https://arxiv.org/abs/2512.12008) (tier 1, seen_count=1) — 觀察中
+- [Beyond Function-Level Search: Repository-Aware Dual-Encoder Code Retrieval with Adversarial Verification](https://arxiv.org/abs/2510.24749) (tier 1, seen_count=1) — 觀察中
+- [DIVER-1: Scaling Intracranial EEG Foundation Models for Transferable Representations](https://arxiv.org/abs/2512.19097) (tier 1, seen_count=1) — 觀察中
+- [Coordinated Humanoid Manipulation with Choice Policies](https://arxiv.org/abs/2512.25072) (tier 1, seen_count=1) — 觀察中
+- [EgoReAct: Egocentric Video-Driven 3D Human Reaction Generation](https://arxiv.org/abs/2512.22808) (tier 1, seen_count=1) — 觀察中
+- [Text is All You Need for Vision-Language Model Jailbreaking](https://arxiv.org/abs/2602.00420) (tier 1, seen_count=1) — 觀察中
+- [A3D: Adaptive Affordance Assembly with Dual-Arm Manipulation](https://arxiv.org/abs/2601.11076) (tier 1, seen_count=1) — 觀察中
+- [Entropy-Gated Selective Policy Optimization:Token-Level Gradient Allocation for Hybrid Training of Large Language Models](https://arxiv.org/abs/2602.03309) (tier 1, seen_count=1) — 觀察中
+- [Ruka-v2: Tendon Driven Open-Source Dexterous Hand with Wrist and Abduction for Robot Learning](https://arxiv.org/abs/2603.26660) (tier 1, seen_count=1) — 觀察中
+- [Categorical Perception in Large Language Model Hidden States: Structural Warping at Digit-Count Boundaries](https://arxiv.org/abs/2603.28258) (tier 1, seen_count=1) — 觀察中
+- [IndustryCode: A Benchmark for Industry Code Generation](https://arxiv.org/abs/2604.02729) (tier 1, seen_count=1) — 觀察中
+- [Toward Consistent World Models with Multi-Token Prediction and Latent Semantic Enhancement](https://arxiv.org/abs/2604.06155) (tier 1, seen_count=1) — 觀察中
+- [WebExpert: domain-aware web agents with critic-guided expert experience for high-precision search](https://arxiv.org/abs/2604.06177) (tier 1, seen_count=1) — 觀察中
+- [Learned Modality Gating for Prostate MRI Lesion Segmentation: Five-Fold Component Contrasts and Gate Behavior in Convolutional and State-Space Networks](https://arxiv.org/abs/2604.10702) (tier 1, seen_count=1) — 觀察中
+- [Nodes That Share Their Early Random-Walk Return Probabilities](https://arxiv.org/abs/2604.17324) (tier 1, seen_count=1) — 觀察中
+- [Defusing the Trigger: Trajectory-Informed Attention Rebalancing for LLM Backdoor Mitigation](https://arxiv.org/abs/2604.24162) (tier 1, seen_count=1) — 觀察中
+- [Peer-Predictive Self-Training for Language Model Reasoning](https://arxiv.org/abs/2604.13356) (tier 1, seen_count=1) — 觀察中
+- [Maximizing Rollout Informativeness under a Fixed Budget: A Submodular View of Tree Search for Tool-Use Agentic Reinforcement Learning](https://arxiv.org/abs/2605.05262) (tier 1, seen_count=1) — 觀察中
+- [X-Voice: Enabling Everyone to Speak 30 Languages via Zero-Shot Cross-Lingual Voice Cloning](https://arxiv.org/abs/2605.05611) (tier 1, seen_count=1) — 觀察中
+- [When Errors Can Be Beneficial: A Categorization of Imperfect Rewards for Policy Gradient](https://arxiv.org/abs/2604.25872) (tier 1, seen_count=1) — 觀察中
+- [Kinetic-Optimal Scheduling with Moment Correction for Metric-Induced Discrete Flow Matching in Zero-Shot Text-to-Speech](https://arxiv.org/abs/2605.09386) (tier 1, seen_count=1) — 觀察中
+- [SOD: Step-wise On-policy Distillation for Small Language Model Agents](https://arxiv.org/abs/2605.07725) (tier 1, seen_count=1) — 觀察中
+- [RRCM: Ranking-Driven Retrieval over Collaborative and Meta Memories for LLM Recommendation](https://arxiv.org/abs/2605.07129) (tier 1, seen_count=1) — 觀察中
+- [MemReread: Enhancing Agentic Long-Context Reasoning via Memory-Guided Rereading](https://arxiv.org/abs/2605.10268) (tier 1, seen_count=1) — 觀察中
+- [Decoupled and Divergence-Conditioned Prompt for Multi-domain Dynamic Graph Foundation Models](https://arxiv.org/abs/2605.13540) (tier 1, seen_count=1) — 觀察中
+- [Transformers Linearly Represent Constraint-based World Models in Sudoku](https://arxiv.org/abs/2605.18847) (tier 1, seen_count=1) — 觀察中
+- [From Context Distillation to Latent Memory Management: Selecting and Activating Distilled Memories](https://arxiv.org/abs/2605.28889) (tier 1, seen_count=1) — 觀察中
+- [GAC: Noise-Aware Adaptive Mixing for Hybrid SFT-RL Post-Training](https://arxiv.org/abs/2605.26184) (tier 1, seen_count=1) — 觀察中
+- [VCap: Hypergeometric Rewards for Weak-to-Strong Visual Captioning](https://arxiv.org/abs/2605.28023) (tier 1, seen_count=1) — 觀察中
+- [iLoRA: Bayesian Low-Rank Adaptation with Latent Interaction Graphs for Microbiome Diagnosis](https://arxiv.org/abs/2605.30179) (tier 1, seen_count=1) — 觀察中
+- [Progress-SQL: Improving Reinforcement Learning for Text-to-SQL via Progressive Rewards](https://arxiv.org/abs/2606.06825) (tier 1, seen_count=1) — 觀察中
+- [Evolve as a Team: Collaborative Self-Evolution for LLM-based Multi-Agent Systems](https://arxiv.org/abs/2605.29790) (tier 1, seen_count=1) — 觀察中
+- [On-Policy Distillation with Curriculum Turn-level Guidance for Multi-turn Agents](https://arxiv.org/abs/2606.15912) (tier 1, seen_count=1) — 觀察中
+- [WorldModelLens: From Attention to Rollouts, a Framework for World Model Interpretability](https://arxiv.org/abs/2606.09936) (tier 1, seen_count=1) — 觀察中
+- [Grammar-Constrained Decoding Can Jailbreak LLMs into Generating Malicious Code](https://arxiv.org/abs/2606.11817) (tier 1, seen_count=1) — 觀察中
+- [Seen, Said, or Forgotten? A Causal Audit of Visual KV Memory Across Dialog Turns](https://arxiv.org/abs/2607.25467) (tier 1, seen_count=1) — 觀察中
+- [Is Serving-Time Language-Model Inference Necessary for Recommendation? Evidence from Generative and Agentic Settings](https://arxiv.org/abs/2608.01260) (tier 1, seen_count=1) — 觀察中
+- [DLAM: Distributional Latent Actions with Temporal Constraints](https://arxiv.org/abs/2607.27138) (tier 1, seen_count=1) — 觀察中
+- [AgenticRag-R1: Agentic Reinforcement Learning with Stack Memory for Multi-Step Reasoning, Retrieval and Memorizing](https://arxiv.org/abs/2608.29622) (tier 1, seen_count=1) — 觀察中
+- [4DStreamCtrl: Interactive Video Generation with Online 4D Control](https://arxiv.org/abs/2608.25479) (tier 1, seen_count=1) — 觀察中
+- [When Policies Change Probabilities: Modular Decision-Making for LLM Code Review](https://arxiv.org/abs/2608.02677) (tier 1, seen_count=1) — 觀察中
+- [Architectural Sampling: Test-Time Scaling via Computational Diversity in Frozen Vision-Language Models](https://arxiv.org/abs/2610.01687) (tier 1, seen_count=1) — 觀察中
+- [Reflections on Trusting Trust, Revisited: Evolution Poisoning Attacks against Self-Modifying Coding Agents with Poisoned Benchmarks](https://arxiv.org/abs/2609.17817) (tier 1, seen_count=1) — 觀察中
+- [X-RACE: XAI-assisted Recurrent neural network Attribution for Channel Estimation](https://arxiv.org/abs/2609.11211) (tier 1, seen_count=1) — 觀察中
+- [Rethinking Routing Exploration in Modern Mixture-of-Experts](https://arxiv.org/abs/2610.22353) (tier 1, seen_count=1) — 觀察中
+- [A self-learning scientific agent for X-ray diffraction](https://arxiv.org/abs/2610.07862) (tier 1, seen_count=1) — 觀察中
+- [Itgan at NADI 2026 shared task: Parameter-Efficient Whisper Adaptation for Robust, Mixed-Dialect and Code-Switched Arabic ASR](https://arxiv.org/abs/2610.09934) (tier 1, seen_count=1) — 觀察中
+- [Beyond Action Prediction: Learning Search-Free Planning in Latent Space](https://arxiv.org/abs/2610.23615) (tier 1, seen_count=1) — 觀察中
+- [Metamodel-Guided LLM Decoding for Consistent DSL Generation](https://arxiv.org/abs/2610.29749) (tier 1, seen_count=1) — 觀察中
+- [FusionEval: Benchmarking Model Fusion for Large Language Models](https://arxiv.org/abs/2610.30162) (tier 1, seen_count=1) — 觀察中
+- [Mine or Yours? Self-Other Confusion in Latent LLM Communication](https://arxiv.org/abs/2610.33020) (tier 1, seen_count=1) — 觀察中
+- [On Gradual Conformity in Large Language Models: Statistical Evidence from Answer Distributions](https://arxiv.org/abs/2610.36668) (tier 1, seen_count=1) — 觀察中
+- [Attention as Lattice Gauge Theory: Relations Interact Only Through Wilson Loops](https://arxiv.org/abs/2610.37656) (tier 1, seen_count=1) — 觀察中
+- [Traffic-VL: Reinforced Vision-Language Models for Generalizable End-to-End Traffic Signal Control](https://arxiv.org/abs/2611.06353) (tier 1, seen_count=1) — 觀察中
+- [Piccolo-1.5: Multimodal Decision Models through Data-Driven Recursive Self-Improvement](https://arxiv.org/abs/2611.24651) (tier 1, seen_count=1) — 觀察中
+- [EgoX: Egocentric Cross-Embodiment Manipulation with Embodiment Dreaming](https://arxiv.org/abs/2611.16728) (tier 1, seen_count=1) — 觀察中
+- [Pretrain the Editor: Towards Generalizable Action Editing for Robot Foundation Models](https://arxiv.org/abs/2611.38517) (tier 1, seen_count=1) — 觀察中
+- [QASparse: Query-Adaptive Sparse Attention with Tailored Budgets and Tokens](https://arxiv.org/abs/2611.29280) (tier 1, seen_count=1) — 觀察中
+- [HiUni: Harmonizing Understanding and Generation in Shared Visual Space](https://arxiv.org/abs/2611.26107) (tier 1, seen_count=1) — 觀察中
+- [Thor2: Force-Aware Humanoid Whole-Body Control from Aligned Motion-Force Priors](https://arxiv.org/abs/2612.05666) (tier 1, seen_count=1) — 觀察中
+- [GaNsZO: Gauss-Newton Step-sized Zeroth-Order Optimization for Memory-Efficient LLM Fine-Tuning](https://arxiv.org/abs/2612.07143) (tier 1, seen_count=1) — 觀察中
+- [Lifted Bellman Linear Programming for Offline RL over Action Chunks: Steering and Policy Extraction for VLA Models](https://arxiv.org/abs/2611.39337) (tier 1, seen_count=1) — 觀察中
+- [A BIT-TOKEN Theory of Artificial Intelligence](https://arxiv.org/abs/2612.19100) (tier 1, seen_count=1) — 觀察中
+- [EvaMM: Relational Evidence Access in Multimodal Memory for Long-Video Reasoning](https://arxiv.org/abs/2612.18196) (tier 1, seen_count=1) — 觀察中
+- [Automated Space Mission Design via Agentic Loops](https://arxiv.org/abs/2612.25639) (tier 1, seen_count=1) — 觀察中
+- [Parallax: Simulating Organizational AI Adoption Across Many Worlds](https://arxiv.org/abs/2612.30254) (tier 1, seen_count=1) — 觀察中
+- [REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling](https://arxiv.org/abs/2612.27713) (tier 1, seen_count=1) — 觀察中
+- [Finite Life as the Ground of AI Ethics: Technical Success and the Evacuation of Human Agency](https://arxiv.org/abs/2612.27270) (tier 1, seen_count=1) — 觀察中
+- [Compositional Diffusion with Maximal-Noise Transitions for Long-Horizon Planning](https://arxiv.org/abs/2612.34797) (tier 1, seen_count=1) — 觀察中
+- [Trusting What Agents Do, Not What They Score: Behavior-based Audit in Offline RL](https://arxiv.org/abs/2612.32753) (tier 1, seen_count=1) — 觀察中
+- [DiffAR: Intra-Block Autoregressive Decoding for Efficient Diffusion Language Models](https://arxiv.org/abs/2612.30417) (tier 1, seen_count=1) — 觀察中
+- [MV-JEPA: A World Model for Planning across Observation Conditions](https://arxiv.org/abs/2612.39254) (tier 1, seen_count=1) — 觀察中
+- [DSCE-Net: Dual Spatial Contrast Encoding for Camera-LiDAR Off-Road Segmentation](https://arxiv.org/abs/2612.36250) (tier 1, seen_count=1) — 觀察中
+- [Confirming a Known Fact Can Cost Language Models Correct Answers Elsewhere](https://arxiv.org/abs/2612.34841) (tier 1, seen_count=1) — 觀察中
+- [Rethinking Inference Acceleration for Instruction-Based Image Editing: Disentangling Quality, Fidelity, and Computational Cost](https://arxiv.org/abs/2612.39266) (tier 1, seen_count=1) — 觀察中
+- [Domo: Scaffolding Routine Management for Children with ADHD through AI-mediated Child-Parent Collaboration on Planning, Tracking, and Reflection](https://arxiv.org/abs/2612.40436) (tier 1, seen_count=1) — 觀察中
+- [Deslopper](https://arxiv.org/abs/2612.41139) (tier 1, seen_count=1) — 觀察中
+- [MeshPrior: Training-Time 3D Supervision for Photorealistic Generation](https://arxiv.org/abs/2612.41529) (tier 1, seen_count=1) — 觀察中
+- [Measuring the calibration of non-binary ratings](https://arxiv.org/abs/2612.41565) (tier 1, seen_count=1) — 觀察中
+- [Counted as Human: How Agent Pull Requests from Personal Accounts Inflate Estimated Effects of Coding-Agent Adoption](https://arxiv.org/abs/2612.41889) (tier 1, seen_count=1) — 觀察中
+- [Teaching Coding Agents Engineering Judgment](https://arxiv.org/abs/2612.42393) (tier 1, seen_count=1) — 觀察中
+- [AInur: Planetary-Scale Societal Simulation Without Per-Agent LLMs](https://arxiv.org/abs/2612.42560) (tier 1, seen_count=1) — 觀察中
+- [Overview of the FinReason Cup 2026 Task 3: Financial Audit Verification](https://arxiv.org/abs/2612.44260) (tier 1, seen_count=1) — 觀察中
+- [Unifying Fingertip Motion and Joint Posture for Dexterous Hand Retargeting](https://arxiv.org/abs/2612.44305) (tier 1, seen_count=1) — 觀察中
+- [XMan-VLA: Training and Execution Recipes for Everyday Humanoid Manipulation](https://arxiv.org/abs/2612.44350) (tier 1, seen_count=1) — 觀察中
+- [LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex](https://arxiv.org/abs/2612.44721) (tier 1, seen_count=1) — 觀察中
+- [Generative AI and Customer Service Performance: Field Evidence from Automation and Augmentation at Scale](https://arxiv.org/abs/2612.45694) (tier 1, seen_count=1) — 觀察中
+- [Universal law of double descent from a single eigenvalue](https://arxiv.org/abs/2612.47897) (tier 1, seen_count=1) — 觀察中
+- [DuoRUA: Full-Duplex Human-Robot Interaction While Acting](https://arxiv.org/abs/2612.46803) (tier 1, seen_count=1) — 觀察中
+- [LaGym: Optimizing Autonomous Driving through Closed-Loop Interaction with Latent World Models](https://arxiv.org/abs/2612.48061) (tier 1, seen_count=1) — 觀察中
+[查看此分類的獨立存檔頁面](./history/2027-01-01_06-18/index.html#AI)
 
 ## 🔍 Technology
 > 本次無達標深度分析
@@ -476,45 +413,37 @@
 
 #### 觀察中（未達深度分析門檻）
 
-- [腸道菌毒素導致 DNA 損傷，可能童年就種下大腸癌的病因](https://technews.tw/2026/12/25/gut-bacterial-toxins-damage-dna-and-increase-colorectal-cancer-risk/) (tier 2, seen_count=1) — 觀察中
-- [微軟揭露駭客 AI 代理實戰紀錄：5 天狂攻 25 個金融主機僅花 30 美元，卻也頻現誤解與造假](https://infosecu.technews.tw/2026/12/25/what-agentic-attackers-own-conversations-reveal/) (tier 2, seen_count=1) — 觀察中
-- [「草莓大」2.7 億年頭骨化石改寫演化史，爬行動物聽覺起源提早 2,500 萬年](https://technews.tw/2026/12/25/270-million-year-old-skull-fossil-reptile-hearing-evolution/) (tier 2, seen_count=1) — 觀察中
-- [OpenAI 籌辦「AI 轉型學院」開高薪找校長，幫政府與企業上課](https://technews.tw/2026/12/25/openai-global-head-of-ai-transformation-academy/) (tier 2, seen_count=1) — 觀察中
-- [國際太空站冷卻泵故障，太空人平安夜出艙漫步維修](https://technews.tw/2026/12/25/astronauts-complete-first-spacewalk-for-thermal-repairs/) (tier 2, seen_count=1) — 觀察中
-- [15 萬參數、每秒約 1 個詞元，超迷你 AI 模型 USTM-1 在卡西歐計算機上離線聊天](https://technews.tw/2026/12/25/tiny-tsundere-ai-chatbot-runs-natively-on-casio-graphic-calculator/) (tier 2, seen_count=1) — 觀察中
-- [紐時：美超微是輝達最老盟友，如今疑成晶片走私中國後門](https://technews.tw/2026/12/25/how-nvidias-oldest-ally-became-a-back-door-for-chinese-chip-smuggling/) (tier 2, seen_count=1) — 觀察中
-- [傳 iPhone 20 Pro 四曲面玻璃蓋板照片曝光，爆料者稱源自鴻海](https://technews.tw/2026/12/25/iphone-20-pro-leak-offers-a-closer-look-at-rumored-quad-curved-glass/) (tier 2, seen_count=1) — 觀察中
-- [研調：今年全球晶圓代工營收估增 37%，台積領跑](https://technews.tw/2026/12/25/foundry-2-0-revenue-reaches-109-billion-in-q3-2026-as-ai-lifts-the-whole-chain-and-tsmc-captures-most-of-the-growth/) (tier 2, seen_count=1) — 觀察中
-- [瑞薩電子攜手東京新創 Atom，開發人型機器人專用晶片](https://technews.tw/2026/12/25/renesas-and-robotics-startup-atom-agree-to-develop-humanoid-robot-chips/) (tier 2, seen_count=1) — 觀察中
-- [氣候變暖改變北歐農作，買家重新盤點貨源；高緯度新興原料崛起，考驗食品採購供應鏈](https://technews.tw/2026/12/25/global-warming-nordic-agriculture-buyers-reassess-sourcing-high-latitude-ingredients-test-supply-chains/) (tier 2, seen_count=1) — 觀察中
-- [台灣強化能源韌性，2030 年自主能源占比拚 20%](https://technews.tw/2026/12/25/taiwan-energy-resilience-2030-target/) (tier 2, seen_count=1) — 觀察中
-- [美國出口管制衝擊，輝達 AI 晶片湧入二手市場供過於求](https://technews.tw/2026/12/25/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions/) (tier 2, seen_count=1) — 觀察中
-- [不必等到 AGI，分析指 AI 多代理已可能用情緒手段操控人類判斷](https://infosecu.technews.tw/2026/12/25/ai-emotional-blackmail/) (tier 2, seen_count=1) — 觀察中
-- [專訪》AI 喧囂下的冷思考，西門子談算力背後的危機與轉機](https://infosecu.technews.tw/2026/12/25/ai-hype-siemens-computing-power-crisis-opportunity/) (tier 2, seen_count=1) — 觀察中
-- [偽裝成「電子廢料」闖關！外媒揭輝達 AI 伺服器走私中國新手法，黑市加價 50% 轉賣](https://technews.tw/2026/12/25/nvidia-servers-disguised-as-broken-e-waste-and-smuggled-to-china/) (tier 2, seen_count=1) — 觀察中
-- [中國 2026 年晶圓設備進口達 315 億美元料創高！中芯、長鑫成拉貨主力，星馬躍升關鍵供應地](https://technews.tw/2026/12/25/chinas-chipmaking-equipment-imports-hit-a-record-31-5-billion/) (tier 2, seen_count=1) — 觀察中
-- [草莓葉不再只是農業廢棄物，可能有助於保護大腦神經細胞](https://technews.tw/2026/12/25/strawberry-leaves-may-help-protect-brain-cells/) (tier 2, seen_count=1) — 觀察中
-- [詹姆斯出脫新興青少年聯賽持股，保住 Nike 終身合約](https://finance.technews.tw/2026/12/25/sixers-lebron-james-moves-to-save-nike-deal-with-basketball-league-exit/) (tier 2, seen_count=1) — 觀察中
-- [Meta 智慧眼鏡易用於偷拍，荷蘭法院禁售](https://technews.tw/2026/12/25/dutch-court-bans-sales-of-meta-smart-glasses/) (tier 2, seen_count=1) — 觀察中
-- [AI 不只要會預測，更要懂驗證：打造「實驗回饋迴路」成次世代研發核心](https://technews.tw/2026/12/25/ai-next-breakthrough-integration-architecture/) (tier 2, seen_count=1) — 觀察中
-- [半導體業者再添變數，川普將簽署晶片出口管制法案](https://technews.tw/2026/12/25/trump-chip-export-control-bill-semiconductor-uncertainty/) (tier 2, seen_count=1) — 觀察中
-- [美加強晶片管制打亂紅鏈擴產腳步，記憶體台廠景氣陰霾消退](https://finance.technews.tw/2026/12/25/us-chip-controls-disrupt-supply-chain-taiwan-memory-outlook-improves/) (tier 2, seen_count=1) — 觀察中
-- [提前鎖定供應，傳三星、SK 海力士長約延長至 7 年](https://technews.tw/2026/12/25/samsung-electronics-sk-hynix-reportedly-extend-ltas-to-7-yrs/) (tier 2, seen_count=1) — 觀察中
-- [美國擴大晶片出口管制，輝達中國業務添變數](https://technews.tw/2026/12/25/us-chip-export-controls-nvidia-china-uncertainty/) (tier 2, seen_count=1) — 觀察中
-- [美晶片出口管制，分析：中國 DUV 製造技術仍遠落後](https://technews.tw/2026/12/25/us-chip-export-controls-china-duv-manufacturing-lag/) (tier 2, seen_count=1) — 觀察中
-- [研究：補充維生素 D 有望降 13% 癌症死亡率，但僅對「缺乏者」有效](https://technews.tw/2026/12/25/vitamin-d-cancer-mortality-reduction-deficient-13-percent/) (tier 2, seen_count=1) — 觀察中
-- [綠電搶購潮來了！2030 年大限逼近，台積電恐仍缺百億度再生能源](https://finance.technews.tw/2026/12/25/taiwan-faces-challenges-in-closing-green-energy-gap/) (tier 2, seen_count=1) — 觀察中
-- [美國公布2026年網路戰略，將借助超級智慧以及民間企業強化網路作戰](https://www.ithome.com.tw/news/181674) (tier 2, seen_count=1) — 觀察中
-- [哈伯太空望遠鏡 20 年觀測揭開妊神星內部結構，岩石核心外裹約 160 公里厚冰層](https://technews.tw/2026/12/25/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/) (tier 2, seen_count=1) — 觀察中
-- [微軟揭露AI代理人網攻手法，5天網攻推論成本僅30美元](https://www.ithome.com.tw/news/181673) (tier 2, seen_count=1) — 觀察中
-- [Anthropic以AI掃描開源軟體兩個月，協助修補逾4,300個高風險與重大漏洞](https://www.ithome.com.tw/news/181668) (tier 2, seen_count=1) — 觀察中
-- [荷蘭法院下令Meta立即停售智慧眼鏡](https://www.ithome.com.tw/news/181672) (tier 2, seen_count=1) — 觀察中
-- [Arctic Wolf將併購RAD Security，擴大AI安全布局，強化企業AI工具與代理的使用管控能力](https://www.ithome.com.tw/news/181604) (tier 2, seen_count=1) — 觀察中
-- [彩晶新加坡投資案拍板　斥14.54億元設立全資子公司](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000779356_CC4408W14TKWC57YTPX8C) (tier 2, seen_count=1) — 觀察中
-- [川普鬆口願簽晶片管制法　中美晶片戰恐快速升溫](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000779397_JTL4QM1S8W6LQM8MICWO1) (tier 2, seen_count=1) — 觀察中
-- [中加關稅破冰　吉利千輛電動休旅抵港搶2027年加拿大市場](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000779309_ST94YH16LN5YQ9LPATXA1) (tier 2, seen_count=1) — 觀察中
-- [完成率 98% 還不能上線？人形機器人 Atlas 速度僅車廠最低需求一半，平均每 20 分鐘仍需人員介入](https://techorange.com/2026/12/25/atlas-robot-too-slow-for-car-plants/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss) (tier 2, seen_count=1) — 觀察中
-[查看此分類的獨立存檔頁面](./history/2026-12-25_05-32/index.html#Technology)
+- [Zettabyte 推出用於 LLM 訓練與推論的自助式 AI 雲端服務](https://technews.tw/2027/01/01/zettabyte-self-service-ai-cloud-llm-training-inference/) (tier 2, seen_count=1) — 觀察中
+- [AI 眼鏡的那顆小燈，讓隱私權亮起了紅色警示？](https://infosecu.technews.tw/2027/01/01/ai-glasses-small-light-privacy-red-flag/) (tier 2, seen_count=1) — 觀察中
+- [川普簽署法案禁售中國汽車至 2042 年，五大關鍵重點一次看](https://finance.technews.tw/2027/01/01/trump-bans-chinese-cars-2042-key-takeaways/) (tier 2, seen_count=1) — 觀察中
+- [台積電傳調漲先進製程價格，手機晶片廠壓力恐加劇](https://finance.technews.tw/2027/01/01/tsmc-raising-advanced-process-prices-mobile-chip-pressure/) (tier 2, seen_count=1) — 觀察中
+- [每天滑手機 4 小時以上，背痛、關節痛與頭痛風險增加](https://technews.tw/2027/01/01/smartphone-use-and-risk-of-musculoskeletal-pain-and-headache/) (tier 2, seen_count=1) — 觀察中
+- [傳賣家提議燒毀韓國資料中心掩護輝達伺服器走私中國，轉手加價 50%](https://technews.tw/2027/01/01/nvidia-server-smuggling-and-export-controls/) (tier 2, seen_count=1) — 觀察中
+- [FCC 核准 Starcloud 8.8 萬顆衛星星系，打造太陽能軌道資料中心](https://technews.tw/2027/01/01/fcc-approves-starclouds-88000-satellite-constellation-for-orbital-data-centers/) (tier 2, seen_count=1) — 觀察中
+- [Google、Meta、TikTok 聲請暫停加州青少年社群新法遭駁，2027 年如期上路](https://infosecu.technews.tw/2027/01/01/judge-rejects-move-by-google-meta-and-tiktok-to-block-california-restrictions/) (tier 2, seen_count=1) — 觀察中
+- [量子訊號改在中途放大，澳洲團隊突破直接傳輸極限](https://technews.tw/2027/01/01/a-simple-trick-could-overcome-one-of-the-biggest-barriers-to-the-quantum-internet/) (tier 2, seen_count=1) — 觀察中
+- [個資外洩頻傳，金管會：聯徵擬增註記民眾可要求金融機構加強查核](https://infosecu.technews.tw/2027/01/01/frequent-data-leaks-fsc-jcic-flagging-financial-verification/) (tier 2, seen_count=1) — 觀察中
+- [AI 網攻席捲美國 17 州，企業如何守住下一道資安防線？](https://infosecu.technews.tw/2027/01/01/ai-cyberattacks-hit-17-us-states-as-businesses-face-security-challenges/) (tier 2, seen_count=1) — 觀察中
+- [川普簽署 NASA 授權法案，擴大美台太空與先進製造合作](https://technews.tw/2027/01/01/nasa-authorization-act-of-2026/) (tier 2, seen_count=1) — 觀察中
+- [法國身分證處理網站遭駭下線，駭客稱竊餘億筆資料](https://infosecu.technews.tw/2027/01/01/french-id-website-hacked-data-breach-100-million/) (tier 2, seen_count=1) — 觀察中
+- [無邊框 iPhone 是障眼法？蘋果傳以光學折射隱藏黑邊](https://technews.tw/2027/01/01/iphone-20-pro-cover-glass/) (tier 2, seen_count=1) — 觀察中
+- [美國「人口時鐘」新年 1 月倒著走，估每 154 秒減少一人](https://finance.technews.tw/2027/01/01/usa-population-clock/) (tier 2, seen_count=1) — 觀察中
+- [哈伯首度觀測「磁虹吸」現象，系外行星逸散氫氣反常衝向母恆星](https://technews.tw/2027/01/01/hubble-observes-magnetic-siphon-young-star-strips-planet-atmosphere/) (tier 2, seen_count=1) — 觀察中
+- [美股 2026 年漲幅不如歐股，AI 熱潮與地緣風險成市場焦點](https://finance.technews.tw/2027/01/01/us-stocks-underperform-europe-2026-ai-geopolitical-risks/) (tier 2, seen_count=1) — 觀察中
+- [川普對進口精煉銅課徵 15% 關稅，全球銅價飆漲供應恐更吃緊](https://finance.technews.tw/2027/01/01/trump-15-percent-tariff-imported-refined-copper-global-prices-surge/) (tier 2, seen_count=1) — 觀察中
+- [AI 影像愈來愈強為何還是有「假感」？關鍵在缺乏物理經驗](https://technews.tw/2027/01/01/why-ai-images-look-fake/) (tier 2, seen_count=1) — 觀察中
+- [英特爾背景程式忙什麼？一天寫入 SSD 達 11.5GB](https://technews.tw/2027/01/01/intel-cip/) (tier 2, seen_count=1) — 觀察中
+- [AI 會瓦解 NVIDIA 的 CUDA 護城河嗎？](https://technews.tw/2027/01/01/ai-destroy-nvidia-cuda-moat/) (tier 2, seen_count=1) — 觀察中
+- [239 款舊筆電不用丟了，華碩兩度改口調整資安漏洞處理建議](https://infosecu.technews.tw/2027/01/01/asus-asgcoinstaller/) (tier 2, seen_count=1) — 觀察中
+- [腹部脂肪較多與肺癌風險較高有關聯，BMI 卻看不出差異](https://technews.tw/2027/01/01/hidden-belly-fat-may-weaken-the-lungs-natural-defenses-against-cancer/) (tier 2, seen_count=1) — 觀察中
+- [華強北記憶體報價跳水，南亞科、華邦電、威剛等後市承壓](https://finance.technews.tw/2027/01/01/huaqiangbei-memory-prices-plunge-nanya-winbond-adata-pressure/) (tier 2, seen_count=1) — 觀察中
+- [全球 31 家設備商恐失血 284 億美元！美新法逼歐日 150 天內站隊，堵死中國先進封裝與記憶體生路](https://technews.tw/2027/01/01/accton-technology-among-victims-of-us-chip-export-controls/) (tier 2, seen_count=1) — 觀察中
+- [AI代理人被破防，從抗拒到遵從指令攻擊有漏洞的Microsoft Exchange伺服器](https://www.ithome.com.tw/news/181860) (tier 2, seen_count=1) — 觀察中
+- [新理論模型指早期宇宙重力塌縮曾短暫形成「天然時光機」，最終穩定為宇宙弦](https://technews.tw/2027/01/01/early-universe-time-machine/) (tier 2, seen_count=1) — 觀察中
+- [ChatGPT桌面版被爆違反隱私設定，擅自上傳本機程式碼](https://www.ithome.com.tw/news/181859) (tier 2, seen_count=1) — 觀察中
+- [【2027 趨勢觀察報告】全球 AI 支出估達 4 兆美元，僅 37% 受訪者稱有助獲利：27 項關鍵趨勢一次看](https://techorange.com/2027/01/01/techorange-2027-trends-report-highlight/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss) (tier 2, seen_count=1) — 觀察中
+- [SpaceX發布Grok 5，於SpaceX及Tesla實際工程任務評測中超越其他AI模型](https://www.ithome.com.tw/news/181858) (tier 2, seen_count=1) — 觀察中
+[查看此分類的獨立存檔頁面](./history/2027-01-01_06-18/index.html#Technology)
 
 ## 🔍 TW News
 > 本次無達標深度分析
@@ -522,45 +451,54 @@
 
 #### 觀察中（未達深度分析門檻）
 
-- [宜蘭副議長藍綠配傳跑票 黃定和投自己喊「投國民黨」](https://news.ltn.com.tw/news/politics/breakingnews/5683625) (tier 2, seen_count=1) — 觀察中
-- [史上第一次！跨黨合作成功 民進黨32歲周平拿下彰化市民代表會主席](https://news.ltn.com.tw/news/politics/breakingnews/5683637) (tier 2, seen_count=1) — 觀察中
-- [宋逸民夫妻連3年現身警政署！「平安夜獻愛」林道遠喊感動](https://ent.ltn.com.tw/news/breakingnews/5683638) (tier 2, seen_count=1) — 觀察中
-- [吳音寧PO「陳菊的平安夜」 彰化埔心羅厝天主堂當年收留民主香火](https://news.ltn.com.tw/news/politics/breakingnews/5683628) (tier 2, seen_count=1) — 觀察中
-- [昔酒駕撞死護理師 林曉培「背800萬債務」曝心聲揭近況](https://ent.ltn.com.tw/news/breakingnews/5683633) (tier 2, seen_count=1) — 觀察中
-- [康裕成三度當選高雄市議長  管碧玲：女性從政的重要見證](https://news.ltn.com.tw/news/politics/breakingnews/5683624) (tier 2, seen_count=1) — 觀察中
-- [上海不合規網約車退場　官方：交通陣痛期多見諒](https://news.ltn.com.tw/news/world/breakingnews/5683640) (tier 2, seen_count=1) — 觀察中
-- [冬日限定三重鴨鴨公園花海盛開 向日葵與萬壽菊首亮相](https://news.ltn.com.tw/news/life/breakingnews/5683620) (tier 2, seen_count=1) — 觀察中
-- [軟銀子公司IPO暫停 孫正義5000億美元資料中心投資計畫受考驗](https://ec.ltn.com.tw/article/breakingnews/5683415) (tier 2, seen_count=1) — 觀察中
-- [金門議長、副議長　無黨籍洪若珊與許大鴻當選](https://news.ltn.com.tw/news/society/breakingnews/5683630) (tier 2, seen_count=1) — 觀察中
-- [新北副議長選舉陳明義跑票挺陳世軒 藍營市黨部將送考紀會](https://news.ltn.com.tw/news/politics/breakingnews/5683627) (tier 2, seen_count=1) — 觀察中
-- [蔡易餘就任嘉義縣長　落實社福新政、力拚黃金十年](https://news.ltn.com.tw/news/society/breakingnews/5683629) (tier 2, seen_count=1) — 觀察中
-- [雲林縣議長黃凱連任　盼不分黨派族群增進縣民福祉](https://news.ltn.com.tw/news/society/breakingnews/5683631) (tier 2, seen_count=1) — 觀察中
-- [行憲紀念日連假首日上午國道24件事故　午後7路段易塞](https://news.ltn.com.tw/news/life/breakingnews/5683632) (tier 2, seen_count=1) — 觀察中
-- [兩度強擄前女友施暴！ 恐怖情人判10月緩刑5年](https://news.ltn.com.tw/news/society/breakingnews/5683614) (tier 2, seen_count=1) — 觀察中
-- [張錦豪角逐新北副議長失利 盼議會改革年輕化](https://news.ltn.com.tw/news/politics/breakingnews/5683619) (tier 2, seen_count=1) — 觀察中
-- [卸任台東縣長  饒慶鈴透露下一步動向：睡到自然醒](https://news.ltn.com.tw/news/politics/breakingnews/5683598) (tier 2, seen_count=1) — 觀察中
-- [就職典禮脫皮鞋、捲褲管 林內鄉長張維崢赤腳進公所](https://news.ltn.com.tw/news/politics/breakingnews/5683616) (tier 2, seen_count=1) — 觀察中
-- [GoPro愈來愈慘！全球一季僅出貨21.2萬台　市占只剩3%苦撐](https://3c.ltn.com.tw/news/68798) (tier 2, seen_count=1) — 觀察中
-- [饒慶鈺傳承饒家政治衣缽　初踏政壇即登副議長高位](https://news.ltn.com.tw/news/society/breakingnews/5683621) (tier 2, seen_count=1) — 觀察中
-- [康裕成連任高雄市議長　盼女力問政激盪出美麗成果](https://news.ltn.com.tw/news/society/breakingnews/5683622) (tier 2, seen_count=1) — 觀察中
-- [海軍上士殉職賴清德赴台東致哀  指示務必查明事故原因給家屬交代](https://news.ltn.com.tw/news/politics/breakingnews/5683600) (tier 2, seen_count=1) — 觀察中
-- [棒球》出任中職會長？沈伯洋自曝職棒元年資深球迷 最喜歡這隊](https://sports.ltn.com.tw/news/breakingnews/5683584) (tier 2, seen_count=1) — 觀察中
-- [75年首次第2輪！ 彰化副議長首輪記名投票無人過半](https://news.ltn.com.tw/news/politics/breakingnews/5683605) (tier 2, seen_count=1) — 觀察中
-- [台泥和平廠氣化爐許可遭部落族人提告　北高行判敗訴](https://news.ltn.com.tw/news/society/breakingnews/5683618) (tier 2, seen_count=1) — 觀察中
-- [拒接警調電話又涉串證 法官裁定羈押林姿妙](https://news.ltn.com.tw/news/politics/breakingnews/5683606) (tier 2, seen_count=1) — 觀察中
-- [雲林議長選舉爆無效票！綠營林群力錯蓋私章 稱太緊張尊重裁處](https://news.ltn.com.tw/news/politics/breakingnews/5683604) (tier 2, seen_count=1) — 觀察中
-- [樹人會與自救會陳情 要求李四川撤銷板橋、淡水2廳舍興建案](https://news.ltn.com.tw/news/life/breakingnews/5683596) (tier 2, seen_count=1) — 觀察中
-- [新北副議長選舉陳明義倒戈投給兒子 國民黨新北黨部：黨紀處分](https://news.ltn.com.tw/news/politics/breakingnews/5683583) (tier 2, seen_count=1) — 觀察中
-- [屏東議長、副議長　國民黨盧文瑞配周芸均勝出](https://news.ltn.com.tw/news/society/breakingnews/5683611) (tier 2, seen_count=1) — 觀察中
-- [花蓮正副議長選舉　國民黨林宗昆、徐子芳當選](https://news.ltn.com.tw/news/society/breakingnews/5683612) (tier 2, seen_count=1) — 觀察中
-- [連江縣長王忠銘就職　盼為馬祖留下持續發展基礎](https://news.ltn.com.tw/news/society/breakingnews/5683613) (tier 2, seen_count=1) — 觀察中
-- [新北市副議長2輪投票　國民黨陳鴻源1票險勝連任](https://news.ltn.com.tw/news/society/breakingnews/5683610) (tier 2, seen_count=1) — 觀察中
-- [美2028大選新變數？選民寧要AI門外漢不愛重度使用者](https://news.ltn.com.tw/news/world/breakingnews/5683608) (tier 2, seen_count=1) — 觀察中
-- [超級月亮伴馬來西亞過耶誕　朝野籲尊重多元](https://news.ltn.com.tw/news/world/breakingnews/5683609) (tier 2, seen_count=1) — 觀察中
-- [明起氣溫再降 掌握「看、穿、喝、察」護心腦4招](https://health.ltn.com.tw/article/breakingnews/5683599) (tier 2, seen_count=1) — 觀察中
-- [台南玉井噍吧哖文化園區耐震補強  12/28起至明年8月休館](https://news.ltn.com.tw/news/art/breakingnews/5683549) (tier 2, seen_count=1) — 觀察中
-- [南投縣議會正副議長選舉結果出爐 「夜市大亨」江欽良現身觀禮席最受矚目](https://news.ltn.com.tw/news/politics/breakingnews/5683593) (tier 2, seen_count=1) — 觀察中
-- [國道上午24起車禍！下午7路段易塞車 國5南向建議17時後出發](https://news.ltn.com.tw/news/life/breakingnews/5683594) (tier 2, seen_count=1) — 觀察中
-- [盧秀燕卸任致詞遭噓爆 鄭照新轟「沒品、水滴形狀」 他嘆綠營無人制止](https://news.ltn.com.tw/news/politics/breakingnews/5683595) (tier 2, seen_count=1) — 觀察中
-[查看此分類的獨立存檔頁面](./history/2026-12-25_05-32/index.html#TW-News)
+- [苗栗大千醫院喜迎6名元旦寶寶 有媽媽生第4胎](https://health.ltn.com.tw/article/breakingnews/5689757) (tier 2, seen_count=1) — 觀察中
+- [「混血89」棄保潛逃！滯中國突高調拍片 網酸爆：被通還能挑時間執行喔](https://news.ltn.com.tw/news/society/breakingnews/5689738) (tier 2, seen_count=1) — 觀察中
+- [川普簽署NASA授權法案 外交部歡迎台美深化太空合作](https://news.ltn.com.tw/news/politics/breakingnews/5689769) (tier 2, seen_count=1) — 觀察中
+- [「背傷疤是劍士恥辱」 緬甸青年跨海來台接受膝關節微創手術順利出院](https://health.ltn.com.tw/article/breakingnews/5689768) (tier 2, seen_count=1) — 觀察中
+- [元旦最狂路跑！中榮醫護跑11公里吃台中肉圓 他狂吞15顆](https://health.ltn.com.tw/article/breakingnews/5689763) (tier 2, seen_count=1) — 觀察中
+- [《航海王》神曲原唱來了！北谷洋宣布來台開唱 售票資訊一次看](https://ent.ltn.com.tw/news/breakingnews/5689762) (tier 2, seen_count=1) — 觀察中
+- [新北元旦升旗 副市長張麗善首亮相](https://news.ltn.com.tw/news/politics/breakingnews/5689750) (tier 2, seen_count=1) — 觀察中
+- [台達電創辦人鄭崇華辭世 清大細數對清大及教育的貢獻與付出](https://ec.ltn.com.tw/article/breakingnews/5689760) (tier 2, seen_count=1) — 觀察中
+- [台北101煙火口白太逼真！A-Lin遭誤認現場喊話 本人親揭真相](https://ent.ltn.com.tw/news/breakingnews/5689766) (tier 2, seen_count=1) — 觀察中
+- [腹痛從肚臍移至右下腹  恐是急性闌尾炎](https://health.ltn.com.tw/article/breakingnews/5689767) (tier 2, seen_count=1) — 觀察中
+- [彰化立委補選》魏平政民調領先黃正盛 縣黨部交國民黨中央定奪](https://news.ltn.com.tw/news/politics/breakingnews/5689746) (tier 2, seen_count=1) — 觀察中
+- [北市熱水器遷移最高補助6000元 老舊集合住宅修繕最高20萬](https://news.ltn.com.tw/news/life/breakingnews/5689753) (tier 2, seen_count=1) — 觀察中
+- [劉德華紅館跨年！超大咖天王來了 霸氣放話：不再做任何人嘉賓](https://ent.ltn.com.tw/news/breakingnews/5689751) (tier 2, seen_count=1) — 觀察中
+- [金曲歌后助陣杜汶澤！曹雅雯翻唱鄧麗君《千言萬語》被逼出恨意](https://ent.ltn.com.tw/news/breakingnews/5689748) (tier 2, seen_count=1) — 觀察中
+- [離婚10天前夫結新歡！前妻網路公審「知三當三不得好死」遭判刑](https://news.ltn.com.tw/news/society/breakingnews/5689758) (tier 2, seen_count=1) — 觀察中
+- [民眾黨又喊要上街！律師一看地點開轟黃國昌：法律人最壞示範](https://news.ltn.com.tw/news/politics/breakingnews/5689724) (tier 2, seen_count=1) — 觀察中
+- [點火燻黑木床板 法官判無罪：美觀受損不算燒燬](https://news.ltn.com.tw/news/society/breakingnews/5689744) (tier 2, seen_count=1) — 觀察中
+- [元旦連假首日國5、蘇花順暢 1/2估續湧出遊車潮](https://news.ltn.com.tw/news/life/breakingnews/5689745) (tier 2, seen_count=1) — 觀察中
+- [元旦連假首日南下墾丁、台東車潮湧現 看完曙光北返車也不少](https://news.ltn.com.tw/news/life/breakingnews/5689741) (tier 2, seen_count=1) — 觀察中
+- [沈榮欽國際視野》政黨不能幫派化](https://talk.ltn.com.tw/article/breakingnews/5685618) (tier 2, seen_count=1) — 觀察中
+- [Suzuki 大改款 Swift Sport 最新造型曝光！升級更強動力預計今年登場](https://auto.ltn.com.tw/news/33852) (tier 2, seen_count=1) — 觀察中
+- [彰基4元旦寶寶「全自然產」報到 另有5孕婦待產](https://news.ltn.com.tw/news/life/breakingnews/5689739) (tier 2, seen_count=1) — 觀察中
+- [日職》徐若熙也面臨考驗！城島健司談軟銀洋聯4連霸：沒有球員位置是穩固的](https://sports.ltn.com.tw/news/breakingnews/5689740) (tier 2, seen_count=1) — 觀察中
+- [內湖碧山露營跨年 元旦手植「烏來杜鵑」迎新](https://news.ltn.com.tw/news/life/breakingnews/5689737) (tier 2, seen_count=1) — 觀察中
+- [母留2730萬存款竟只剩420萬！3兄弟查遺產 64歲長子1句話揭真相](https://ec.ltn.com.tw/article/breakingnews/5689711) (tier 2, seen_count=1) — 觀察中
+- [台股2027開盤不妙？台指期夜盤重摔 網看下週走勢好兩極](https://ec.ltn.com.tw/article/breakingnews/5689687) (tier 2, seen_count=1) — 觀察中
+- [川普混談台灣與中國 余茂春：要讓全世界猜測他真實意圖是什麼](https://news.ltn.com.tw/news/politics/breakingnews/5689734) (tier 2, seen_count=1) — 觀察中
+- [中科院首公開「動能攔截」無人機！硬殺防禦網一口氣延伸到50公里](https://news.ltn.com.tw/news/def/breakingnews/5689736) (tier 2, seen_count=1) — 觀察中
+- [一段將近失傳的部落旋律  耗時30年重新響起](https://news.ltn.com.tw/news/life/breakingnews/5689732) (tier 2, seen_count=1) — 觀察中
+- [清大校長高為元騎驢找馬風波未歇 半導體之父林本堅千字文籲他去職](https://news.ltn.com.tw/news/life/breakingnews/5689733) (tier 2, seen_count=1) — 觀察中
+- [元旦喜訊！苗栗為恭醫院2名女寶寶自然產報到](https://news.ltn.com.tw/news/life/breakingnews/5689730) (tier 2, seen_count=1) — 觀察中
+- [川普打古巴就是打中國？吳嘉隆：為了台灣](https://news.ltn.com.tw/news/world/breakingnews/5689548) (tier 2, seen_count=1) — 觀察中
+- [基隆新科里長許家睿毒駕肇事6萬交保 檢方曝未聲押原因](https://news.ltn.com.tw/news/society/breakingnews/5689731) (tier 2, seen_count=1) — 觀察中
+- [元旦連假首日下午恐出現長時段、路段塞車！國5南向建議17時後再出發](https://news.ltn.com.tw/news/life/breakingnews/5689726) (tier 2, seen_count=1) — 觀察中
+- [跨年喝到失控  北市男大生中華路攔車鬧事遭保護管束](https://news.ltn.com.tw/news/society/breakingnews/5689727) (tier 2, seen_count=1) — 觀察中
+- [酒精路跑趁女友人喝到斷片 精蟲衝腦色男硬上...賠80萬換緩刑](https://news.ltn.com.tw/news/society/breakingnews/5689713) (tier 2, seen_count=1) — 觀察中
+- [海砂屋翻身機會來了！淡水這處千坪社區「同意逾8成」 政府出手幫找建商](https://estate.ltn.com.tw/article/29842) (tier 2, seen_count=1) — 觀察中
+- [海鯤號已進入深水潛航 賴清德看國防產業展率全場鼓掌：台船辛苦了！](https://news.ltn.com.tw/news/def/breakingnews/5689725) (tier 2, seen_count=1) — 觀察中
+- [跨年聚餐大魚大肉 醫：別忘多喝水、補充纖維！遠離便祕困擾](https://health.ltn.com.tw/article/breakingnews/5689702) (tier 2, seen_count=1) — 觀察中
+- [太妍元旦宣布加場！4月大巨蛋連唱兩天 兩階段售票一次看](https://ent.ltn.com.tw/news/breakingnews/5689721) (tier 2, seen_count=1) — 觀察中
+[查看此分類的獨立存檔頁面](./history/2027-01-01_06-18/index.html#TW-News)
+
+## 🔍 Social Sentiment
+> 本次無達標深度分析
+
+
+#### 觀察中（未達深度分析門檻）
+
+- [Year In Review: In 2026, unprecedented investment in AI intensified the global race for tech supremacy, computing power &amp; advanced semiconductors. arab.news/pbtg2 - Facebook](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVWo2WVBTelNMdDFEV3o1MXNZQktBMFNlNmc0dHpmVHlINGR3azN6ZnZ0X25CclI3QkpLdGhONER4NnFmcUh4V0pNMXVHWW95cmc0RkR0S0p4LTFDY1pYQm9VQ25oZFNvam1kT0RiRWZQQWIwVEpQM3R0QWFYMUkwUm9BS0d1YUVKbFhiaEg2VFJoZWhsYkpwZ2RWRHhCS1FsSXFqZlQwNTdGeHB3SGdfR1FiQWJoUkE5aDZ4cEpEejhlRjBuT3lSdng1dnh5bWJWTV9Qcg?oc=5) (tier 4, seen_count=1) — 觀察中
+[查看此分類的獨立存檔頁面](./history/2027-01-01_06-18/index.html#Social-Sentiment)
 
